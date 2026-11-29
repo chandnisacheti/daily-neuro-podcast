@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-11-22",
-  "titles": [
-   "Science Corp.'s $400M series D, Inovalon acquires DrFirst - Axios",
-   "Nurosym Announces Wearable VNS Device as UK Interest in Sleep Health Increases - USA Today",
-   "Rutgers' Noninvasive Brain-Computer Interface Reaches 30.7 Characters per Minute With AI Word Suggestions - XenoSpectrum",
-   "Suki OS Launches to Automate Healthcare Workflows - Voice of Healthcare",
-   "Milestone FDA Clearance paves way for Multiwave U.S. Launch - Startupticker.ch"
-  ]
- },
- {
   "slug": "2026-11-23",
   "titles": [
    "Upgraded Sleep Apnea Feature Now Available on Galaxy Ring Following Regulatory Approvals From US FDA and Korea MFDS - samsung.com",
@@ -67,6 +57,16 @@
    "China develops Mandarin BCI for speech restoration - China Daily",
    "Chargerless Launches Preorders for Ray, a Solar-Powered Health Wearable - Fitt Insider",
    "China’s early-access pathways offer medtech companies a faster route to market - Consultancy.asia"
+  ]
+ },
+ {
+  "slug": "2026-11-29",
+  "titles": [
+   "Medical technology platform Integris Medtech IPO to hit Dalal Street on December 4 with Rs 600 crore fresh issue - Moneycontrol.com",
+   "AIIMS performs India’s first robotic-guided deep brain stimulation for Parkinson’s disease - The Times of India",
+   "Brain waves, ad tests and one tick box: Spain fines Bitbrain €8,000 - PPC Land",
+   "PureHealth and WHOOP Partner to Bring Wearable Health Insights into Clinical Care Through Pura - Biz Today",
+   "Hair dye that turns your head into a brain-computer interface — eHAIR coats strands in conductive polymers to amplify EEG signals without surgery - Tom's Hardware"
   ]
  }
 ]
