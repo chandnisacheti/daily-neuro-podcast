@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-11-23",
-  "titles": [
-   "Upgraded Sleep Apnea Feature Now Available on Galaxy Ring Following Regulatory Approvals From US FDA and Korea MFDS - samsung.com",
-   "Oyy Technology Closes Hundreds of Millions Yuan Series D Financing, Unveils New Embodied Intelligence Business Offerings | 36Kr Exclusive - eu.36kr.com",
-   "Laronix raises AUD $5 million to expand voice restoration - IT Brief Australia",
-   "Portable Brain Ultrasound Cleared by FDA Scans for Signs of a Stroke-Linked Heart Opening in About 40 Seconds - Medical Daily",
-   "AI Made 54 Students Think Less, EEG Study Finds - shattered.io"
-  ]
- },
- {
   "slug": "2026-11-24",
   "titles": [
    "Paradromics taps Nvidia to bring on-device speech AI to brain-computer interfaces - MassDevice",
@@ -67,6 +57,16 @@
    "Brain waves, ad tests and one tick box: Spain fines Bitbrain €8,000 - PPC Land",
    "PureHealth and WHOOP Partner to Bring Wearable Health Insights into Clinical Care Through Pura - Biz Today",
    "Hair dye that turns your head into a brain-computer interface — eHAIR coats strands in conductive polymers to amplify EEG signals without surgery - Tom's Hardware"
+  ]
+ },
+ {
+  "slug": "2026-11-30",
+  "titles": [
+   "FDA clears Neuralink to start the first pivotal US trial of an implantable brain-computer interface - Yahoo Tech",
+   "Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time - South China Morning Post",
+   "Chinese researchers develop BCI system for treatment-resistant depression - China Daily",
+   "RMIT spinoff targets US nod for gel-free ECG patch - MobiHealthNews",
+   "ScreenPoint Launches MammoCloud and Unveils TRI5 Breast Cancer Risk AI - Unite.AI"
   ]
  }
 ]

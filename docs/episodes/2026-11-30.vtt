@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:02.786 --> 00:00:04.346
+<v Nora>Good morning, Chandni!
+
+00:00:04.346 --> 00:00:08.246
+<v Theo>It is Monday, November thirty, two thousand twenty-six.
+
+00:00:08.246 --> 00:00:12.429
+<v Nora>Five stories today: three in neurotech, two in health tech.
+
+00:00:12.429 --> 00:00:13.422
+<v Theo>Let's jump in.
+
+00:00:13.422 --> 00:00:18.527
+<v Nora>Okay, first up: who expanded this week, starting with story one of five.
+
+00:00:18.527 --> 00:00:26.753
+<v Theo>Neuralink just got FDA clearance to kick off its first pivotal US trial for an implantable brain-computer interface.
+
+00:00:26.753 --> 00:00:31.929
+<v Nora>They're calling it the LINK Pivotal Study, focusing on patients with ALS.
+
+00:00:31.929 --> 00:00:40.863
+<v Theo>Now, a pivotal study is the big one—the late-stage trial you need before you can actually ask the FDA for commercial approval.
+
+00:00:40.863 --> 00:00:49.231
+<v Nora>They're looking at safety and efficacy, and seeing how well patients can control digital products with their thoughts.
+
+00:00:49.231 --> 00:00:55.967
+<v Theo>What I'm watching here is the hardware side. They use their R1 robot for the implant procedure.
+
+00:00:55.967 --> 00:01:04.405
+<v Nora>My read is that clearing this regulatory hurdle moves them from exploratory research into serious commercial execution.
+
+00:01:04.405 --> 00:01:14.190
+<v Theo>Yeah, though don't confuse a pivotal study trial clearance with getting a green light to sell the device broadly. That's still a ways off.
+
+00:01:14.190 --> 00:01:26.387
+<v Nora>Let's look closer at the players and what happened here: Neuralink's trial builds off their work with over thirty participants to date. The study evaluates adults with ALS.
+
+00:01:26.387 --> 00:01:51.134
+<v Theo>But Nora, let's look at the open questions. While past studies accepted people with spinal injuries or brainstem strokes, the LINK study is specifically targeted to ALS. How the R1 robot will perform across diverse conditions, and what the data actually show for those 24 months of post-implant follow-up appointments—those answers are still coming.
+
+00:01:51.134 --> 00:02:03.889
+<v Nora>My opportunity angle is that this pivotal step proves commercial pathways are solidifying for companies that successfully transition from non-pivotal exploratory trials to late-stage validation.
+
+00:02:03.889 --> 00:02:11.056
+<v Theo>Story two of five: a wireless Chinese-language brain implant just helped an ALS patient 'speak' in real time.
+
+00:02:11.056 --> 00:02:23.089
+<v Nora>This came out of a research team in Shanghai, featuring Cai Lei, a former vice-president of JD.com who's become one of the country's most prominent advocates for related technologies.
+
+00:02:23.089 --> 00:02:43.011
+<v Nora>Let's examine what happened: Cai Lei, known as China's best-known ALS patient, has lived with the disease for seven years since his diagnosis, and is now paralysed and unable to speak. The wireless Chinese-language brain implant restored spontaneous speech to him in real time, according to researchers.
+
+00:02:43.011 --> 00:02:55.767
+<v Theo>The players here are members of the research team in Shanghai. The team said at a press conference in Shanghai that the technology could benefit more patients within the next two to three years.
+
+00:02:55.767 --> 00:03:00.698
+<v Nora>That timeline is fast. It shows how quickly clinical translation is moving.
+
+00:03:00.698 --> 00:03:12.599
+<v Theo>My push on the data: how this speech restoration performs when scaled beyond a single high-profile patient isn't fully detailed in the brief article, leaving it as an open question.
+
+00:03:12.599 --> 00:03:24.303
+<v Nora>My take is that these developments are putting real pressure on the field to speed up clinical pipelines, creating a massive competitive opportunity for nimble neurotech outfits.
+
+00:03:24.303 --> 00:03:30.484
+<v Theo>That's the clinical milestones. Now, research and products, starting with story three of five.
+
+00:03:30.484 --> 00:03:38.439
+<v Nora>Researchers in China have developed an implantable BCI system called DeepAxtiv, targeting treatment-resistant depression.
+
+00:03:38.439 --> 00:03:52.576
+<v Nora>What happened is that a research team from Zhejiang University, working in collaboration with medical and industry partners, unveiled the DeepAxtiv system, and tested it in an initial clinical study of six patients.
+
+00:03:52.576 --> 00:04:01.452
+<v Theo>In that initial clinical study of six patients, each subject showed improvement, with five showing remission within one to eight weeks.
+
+00:04:01.452 --> 00:04:16.049
+<v Nora>Treatment-resistant depression refers to cases where patients fail to respond adequately to at least two different antidepressant treatments, which affects approximately thirty percent of patients in China with depression.
+
+00:04:16.049 --> 00:04:43.862
+<v Theo>The engineering here includes three technologies: iTarget identifies suitable stimulation targets for individual patients, iSense converts depression-related brain activity into measurable signals, and iAdapt adjusts stimulation parameters based on real-time brain feedback. Hu Hailan, an academician of the Chinese Academy of Sciences, noted that developing more precise and effective treatments remains a major challenge.
+
+00:04:43.862 --> 00:04:53.849
+<v Nora>My read is that closed-loop neuromodulation is where psychiatry is heading, moving away from systems that lack real-time adaptation.
+
+00:04:53.849 --> 00:05:13.976
+<v Theo>The tech sounds promising, but show me the data—six patients is an initial study! What about long-term safety and effectiveness across a much larger cohort? The research team plans to expand clinical trials, but right now, long-term outcomes remain an open question.
+
+00:05:13.976 --> 00:05:20.483
+<v Nora>Story four of five: an RMIT spinoff is targeting US approval for a gel-free ECG patch.
+
+00:05:20.483 --> 00:05:27.293
+<v Nora>What happened here is that an RMIT spinoff is targeting a US nod for a gel-free ECG patch.
+
+00:05:27.293 --> 00:05:32.740
+<v Theo>This is a hardware focus, trying to make biosignal monitoring different.
+
+00:05:32.740 --> 00:05:37.280
+<v Nora>Traditional ECG patches have specific design considerations.
+
+00:05:37.280 --> 00:05:41.517
+<v Theo>A gel-free approach involves specific technical methods.
+
+00:05:41.517 --> 00:05:48.251
+<v Nora>My take is that if they can get US clearance, it will be notable for the wearable market.
+
+00:05:48.251 --> 00:06:01.265
+<v Theo>Show me the data. What specific clinical data supports their US submission? The available sources don't detail their exact trial results, leaving efficacy an open question.
+
+00:06:01.265 --> 00:06:09.664
+<v Nora>Story five of five: ScreenPoint Medical just launched MammoCloud and introduced its TRI5 breast cancer risk AI.
+
+00:06:09.664 --> 00:06:26.159
+<v Nora>What happened on November 29, 2026, at RSNA 2026, is that ScreenPoint launched MammoCloud, a cloud platform for deploying its Transpara breast-imaging AI, and introduced TRI5, a five-year breast cancer risk assessment.
+
+00:06:26.159 --> 00:06:42.199
+<v Theo>MammoCloud gives screening programs without a radiology platform a direct route to Transpara, extending offerings to cloud deployment, standardized updates, and analytics—as deployed at Montefiore Nyack Hospital.
+
+00:06:42.199 --> 00:06:59.072
+<v Nora>And TRI5 estimates a woman's five-year breast cancer risk from age and an existing mammogram alone, without requiring a questionnaire or additional imaging, and is intended to be compatible with both 2D and 3D examinations.
+
+00:06:59.072 --> 00:07:21.090
+<v Theo>The AI is pending FDA 510(k) review so its clinical value is still unproven in practice. Retrospective multicenter studies showed a high AUC score of 0.72 in a separate study, with the highest 14% of risk scores correctly predicting 41.8% of all future cancers and 50.3% of interval cancers.
+
+00:07:21.090 --> 00:07:30.691
+<v Nora>My read is that embedding risk scoring right into the initial screening workflow is how you actually get doctors to use predictive tools.
+
+00:07:30.691 --> 00:07:54.099
+<v Theo>The open question is how it generalizes across different hospital equipment and diverse patient populations. The source notes that ethnicity data was available for fewer than 30% of women screened, and exclusions for implants plus the use of a limited cohort leave generalization as an open question until prospective trials are done.
+
+00:07:54.099 --> 00:07:56.902
+<v Nora>That's the news. Now, let's talk trends.
+
+00:07:56.902 --> 00:08:06.363
+<v Theo>Global neurotech and medtech players are advancing clinical pathways, leveraging testing before scaling toward US and European markets.
+
+00:08:06.363 --> 00:08:18.067
+<v Nora>We saw that today with the Chinese-language BCI speech restoration, the DeepAxtiv depression implant, Neuralink's US trial greenlight, and the RMIT gel-free ECG patch.
+
+00:08:18.067 --> 00:08:23.394
+<v Theo>Companies are building clinical momentum where the regulatory pathways move.
+
+00:08:23.394 --> 00:08:29.210
+<v Nora>For someone watching globally, it's clear that medical device innovation is active.
+
+00:08:29.210 --> 00:08:30.542
+<v Nora>Career signal time.
+
+00:08:30.542 --> 00:08:40.914
+<v Theo>When evaluating startup opportunities in neurotech or medical devices, pay close attention to companies adopting regulatory and clinical strategies.
+
+00:08:40.914 --> 00:08:50.936
+<v Nora>If you're looking at where to put your energy as a product strategist, finding teams that master clinical pathways early is a career advantage.
+
+00:08:50.936 --> 00:08:51.777
+<v Nora>Let's recap.
+
+00:08:51.777 --> 00:08:58.225
+<v Theo>One: Neuralink gets FDA clearance to start its first pivotal US trial of an implantable BCI.
+
+00:08:58.225 --> 00:09:03.130
+<v Nora>Two: A Chinese-language BCI helps an ALS patient 'speak' in real time.
+
+00:09:03.130 --> 00:09:09.438
+<v Theo>Three: Researchers in China develop a BCI system targeting treatment-resistant depression.
+
+00:09:09.438 --> 00:09:14.549
+<v Nora>Four: An RMIT spinoff targets a US nod for a gel-free ECG patch.
+
+00:09:14.549 --> 00:09:22.376
+<v Theo>Five: ScreenPoint launches MammoCloud and TRI5 to integrate AI into breast cancer risk assessment.
+
+00:09:22.376 --> 00:09:27.408
+<v Nora>Today's news proves that neurotech is advancing across borders.
+
+00:09:27.408 --> 00:09:31.481
+<v Theo>Have a great walk, Chandni. We'll see you tomorrow.

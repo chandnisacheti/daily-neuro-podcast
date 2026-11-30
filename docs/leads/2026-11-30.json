@@ -1,0 +1,29 @@
+[
+ {
+  "company": "Neuralink",
+  "signal": "fda",
+  "detail": "Neuralink has been approved by the FDA to begin the LINK Pivotal Study for its implantable brain-computer interface.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "As a leading BCI company starting a major pivotal trial, it offers cutting-edge opportunities in invasive neuromodulation and neural signal decoding.",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDNhc1k0ZkdsU0NIZC14NnhYMjJCVUtrTG1qSnh2bWNpNUpPYWllb0d1TnJEaXJBN2Rqd3puREF2T2Q4dDNBWHFfV3htM1lFNjZhX3p1LTh5S1hDZkVZSEczSlJCY2RGWlhDMTFrbUEtdDJuQUkwaUJJUmtJSTFvZnVTMnNFTmlmNU92WW1kTzM?oc=5"
+ },
+ {
+  "company": "Zhejiang University research team",
+  "signal": "research",
+  "detail": "Chinese researchers developed the DeepAxtiv implantable BCI system for treatment-resistant depression, demonstrating remission in an initial clinical study.",
+  "location": "Hangzhou, China",
+  "nyc": false,
+  "why_relevant": "Working on closed-loop brain stimulation and BCI signal processing provides direct application for advanced biosignal-ML and neuromodulation research.",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VTUViVUtWUXJnR3lMMVhmeXRqYUlNT2NxbVpMNmgweVpiRnNNOEk0WlhGbFhVZ0p6VHJ1RXNQWGUwSmREQXk1SlZPdDMzWEREZ1FEZGJETG1pTmpzTHNQRzR6OWRPYTJiR3l3cEc5Y0RuUFExUzB5Mmg1NDhGdw?oc=5"
+ },
+ {
+  "company": "ScreenPoint Medical",
+  "signal": "expansion",
+  "detail": "ScreenPoint Medical launched MammoCloud and introduced its TRI5 breast cancer risk assessment AI tool.",
+  "location": "Nijmegen, Netherlands",
+  "nyc": false,
+  "why_relevant": "Developing medical AI deployment frameworks and risk models is highly relevant to machine learning applied to physiological data and health tech.",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVV9LM1VWaExfaFNLanZHQ1k4QTdfd09STWlPNWhwbjZmR3pOQkRONkdlOGk3RUdPV3hVZVZHY3kzRXRqMS1zaHM1Zm9IRTFzdmVDYlRlc2xYUGVURDJ5WUg2XzQwTVpEUjVlOHBOcjA1ODY3Y1M1d0ZxX29fQmg5Z0tSUkhaRmZlSUZqeHFpQzdVQzFNeWJZ?oc=5"
+ }
+]
