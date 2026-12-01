@@ -1,32 +1,32 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "leads": [
   {
-   "company": "Neuralink",
-   "signal": "fda",
-   "detail": "Neuralink has been approved by the FDA to begin the LINK Pivotal Study for its implantable brain-computer interface.",
+   "company": "Grey Matter Neurosciences",
+   "signal": "research",
+   "detail": "Grey Matter Neurosciences unveiled its FUSion One transcranial low-intensity focused ultrasound helmet and is gearing up for its first clinical study on treatment-resistant depression in 2027.",
+   "location": "Toronto, Canada",
+   "nyc": false,
+   "why_relevant": "This company builds non-invasive neuromodulation hardware and software combining dense ultrasound transducer arrays with automated positioning, offering direct synergy with a biosignal-ML and neuromodulation background.",
+   "link": "https://betakit.com/grey-matter-unveils-depression-fighting-ultrasound-helmet-as-to-gears-up-for-clinical-trial/"
+  },
+  {
+   "company": "Apricity Robotics",
+   "signal": "funding",
+   "detail": "Apricity Robotics raised US$16.1 million in Series A funding led by JumpStart Ventures to support hardware and software development, clinical evaluations, and regulatory submissions for its robotic ultrasound assistant.",
+   "location": "Dublin, Ohio, USA",
+   "nyc": false,
+   "why_relevant": "Though focused on cardiac ultrasound rather than direct neural interfaces, its heavy emphasis on hardware-software integration, automated probe positioning, and AI capabilities strongly aligns with advanced medical robotics and biosignal processing.",
+   "link": "https://htworld.co.uk/news/robotics/apricity-robotics-raises-us16-1-million-for-robotic-ultrasound-assistant-htsu26/"
+  },
+  {
+   "company": "Ixana",
+   "signal": "funding",
+   "detail": "Ixana disclosed $19 million in total funding to scale wireless chips and enter mass production for AI wearables.",
    "location": "",
    "nyc": false,
-   "why_relevant": "As a leading BCI company starting a major pivotal trial, it offers cutting-edge opportunities in invasive neuromodulation and neural signal decoding.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDNhc1k0ZkdsU0NIZC14NnhYMjJCVUtrTG1qSnh2bWNpNUpPYWllb0d1TnJEaXJBN2Rqd3puREF2T2Q4dDNBWHFfV3htM1lFNjZhX3p1LTh5S1hDZkVZSEczSlJCY2RGWlhDMTFrbUEtdDJuQUkwaUJJUmtJSTFvZnVTMnNFTmlmNU92WW1kTzM?oc=5"
-  },
-  {
-   "company": "Zhejiang University research team",
-   "signal": "research",
-   "detail": "Chinese researchers developed the DeepAxtiv implantable BCI system for treatment-resistant depression, demonstrating remission in an initial clinical study.",
-   "location": "Hangzhou, China",
-   "nyc": false,
-   "why_relevant": "Working on closed-loop brain stimulation and BCI signal processing provides direct application for advanced biosignal-ML and neuromodulation research.",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VTUViVUtWUXJnR3lMMVhmeXRqYUlNT2NxbVpMNmgweVpiRnNNOEk0WlhGbFhVZ0p6VHJ1RXNQWGUwSmREQXk1SlZPdDMzWEREZ1FEZGJETG1pTmpzTHNQRzR6OWRPYTJiR3l3cEc5Y0RuUFExUzB5Mmg1NDhGdw?oc=5"
-  },
-  {
-   "company": "ScreenPoint Medical",
-   "signal": "expansion",
-   "detail": "ScreenPoint Medical launched MammoCloud and introduced its TRI5 breast cancer risk assessment AI tool.",
-   "location": "Nijmegen, Netherlands",
-   "nyc": false,
-   "why_relevant": "Developing medical AI deployment frameworks and risk models is highly relevant to machine learning applied to physiological data and health tech.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVV9LM1VWaExfaFNLanZHQ1k4QTdfd09STWlPNWhwbjZmR3pOQkRONkdlOGk3RUdPV3hVZVZHY3kzRXRqMS1zaHM1Zm9IRTFzdmVDYlRlc2xYUGVURDJ5WUg2XzQwTVpEUjVlOHBOcjA1ODY3Y1M1d0ZxX29fQmg5Z0tSUkhaRmZlSUZqeHFpQzdVQzFNeWJZ?oc=5"
+   "why_relevant": "Their proprietary Wi-R chip technology for low-power wireless wearable streaming provides foundational hardware architecture relevant to high-throughput neural and physiological signal telemetry.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlczT19zOUM5RXJ6NFF4VmMyUHlwMWstbzdMSWJqSTg4eU10UnJpSHUwdXZXMWdKSzJuZFAyXzRkbE02OGh6Y25pR2VYQUhFYXVBNXRWbzkzSXY1cGZRMENGNGlTTnBUeGNlU1VJdmxVd3JJcXpIZDBkUDBwR1Mzai1ObzVIVmR4S2pjWE5kaEVFcUxsampJR3NBMHFTbVh2Z0tjT256ZU4"
   }
  ]
 }

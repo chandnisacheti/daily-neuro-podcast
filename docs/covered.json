@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-11-24",
-  "titles": [
-   "Paradromics taps Nvidia to bring on-device speech AI to brain-computer interfaces - MassDevice",
-   "Siemens Healthineers Receives FDA De Novo Authorization for MS Blood Test - GenomeWeb",
-   "Vire Health Launches Women’s Health Wearable, Backed by Oura Founders - Femtech Insider",
-   "China moves to lead global brain-computer interface standards, challenging Neuralink - 디지털투데이",
-   "Exicure X-CUE Smart Glasses: $500,000 for Parkinson’s - shattered.io"
-  ]
- },
- {
   "slug": "2026-11-25",
   "titles": [
    "CGI Brain Bleed AI Wins EU Certification With No Accuracy Data; Study Implies 1 in 9 Flags Is Real - Tech Times",
@@ -67,6 +57,16 @@
    "Chinese researchers develop BCI system for treatment-resistant depression - China Daily",
    "RMIT spinoff targets US nod for gel-free ECG patch - MobiHealthNews",
    "ScreenPoint Launches MammoCloud and Unveils TRI5 Breast Cancer Risk AI - Unite.AI"
+  ]
+ },
+ {
+  "slug": "2026-12-01",
+  "titles": [
+   "J&J nabs FDA approval for faster Varipulse Pro pulsed field ablation system - MassDevice",
+   "Grey Matter unveils depression-fighting ultrasound helmet as it gears up for clinical trial - BetaKit",
+   "Apricity Robotics raises US$16.1 million for robotic ultrasound assistant - Health Tech World",
+   "One in Three Young Adults Turn to AI Chatbots for Mental Health Support",
+   "US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 820 cr - People Matters - HR News"
   ]
  }
 ]
