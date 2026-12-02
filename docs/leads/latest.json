@@ -1,32 +1,32 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "leads": [
   {
-   "company": "Grey Matter Neurosciences",
-   "signal": "research",
-   "detail": "Grey Matter Neurosciences unveiled its FUSion One transcranial low-intensity focused ultrasound helmet and is gearing up for its first clinical study on treatment-resistant depression in 2027.",
-   "location": "Toronto, Canada",
+   "company": "Neurava",
+   "signal": "funding",
+   "detail": "Neurava raised an oversubscribed $3.5 million private financing round led by Ecphora Capital to support FDA clearances and market readiness.",
+   "location": "Baltimore, MD, USA",
    "nyc": false,
-   "why_relevant": "This company builds non-invasive neuromodulation hardware and software combining dense ultrasound transducer arrays with automated positioning, offering direct synergy with a biosignal-ML and neuromodulation background.",
-   "link": "https://betakit.com/grey-matter-unveils-depression-fighting-ultrasound-helmet-as-to-gears-up-for-clinical-trial/"
+   "why_relevant": "As a biosignal-ML / neuromodulation student, you can leverage your background in physiological signal processing to help advance their multimodal wearable algorithms for seizure and cardiorespiratory risk monitoring.",
+   "link": "https://www.morningstar.com/news/pr-newswire/20261201ph07739/neurava-raises-35-million-to-advance-fda-clearances-and-market-readiness-of-novel-epilepsy-monitoring-platform"
   },
   {
-   "company": "Apricity Robotics",
-   "signal": "funding",
-   "detail": "Apricity Robotics raised US$16.1 million in Series A funding led by JumpStart Ventures to support hardware and software development, clinical evaluations, and regulatory submissions for its robotic ultrasound assistant.",
-   "location": "Dublin, Ohio, USA",
+   "company": "Medtronic",
+   "signal": "fda",
+   "detail": "Medtronic gained FDA approval for a new radial artery wrist access approach for its renal denervation blood pressure treatment system.",
+   "location": "Dublin, Ireland",
    "nyc": false,
-   "why_relevant": "Though focused on cardiac ultrasound rather than direct neural interfaces, its heavy emphasis on hardware-software integration, automated probe positioning, and AI capabilities strongly aligns with advanced medical robotics and biosignal processing.",
-   "link": "https://htworld.co.uk/news/robotics/apricity-robotics-raises-us16-1-million-for-robotic-ultrasound-assistant-htsu26/"
+   "why_relevant": "This regulatory milestone demonstrates active product pipeline expansion in interventional medical devices where real-time physiological monitoring and signal processing play crucial roles.",
+   "link": "https://www.medtechdive.com/news/medtronic-gains-fda-nod-for-renal-denervation wrist-access/876069/"
   },
   {
-   "company": "Ixana",
+   "company": "Polarity Surgical",
    "signal": "funding",
-   "detail": "Ixana disclosed $19 million in total funding to scale wireless chips and enter mass production for AI wearables.",
+   "detail": "Polarity Surgical raised $10.5 million in a seed round for its MRI-guided surgical robot.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Their proprietary Wi-R chip technology for low-power wireless wearable streaming provides foundational hardware architecture relevant to high-throughput neural and physiological signal telemetry.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlczT19zOUM5RXJ6NFF4VmMyUHlwMWstbzdMSWJqSTg4eU10UnJpSHUwdXZXMWdKSzJuZFAyXzRkbE02OGh6Y25pR2VYQUhFYXVBNXRWbzkzSXY1cGZRMENGNGlTTnBUeGNlU1VJdmxVd3JJcXpIZDBkUDBwR1Mzai1ObzVIVmR4S2pjWE5kaEVFcUxsampJR3NBMHFTbVh2Z0tjT256ZU4"
+   "why_relevant": "Your training in biomedical engineering algorithms and control systems maps directly onto developing software and processing pipelines for advanced image-guided surgical robotics.",
+   "link": "https://www.axios.com/pro/health-tech-deals/2026/12/01/polarity-surgical-10m-seed-round"
   }
  ]
 }
