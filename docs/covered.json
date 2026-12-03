@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-11-26",
-  "titles": [
-   "Neuralink Receives FDA Approval to Launch LINK Pivotal Study - Neuralink",
-   "Southeast Asia-rooted Lumius raises $4.5M seed for 3D ultrasound - TNGlobal",
-   "Salvia BioElectronics Receives €25M in Debt Funding From EIB - FinSMEs",
-   "DeepHealth wins FDA clearance for AI tool that predicts cancer risk - MobiHealthNews",
-   "Brain Predicts Spoken Mandarin Differently Than English"
-  ]
- },
- {
   "slug": "2026-11-27",
   "titles": [
    "Altair Lands $100 Million Series A to Build Cellular Links for AI Wearables - BigGo Finance",
@@ -67,6 +57,16 @@
    "Oura Knicks Partnership Expands to Garden Concerts as Suit Challenges Ring's Sleep-Stage Claims - Tech Times",
    "Exclusive: Polarity Surgical raises $10.5M for MRI-guided surgical robot - Axios",
    "BrainPatch eyes US, India and China expansion - Business Weekly"
+  ]
+ },
+ {
+  "slug": "2026-12-03",
+  "titles": [
+   "BCI SONICS Announces Nearly US$42 Million in Cumulative Funding, Outlines NeuroAI Strategy - BioSpace",
+   "Abbott wins FDA approval for next-generation LAA occluder",
+   "Grey Matter Neurosciences unveils its revolutionary non-invasive brain stimulation platform, FUS•ion One - BioSpace",
+   "BioIntelliSense Receives FDA Clearance for BioButton® Pro System, Adding Continuous Single-Lead ECG Plus SpO2 to Its Wearable Monitoring Platform Approaching 1 Million Patients Monitored - Business Wire",
+   "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare - EU-Startups"
   ]
  }
 ]

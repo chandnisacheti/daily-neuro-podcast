@@ -1,0 +1,74 @@
+[
+ {
+  "company": "BCI SONICS",
+  "signal": "funding",
+  "detail": "BCI SONICS announced nearly $42 million (approaching RMB 300 million) in cumulative funding, led by HongShan and Yunqi Partners, to support product development and clinical research.",
+  "location": "Shanghai, China",
+  "nyc": false,
+  "why_relevant": "As a BME student focused on biosignal-ML and neuromodulation, working on their AI-ultrasound brain-computer interface and 'NeuroAI' platform offers direct exposure to closed-loop neural decoding and non-invasive ultrasound stimulation.",
+  "link": "https://www.biospace.com/press-releases/bci-sonics-announces-nearly-us-42-million-in-cumulative-funding-outlines-neuroai-strategy"
+ },
+ {
+  "company": "Grey Matter Neurosciences",
+  "signal": "research",
+  "detail": "Grey Matter Neurosciences unveiled its FUS•ion One wearable transcranial low-intensity focused ultrasound system and announced an upcoming clinical study for treatment-resistant depression in 2027.",
+  "location": "Toronto, Canada",
+  "nyc": false,
+  "why_relevant": "Their wearable focused ultrasound platform provides an exceptional environment for a neuromodulation researcher to work on hardware-software integration and precise deep-brain targeting.",
+  "link": "https://www.biospace.com/press-releases/grey-matter-neurosciences-unveils-its-revolutionary-non-invasive-brain-stimulation-platform-fus-ion-one"
+ },
+ {
+  "company": "Neurava",
+  "signal": "funding",
+  "detail": "Neurava raised $3.5 million to advance FDA clearances and market readiness for its novel epilepsy monitoring platform.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Their focus on continuous neurological monitoring aligns well with wearable sensor design and biosignal processing for seizure detection.",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMElGMG5kT1ZBTllPTEJGa055Ul9fTk5FaWc0VnAzVnZVWVgtOEItRmNDM2Rsc3RTZzI3SWdkb00xdjFuX1RxNDlqQldvc1NqNnpYbk44U3p2ai12UkJyTmE2ejd1bFhoWHNWdEx1LW8tUEMtSEQ4VlpyNlpka0RxY1l3UFU5YmNfZ09McUNaRkc3YU5ENHhScmJWT0preXlEZlFBRnJOb0FvWTBKTVE0alR1QTJHQkdYZHJfY2tjWFNyYzlPeXlUNTMtelY0MWVyNEE?oc=5"
+ },
+ {
+  "company": "BioIntelliSense",
+  "signal": "fda",
+  "detail": "BioIntelliSense received FDA clearance for its BioButton Pro System, adding continuous single-lead ECG and SpO2 monitoring to its wearable platform.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Gaining hands-on experience with high-resolution physiological wearable data pipelines and FDA-cleared biosensors is highly relevant for medical wearable engineering.",
+  "link": "https://www.businesswire.com/news/home/20261202232221/en/BioIntelliSense-Receives-FDA-Clearance-for-BioButton-Pro-System-Adding-Continuous-Single-Lead-ECG-Plus-SpO2-to-Its-Wearable-Monitoring-Platform-Approaching-1-Million-Patients-Monitored"
+ },
+ {
+  "company": "Renerva",
+  "signal": "funding",
+  "detail": "Renerva secured $1.5 million to advance its nerve pain implant towards FDA submission.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Working on implantable bioelectronic devices gives valuable exposure to peripheral neuromodulation and translating neural interfaces to clinical trials.",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUQtOXNiWDdMYnlxeG0xOGoxOTVxa1RoRkVidzdySjl2OFZ4alM5bHV4Rko4d0lUbzBuLUJHdGRnREdCZ0RhYlY5a0FoSUtmQ3NvVVA5LWRvcnp3VkZ2Q3hkSmFCTEF6Nkd3QlBXLXp4cXdqTTg1RjhMYVFuWW1PcFJIcGtjdnljcWJUSjhWejFaSXlsd1BYS0RDYURyOE5nOWRtSFRHSkJYaXhvaUREZHNvdVRUTDRVblE?oc=5"
+ },
+ {
+  "company": "NeuraNova",
+  "signal": "funding",
+  "detail": "NeuraNova closed a $3.6 million oversubscribed financing round following FDA clearance to accelerate the expansion of its neurotechnology platform.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "The combination of fresh funding and recent regulatory clearance signals an expanding team that could use engineering interns for their growing neurotech platform.",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZG9DLW9xQS14b0pDZl9tLWRJU0tZRk5Gblh3YWdXaEhQSnkzNTE5S0VtalgzdlR2QzNCTlR4MGh4cVF3MXFKUTR2U2xsZEgtczZBRGhxV2pDU2o1bXZBQ18wSkdIT0N0Z1k2UGFodG9EdDBEZjlPNlk2Z0d0dTFDeXBXaEpVTUQ3TVoxUUVsckV5ZGM?oc=5"
+ },
+ {
+  "company": "Johnson & Johnson",
+  "signal": "expansion",
+  "detail": "Johnson & Johnson invested $850 million to expand manufacturing facilities in California and Puerto Rico as part of a $55 billion commitment.",
+  "location": "California, USA / Puerto Rico",
+  "nyc": false,
+  "why_relevant": "Scale and infrastructure expansion at a major medtech leader open potential R&D and device manufacturing internship tracks for biomedical engineers.",
+  "link": "https://www.medtechdive.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876193/"
+ },
+ {
+  "company": "Berlin Heals",
+  "signal": "funding",
+  "detail": "Berlin Heals raised $38 million in a Medtronic-led financing round to advance its bioelectronic medical technology.",
+  "location": "Berlin, Germany",
+  "nyc": false,
+  "why_relevant": "Gaining exposure to electroceuticals and bioelectronic neuromodulation backed by strategists like Medtronic directly intersects with advanced BME coursework.",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWVlkejJIQnpPbEZ0Smp1VGtGbUZjV1ZPbnJrUFZzWXdaM3ZKaXlfR2tzSkVxS01TV082dUZxLXhjTWVkdVdtZGpybWQtYmMwblNJUkF6bHZQOHJWMVg2NlZaMjBUb2JEcURrTndBS0YtcWtWZjNnSXNTQ0JqVDU1ajd1cnFNME1iUGh4VDU2X0pHeGdlajRneXE3dTlHcjByUGc?oc=5"
+ }
+]
