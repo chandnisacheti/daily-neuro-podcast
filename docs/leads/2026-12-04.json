@@ -1,0 +1,128 @@
+[
+ {
+  "company": "Paradromics",
+  "signal": "research",
+  "detail": "Paradromics demonstrated real-time speech decoding in human trials using its Connexus brain-computer interface under an FDA Investigational Device Exemption.",
+  "location": "USA",
+  "nyc": false,
+  "why_relevant": "Highly relevant for engineering intracortical BCI systems, neural signal processing, and real-time speech decoding algorithms.",
+  "link": "https://www.mpo-mag.com/breaking-news/paradromics-achieves-real-time-speech-with-connexus-brain-computer-interface/"
+ },
+ {
+  "company": "Sabi",
+  "signal": "research",
+  "detail": "Neurotechnology startup Sabi launched BrainLLM, an AI model designed to translate raw brain signals into actionable data for AI systems.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Directly applies machine learning to decode complex neural biosignals into functional representations.",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbVhMVDRFTTZLazB2QlFvYUVyNlNfNkxleEpyRFR0VGU3d2pQajNIeXNlc2VvM3QwZWJDWWM0aTkwMWlpOURIaVE4NWRkaXljc1VCVnozYVNENWp1V3BCaFBSSTBhR01Ucm1YS2tIQjNCQjh0OVdZYVhjMjVjWnZSRGpuWERxU3NxMGN5a0xVdEVxWGk3TDNENmFPLTloN21OaWFmU1U3QmRGbVNEaGlnQWM5NnctaXdJLVViOTR4MzVSTWl5THdsc1BQZmF2OXh0XzE4ckhrWkxvVi1RMVRoQ19CdVd6ZnV3RUVGaA?oc=5"
+ },
+ {
+  "company": "Zhejiang University",
+  "signal": "research",
+  "detail": "Researchers at Zhejiang University achieved positive therapeutic outcomes in early trials using brain-computer interfaces for treatment-resistant depression.",
+  "location": "China",
+  "nyc": false,
+  "why_relevant": "Provides insights into clinical neuromodulation, deep brain stimulation paradigms, and therapeutic closed-loop BCIs.",
+  "link": "https://www.scmp.com/news/china/science/article/3376818/chinese-brain-implants-used-treat-depression-achieve-100-efficacy-early-trials?pgtype=live"
+ },
+ {
+  "company": "Neurava",
+  "signal": "funding",
+  "detail": "Neurava raised $3.5 million to advance its wearable technology focused on monitoring epilepsy and seizure risk.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Combines non-invasive wearable sensors with biosignal processing to detect neurological events.",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMk5PaldjM083N2R4NVNqVktkSWk1SU1NRGhqdGZOVEs0SjdhSFFfNHpsbExEdkhMR2JfJi1ZY2phSHVyTm5xVmJPaXFKa1FtaGxndG5FQmFoZ291em9MOHJsNFF0b251TWJfa0F6SGNBeWZmaU41by1ONkZ5djBka1FreWFLblQtZEdXVFVtWmlhWm1iRHRfbHV6T1pvZw?oc=5"
+ },
+ {
+  "company": "Synaptive",
+  "signal": "research",
+  "detail": "Synaptive is redesigning EEG electrode technology to improve signal quality and accessibility across all hair types.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Focuses on wearable EEG sensor design and solving real-world impedance and signal acquisition challenges.",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZXhYbzVxdU5BbDJBM2Zub3pYWTFkeUN0V19kRGx6N1N1RmJpWC1RYlR1cWdBUk1KRlpKSEJ5WHpJdFJxN3ZrRGIwVXpIY2c1VkxsMkNTYi1ieEZYM0t3ZkFrTjkyMnZRZ0Y1UkxrY2t0MXB3bTRhUkZhNlV4MWRRNnhKbmVCZ0E0eWw0UjlHSER2Mlg1SlRJSl9PRXhvdFp4MmE0YjZBRQ?oc=5"
+ },
+ {
+  "company": "Bci Sonics",
+  "signal": "funding",
+  "detail": "Bci Sonics announced $42 million in funding to propel its neurotechnological development.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Offers research and development opportunities in focused ultrasound neuro-interfacing and neuromodulation.",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yZzIxQXVUX3J1M3NQQ2lMY25vMVU3bFJnUXJHSkRBZWR2NnFtQm40a1QtelNDT2NibGxuME1vc2JuTFlOT2dYQ09WRnZKczlDTXRpWV9QTGRlNlVfem1yYXZtaE9LUWhienl4bUFQUVc4Nk5BNWc?oc=5"
+ },
+ {
+  "company": "Neuralink",
+  "signal": "fda",
+  "detail": "Neuralink secured FDA approval for a clinical trial evaluating its brain implant aimed at restoring visual function.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Leading high-density invasive brain-machine interface platform involving bio-signal processing and neural prosthetics.",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTFzRW5FeE40UXdBb0pKVVVZbkExN2dBQkJGc2w5RXFsVUlZaUhYZTlqQzZZdS1PX09UVVdLTlFRU0czWU55bFM2MndWdWJDUFBSTkFZRTBsaHdJQ1JzZklaVUxLZDdQb3ZmMjJ5MlgzUWE5ZjcyZ3N0ZzNUdkh3ZklOWDdKS3Ywc0R0V0hFekhSTmYyZkQ4?oc=5"
+ },
+ {
+  "company": "NeuraNova",
+  "signal": "funding",
+  "detail": "NeuraNova closed $3.6 million in oversubscribed financing following FDA clearance to expand its neurotechnology platform.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Provides exposure to regulatory-cleared medical device software and hardware in neurotechnology.",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnkxWk1OOVBjMEJtakJWMzhJRzBfUjNKTUxwQlcwQjR0Y05WcENLQWVjTFdKNFN1UFktYUhFV2Y1MTJ0eXZqZm8wTkw3UWRkMVdFc3l0VVpBb0JkVE5NRGI2QWRmeHBxNkNPampfSGw0dElFVjlzZjZTWE5PcnhsdXNRXzF1bTljMHRsbHdxWkZ6Ymw1ZXk4ek1MZ090eHJRemVJUy1LRExlMjdqNE5aYWpfLXgwYkhQYlh1YmdVRENEUFFNOWs5MG04VG9Pbm5ldEpOVXg2eXEtX3RVSkZOQ0RadWRodGFxa3dVUC1VcmRrUFhLY1c4R3JFdw?oc=5"
+ },
+ {
+  "company": "Happy Health",
+  "signal": "fda",
+  "detail": "Happy Health received FDA 510(k) clearance for its Happy Ring to continuously monitor blood pressure without a cuff.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Direct application of wearable photoplethysmography and biosignal processing algorithms for cuffless vitals monitoring.",
+  "link": "https://cwibc.co.id/en/happy-health-fda-ring-clearance"
+ },
+ {
+  "company": "KALA BIO",
+  "signal": "acquisition",
+  "detail": "KALA BIO signed a letter of intent to acquire FDA-cleared wearable health monitoring technology from Alio, Inc.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Combines physiological wearable monitoring hardware with commercial medtech scale-up efforts.",
+  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOLXpzamZOSmN6MGxQYmQyRDlVQ043YlZsNzItSElYbGpVRm9YSnFDaUY4UmJLME4tdUthNmNWNThCdktJNS1LanFPOEtBU2RWNzVBZVByQk1nRzQzZ3k1bWw1aXA4U0Z1a2hqbW5MWmdkUmx1aURndXhzbkJ6QXpyb1ZIbXU1cXEtYUJBSjdXM3MzOVZqRmtmcWFmSmhiZkpQQWl5aFljcXFGOVNLS2F6T1ppT2dXN1FLVHNhZTY4RzV0VktiMGlrYXFpdExaNjV1alVfUjdROU9sOEg3VHljdS1CbWlwSG01YjVRMFdERWNpZFR1NUFiZEdJMGFMVjBXQWhQQ1Z5WnpaX3hBcGk4?oc=5"
+ },
+ {
+  "company": "VDyne",
+  "signal": "funding",
+  "detail": "VDyne raised $167 million to support a pivotal trial for its transcatheter tricuspid valve replacement device.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Relevant for cardiovascular medical device engineering, mechanical design, and clinical trial instrumentation.",
+  "link": "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/"
+ },
+ {
+  "company": "Blackbird Health",
+  "signal": "funding",
+  "detail": "Blackbird Health secured $32 million in Series B funding for its hybrid pediatric mental health platform.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Applies digital health technology and machine learning to pediatric mental health metrics.",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTlyTlNFa055U3pKZWt5YWphYTQ2akFMdjgzV2Q1dXFiQmxnN3JuUFZqMEtQaU1kM1hWdUxTVEJmTjNnZDFiUHZzelFCSVU1NXRBQm93OGtkQVlYcXZkZnJGamtmX2V1UnI4MVVKX1hxTXVVemVhMXloSEFlb1dqbmRUUEtUV3V4MW5YVmxuSXZVVGN4UVE?oc=5"
+ },
+ {
+  "company": "Legion Health",
+  "signal": "funding",
+  "detail": "Legion Health raised $17 million to expand its AI-assisted psychiatric prescription renewal platform.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Demonstrates clinical AI application in automation and digital health systems.",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWkpIaWh4MDJkXzF2ZDZHdjhEeDFCS2RLLTBveFpHTEVucEVUM0NqanZwTy1RckYtSk45U0V1cXdtT0M4NWQ1MWVkbHd1QXgzR1FBZEM5X21RZWFKNklsdlpIZEd1SzBWcTFmd3hJN1lXTG52eXdLb2JEa3YxX3VVcnozS1pfZmpLOGNsSHZPWXJ0WElObVVMcW4xRXU4akFjWUwzVEdhODk?oc=5"
+ },
+ {
+  "company": "Flo Health",
+  "signal": "acquisition",
+  "detail": "Flo Health acquired Elektra Health to scale virtual perimenopause care solutions.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Relevant for health monitoring software applications and predictive health analytics.",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmRlZXN2OXFLZms2UEVkUTlIUktCcFZmeUNQTzZYenpGZ28zWlN6T05jeGhKczJMUEFOVGluOFhRSmdMaU5nNWlRSU5pak9VUy1scmxuR1MxM2xRb1Y1emkxUk9DcndiMFU2NlJqekJ6MEF0SnNVa2JUQUZ4aUtXQU96QkNUZTlndmRUVkNEMThZdFZ5ZWFheQ?oc=5"
+ }
+]
