@@ -1,0 +1,211 @@
+WEBVTT
+
+00:00:02.786 --> 00:00:04.381
+<v Nora>Good morning, Chandni!
+
+00:00:04.381 --> 00:00:07.063
+<v Theo>Happy Saturday, December fifth, 2026.
+
+00:00:07.063 --> 00:00:11.340
+<v Nora>Five stories today: three in neurotech, two in health tech.
+
+00:00:11.340 --> 00:00:19.170
+<v Theo>We have non-invasive brain physics in Asia, some wild consumer claims, and a major hospital-device face-off.
+
+00:00:19.170 --> 00:00:21.997
+<v Nora>Okay, first up: who expanded this week.
+
+00:00:21.997 --> 00:00:32.799
+<v Theo>Story one of five. China-based neurotech startup Gestala just closed a forty-five million dollar round to build ultrasound brain-computer interfaces.
+
+00:00:32.799 --> 00:00:38.237
+<v Nora>Forty-five million! That is a massive bet on functional ultrasound, or fUS.
+
+00:00:38.237 --> 00:00:52.011
+<v Theo>It is. And it makes sense why capital in China is pointing there. With functional ultrasound, you are essentially using high-frequency acoustic waves to map changes in cerebral blood volume.
+
+00:00:52.011 --> 00:01:01.653
+<v Nora>Right, hemodynamics. Instead of drilling through the skull to plant microelectrode arrays like Neuralink, you stay outside the brain.
+
+00:01:01.653 --> 00:01:18.618
+<v Theo>Well, the physics are tricky. The skull bone heavily scatters and attenuates high-frequency ultrasound. Unless you have an acoustic window or massive computational phase correction, getting clean signals transcranially is really hard.
+
+00:01:18.618 --> 00:01:29.492
+<v Nora>But the spatial resolution blows EEG out of the water! You can resolve neural activity down to hundreds of micrometers without an invasive craniotomy.
+
+00:01:29.492 --> 00:01:48.994
+<v Theo>Sure, the spatial resolution is great, but remember: you are measuring blood flow, not action potentials. That means your temporal latency is measured in seconds, not milliseconds. Still... forty-five million gives them real runway to build dedicated transducer arrays.
+
+00:01:48.994 --> 00:01:57.331
+<v Nora>Exactly. China is actively backing fUS because avoiding brain surgery means a radically faster clinical trial path.
+
+00:01:57.331 --> 00:02:09.220
+<v Theo>We will see if they can manage the acoustic energy without heating the tissue. But Gestala proves non-invasive vascular physics is now a serious sovereign priority.
+
+00:02:09.220 --> 00:02:19.819
+<v Nora>Story two of five. Staying with hardware platforms, brain-interface startup Alljoined just filed paperwork to raise eighteen point seven million dollars.
+
+00:02:19.819 --> 00:02:29.379
+<v Theo>Eighteen point seven million. In a market where venture capital has been pretty stingy with deep-tech hardware, that filing caught my eye.
+
+00:02:29.379 --> 00:02:44.550
+<v Nora>Definitely. Private equity and early-stage funds have spent the last two years hiding in software wrappers. So seeing an eighteen-million-dollar-plus hardware filing says someone is still willing to fund the foundation.
+
+00:02:44.550 --> 00:02:54.595
+<v Theo>You kind of have to. Everyone wants downstream neuro applications, but you cannot process a signal you never cleanly captured in the first place.
+
+00:02:54.595 --> 00:02:57.781
+<v Nora>Do we know their exact interface modality yet?
+
+00:02:57.781 --> 00:03:12.536
+<v Theo>The filing keeps the specific electrode architecture close to the vest. But whether it is micro-electrocorticography grids or high-density endovascular arrays, custom silicon and lead manufacturing burn cash fast.
+
+00:03:12.536 --> 00:03:25.352
+<v Nora>Oh, absolutely. Prototyping neural hardware is not like spinning up an app on AWS. You need cleanrooms, biocompatibility testing, and animal models before you even sniff an FDA meeting.
+
+00:03:25.352 --> 00:03:33.596
+<v Theo>My read is that institutional investors are finally accepting that reality. You can't skip the five-year hardware slog.
+
+00:03:33.596 --> 00:03:43.017
+<v Nora>Story three of five brings us into interventional medtech. Boston Scientific just scored FDA approval for its Seismiq four-C-E catheter.
+
+00:03:43.017 --> 00:03:55.555
+<v Theo>This is intravascular lithotripsy, or IVL. Basically, using sonic pressure waves to break up calcified blockages inside coronary arteries before an interventionalist places a stent.
+
+00:03:55.555 --> 00:04:01.166
+<v Nora>And here is the business punchline: this goes straight after Johnson and Johnson.
+
+00:04:01.166 --> 00:04:08.994
+<v Theo>Big time. J and J has dominated this space, essentially holding a commercial monopoly on IVL catheters until now.
+
+00:04:08.994 --> 00:04:25.759
+<v Nora>Right! When an artery is calcified, it is as hard as concrete. A regular balloon catheter can tear the vessel wall if you push too hard. IVL creates localized acoustic shockwaves that fracture the calcium while leaving the soft tissue intact.
+
+00:04:25.759 --> 00:04:35.318
+<v Theo>Boston Scientific moved fast here. Wall Street analysts at Leerink are already calling Seismiq an underappreciated upside for their stock.
+
+00:04:35.318 --> 00:04:47.823
+<v Nora>And hospital cath labs are going to love it. Having a second FDA-approved vendor means procurement directors finally have leverage to negotiate device pricing against J and J.
+
+00:04:47.823 --> 00:04:56.184
+<v Theo>The takeaway here is simple: Boston Scientific executed on regulatory speed, and the IVL monopoly is officially over.
+
+00:04:56.184 --> 00:05:00.900
+<v Nora>That’s the expansion deals. Now: Neural Wearables and Claim Watch.
+
+00:05:00.900 --> 00:05:13.191
+<v Theo>Story four of five. Neurotech startup Sabi announced their BrainLLM model, alongside a baseball cap they claim will let you prompt artificial intelligence just by thinking.
+
+00:05:13.191 --> 00:05:31.627
+<v Nora>Okay, this one made me sit up. Fifty million dollars in seed funding led by Khosla Ventures, with Accel and OpenAI's former product chief on board. They claim hidden sensors in an ordinary fabric cap can read EEG through your hair without any conductive gel.
+
+00:05:31.627 --> 00:05:40.344
+<v Theo>Yeah... cue my skepticism. Fifty million is a monster seed round, but let’s look at the actual data Sabi showed this week.
+
+00:05:40.344 --> 00:05:51.206
+<v Nora>They had a user watch a video of skiing, and their model classified the sport with ninety-six percent confidence from just ten seconds of brain signals.
+
+00:05:51.206 --> 00:06:11.785
+<v Theo>Right. But Chandni knows the difference between passive sensory decoding and active generative prompting. Watching a ski video triggers massive visual evoked potentials across the occipital cortex. That is a sensory response to external stimuli, not someone silently generating a thought.
+
+00:06:11.785 --> 00:06:12.714
+<v Nora>Wait, really?
+
+00:06:12.714 --> 00:06:31.079
+<v Theo>Yes! And even inside their own demo, when the model tried to label the person on screen, it called a snowboarder with fifty-nine percent confidence. In a broader test across forty categories, a single person's recording only got thirty-six percent accuracy.
+
+00:06:31.079 --> 00:06:36.367
+<v Nora>Wait, thirty-six percent? How did they get the high headline numbers then?
+
+00:06:36.367 --> 00:06:44.441
+<v Theo>They pooled the recordings of thirty-one different people watching the exact same clip to hit eighty-one percent.
+
+00:06:44.441 --> 00:06:50.873
+<v Nora>Ha! Okay, fair. You can't strap thirty-one heads together on the subway to draft an email.
+
+00:06:50.873 --> 00:07:02.949
+<v Theo>Exactly. Averaging across thirty-one brains cancels out random EEG noise. But a consumer product has to work on one noisy brain, in real time, through hair, without gel.
+
+00:07:02.949 --> 00:07:11.688
+<v Nora>And Sabi admits the cap has no price, no ship date, and won't even have a public prototype demo until CES twenty twenty-seven.
+
+00:07:11.688 --> 00:07:28.057
+<v Theo>Vinod Khosla argued you can’t do a billion brain surgeries to replace keyboards, which is true. But marketing thought-reading prompts before proving dry-sensor signal stability outside a lab is putting the cart miles ahead of the horse.
+
+00:07:28.057 --> 00:07:36.449
+<v Nora>Sabi has the cash to build custom chips, but consumer mind-reading remains unverified until someone tests it in the wild.
+
+00:07:36.449 --> 00:07:40.264
+<v Theo>From big consumer claims to our local scene: NYC Watch.
+
+00:07:40.264 --> 00:07:49.696
+<v Nora>Story five of five. Flo Health has acquired Elektra Health to expand into telemedicine, though an NYC headquarters is not yet confirmed.
+
+00:07:49.696 --> 00:07:59.615
+<v Theo>Right, neither Elektra's location nor its specific clinical focus is confirmed in the announcement, but the move into telemedicine is official.
+
+00:07:59.615 --> 00:08:13.694
+<v Nora>And while Flo's exact metrics aren't detailed in the report, here is why expanding into telemedicine makes sense: health apps often hit a revenue ceiling, while clinical telemedicine provides a new path.
+
+00:08:13.694 --> 00:08:22.225
+<v Theo>Exactly. Consumer subscription fatigue is real. Telemedicine can bring clinician access and partnerships with health plans.
+
+00:08:22.225 --> 00:08:33.808
+<v Nora>Think about the user journey! Instead of losing users to third-party providers when they need clinical care, a platform can transition them directly into virtual care.
+
+00:08:33.808 --> 00:08:42.131
+<v Theo>It could solve a massive customer acquisition cost problem and gives Flo an immediate bridge into covered clinical care.
+
+00:08:42.131 --> 00:08:52.743
+<v Nora>The lesson here is that consumer health apps only achieve long-term defensibility when they attach themselves to regulated, reimbursed clinical delivery.
+
+00:08:52.743 --> 00:08:54.824
+<v Theo>Now, let’s zoom out to Trends.
+
+00:08:54.824 --> 00:09:00.234
+<v Nora>Looking across the globe today, neurotech capital is visibly splitting in two.
+
+00:09:00.234 --> 00:09:17.851
+<v Theo>On one side, deep-tech investors are backing serious non-invasive physical modalities. We saw Gestala pull forty-five million for functional ultrasound in Asia, specifically targeting hemodynamics to bypass the surgical friction of microelectrode arrays.
+
+00:09:17.851 --> 00:09:40.737
+<v Nora>While on the other side, consumer neural wearables are facing brutal scrutiny. Sabi raised fifty million on unproven foundation-model claims, with questions lingering about real-world performance. Meanwhile, platforms like Flo are putting their money into clinical telemedicine instead of unproven consumer gadgets.
+
+00:09:40.737 --> 00:09:43.643
+<v Theo>That brings us to today's Career Signal.
+
+00:09:43.643 --> 00:09:54.251
+<v Nora>When you are evaluating early-stage neural wearable and health tech startups, look straight past the generative AI and foundation model narrative.
+
+00:09:54.251 --> 00:10:14.812
+<v Theo>Dig into the physical sensor physics and the clinical verification pathway. Rebuilding software prompts is easy. Building dry electrodes that conquer hair impedance, or navigating FDA clearance for vascular catheters like Boston Scientific did, is what creates real enterprise value.
+
+00:10:14.812 --> 00:10:27.091
+<v Nora>Long-term defensibility comes from solving physical biosignal noise and securing clinical reimbursement, not marketing consumer thought-reading ahead of actual hardware.
+
+00:10:27.091 --> 00:10:28.108
+<v Theo>Time to recap.
+
+00:10:28.108 --> 00:10:36.681
+<v Nora>One: China's Gestala secured forty-five million dollars to advance ultrasound brain interfaces over invasive implants.
+
+00:10:36.681 --> 00:10:43.584
+<v Theo>Two: Brain-interface platform Alljoined filed for an eighteen point seven million dollar raise.
+
+00:10:43.584 --> 00:10:52.520
+<v Nora>Three: Boston Scientific won FDA approval for its Seismiq catheter to challenge Johnson and Johnson's lithotripsy monopoly.
+
+00:10:52.520 --> 00:11:01.602
+<v Theo>Four: Sabi faced skepticism over its fifty-million-dollar EEG cap that lacks a confirmed ship date or independent validation.
+
+00:11:01.602 --> 00:11:06.615
+<v Nora>Five: Flo Health acquired Elektra Health to expand into telemedicine.
+
+00:11:06.615 --> 00:11:17.150
+<v Theo>The common thread? Whether in cardiac shockwaves or neural decoding, real physics and clinical reimbursement always beat slick software promises.
+
+00:11:17.150 --> 00:11:19.112
+<v Nora>Have a great walk, Chandni!
+
+00:11:19.112 --> 00:11:20.492
+<v Theo>Talk to you Monday.

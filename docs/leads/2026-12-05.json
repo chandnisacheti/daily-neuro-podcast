@@ -1,0 +1,110 @@
+[
+ {
+  "company": "Sabi",
+  "signal": "funding",
+  "detail": "Sabi raised a $50 million seed round led by Khosla Ventures to build an EEG-integrated baseball cap and develop its BrainLLM neural decoding model.",
+  "location": "USA",
+  "nyc": false,
+  "why_relevant": "Directly develops non-invasive EEG wearable hardware and machine learning models for real-time neural signal decoding.",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFejVCeDFTTlVMM19YWXI5SzBxWEVkczhTeDRVR01IbmxqRkluWXI0dmVRNVdxWkZnNTRlSnN2Q20yaWFmZ0dMTHkxbTdnUVRMaEhrZVp1b0duVFB3WVRvNmJ5c0t5OXo0WjlvUGM2UHRWV3Y4NzhPcW5NSkg1Zw?oc=5"
+ },
+ {
+  "company": "Gestala",
+  "signal": "funding",
+  "detail": "Gestala raised $45 million in funding to advance its ultrasound brain-computer interface technology.",
+  "location": "China",
+  "nyc": false,
+  "why_relevant": "Pioneers functional ultrasound neuroimaging and neuromodulation interfaces requiring specialized biosignal acquisition and processing.",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnpCYTVDSG9ENlhjamdweFVtRllMbUVJS1VDTFdzWmZrbFlWU2FJa1ItUGRFeENfQVJFRWVxRFpOSFJiY1VWRU9hamUxTGJPYWVkRFltaTc1bjJfYzRwT2NzelJLWHVHaWphWUp5cXF0anJTN1YtaFNGRGFGUUJWWURIYzZ5bmdBRkhCTzVLWE5hMGpXSkE?oc=5"
+ },
+ {
+  "company": "Alljoined",
+  "signal": "funding",
+  "detail": "Brain-interface startup Alljoined filed for an $18.7 million funding raise to develop its neural interface technology.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Emerging neural interface venture developing core hardware and decoding algorithms central to neuroengineering students.",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTl9hNXo0RmZkUGcwZER1NzdMV25Wb0JxNDdoNzJURnFSWmZzX25jdEFfR0VXQkMta3ZwazVoWV9LUU1fRnBTY3BZNU9SWjhDblA1MUZGeFRYUFJabTJGdW9RcnJXd0NhS09ERlNVSWszNm1pNkZ1bHU0MEJOcXZvLW5tOVJCcF9xMThDeTJKdzdTSFU?oc=5"
+ },
+ {
+  "company": "The University of North Carolina at Chapel Hill",
+  "signal": "funding",
+  "detail": "UNC Chapel Hill received a $15 million NSF Expeditions grant to support advanced brain-computer interface research.",
+  "location": "Chapel Hill, USA",
+  "nyc": false,
+  "why_relevant": "Offers large-scale academic research initiatives directly advancing neural signal decoding and BCI system design.",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2TlMzc3RLLXpBUUVkOG9zeVBTNS1RcTRnbnQ0ZGg4YVVfNkNDN2xKYTlUOWZ4emdoWFBzYXVCZ3pLeE1uT0pqT3p6RVVGNk9ja09PaWxGejQtQnNRNDdaTV9MNHk?oc=5"
+ },
+ {
+  "company": "Princeton Engineering",
+  "signal": "funding",
+  "detail": "Princeton Engineering was awarded $15 million in federal funding to spearhead an initiative developing brain-computer interfaces.",
+  "location": "Princeton, USA",
+  "nyc": false,
+  "why_relevant": "Focuses on cutting-edge BCI development, creating research opportunities in neuromodulation and biosignal processing.",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVFVdDIybWtBeDBveU4zV2RRTkVzV21vN1V3VkoxbVpRTV9CYkVoM2c4SU5GTFhjbmozamtaSzFQY19jOHQ0dlUyQ09pdW5YRm1Nc1lQQWN0WnBvYm05U0haSTBLY0RXNW1ocm9VejFjQXh2NDB2OFl0QnNwM0l5b3dvMHYtUy1xRnIwTzVqWExhdmt3R2xacG04TVhMbTNNOWFCZUxIUElSSmZVTkFGMDQycFdlYm9DNmlDTHR5YUwwOVlnUU0tVzFR?oc=5"
+ },
+ {
+  "company": "Velocity AI",
+  "signal": "funding",
+  "detail": "Velocity AI raised nearly $2 million ahead of launching its wearable device and AI strength coach at CES 2027.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Combines physiological wearable hardware with real-time machine learning pipelines to analyze human movement and performance.",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU0NxX2E0VmxYWDg3X2QzbFNjX3RvUzFNTllrOEtBeHd3T2wxTV8tNHJEajhncUJXS2I0S19uRUJGcnVGRGpDYno4YjgyQTlSTzVKNzc3Z24tdDV4RU0yc3RyT0U3eG5rczRJYWZJMlI2R2JFcmFycExyemJYMTl6RFJMWXQwZU5XQzJEcTRjRU9BMXpJUVpDd0x0blFOTlE0QmxTc1poZ3BSZjlqeWR3UjBwcHdOdjdid2oyMkszQ3lnRVFJbkt5WnVzanJNemNUZ1JBMGtvTDlncVN6RGVwXw?oc=5"
+ },
+ {
+  "company": "Oura",
+  "signal": "partnership",
+  "detail": "Oura partnered with Counsel Health to expand its smart-ring biometric wearable platform into telehealth and clinical care delivery.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Leading consumer health wearable company leveraging continuous biosignal data streams for predictive healthcare algorithms.",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZkFHT1E1T1F6TmxYNmZqQkhSNmtuU2JmQlUwWnZjWkFwSHFIaEh5OENaVWJTQXc5bEs1SktGbkhCOU5Yc2RIbEdLTDFoTGpQMi1GTnlNVzVkcDF6d21wMm10YVlmQ1hOMHVsaE9MTG9DZlVGZUU4MmU1ZjVXQlhLc0U3c1YyREZMakc2WU13?oc=5"
+ },
+ {
+  "company": "Boston Scientific",
+  "signal": "fda",
+  "detail": "Boston Scientific secured FDA approval for its Seismiq 4CE intravascular lithotripsy catheter to treat coronary artery disease.",
+  "location": "USA",
+  "nyc": false,
+  "why_relevant": "Major medtech manufacturer expanding interventional device lines, offering large-scale engineering and regulatory internship pathways.",
+  "link": "https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/"
+ },
+ {
+  "company": "Abbott",
+  "signal": "fda",
+  "detail": "Abbott received FDA approval for its next-generation Amulet 360 left atrial appendage occlusion device designed to reduce stroke risk.",
+  "location": "USA",
+  "nyc": false,
+  "why_relevant": "Global medical device leader actively expanding cardiovascular and neurovascular therapeutic implant platforms.",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMGUwUGpKTTBENEcxMTNzQjlpVWxrSEVxQlVjeDJzZi1MX3MzV1ZWNUdMTkhEbnRtV3VscUp6MjZjOHMya3VCdTU4N2pjX3k4bm5PR1hjYXA2OFRqRXUycHFDV0ZkcnZQNmtoWFY1dmlST2hFUjcyUE1oMU9VaUFPMkZtcE9kbU95ODdIZTgyTU5JRWx2MlNQekcza0ZsNW9RUzJpSFJlNGp1NV8xaG9XdHRPb2Q5VE9EV2NpLU42VzlfSjVZLTFN0gHOAUFVX3lxTFBMQWpVWUtOU1JGMTBBUW10U2VnUHFmaFRQWVBtOUszYUpUeGs1X01BUGQya3BFX2JKSzlOTUhMcXRHVEFFOWl5c2g3M3FCSzhMdEVWelZETVlfY2phbm12dEJCekNVakdzSF9sd0l6U2VucXBzbWxXTWt0VFhPR2U0amQyWUtqRm8zbjhHTUhEYnFNQzVfSkZRVVpBR2d3RVA1OWFTV3VNd3pUZXUySnVNYmRsREE1WG9ZR1RIcDdPdXhTOTNaZl9GY2oxeGJn?oc=5"
+ },
+ {
+  "company": "Legion Health",
+  "signal": "funding",
+  "detail": "Legion Health raised $17 million in funding to scale its AI-native psychiatric care network and Northstar clinical platform.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Applies artificial intelligence to psychiatric and neurological clinical care workflows.",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRjRTVlNzeVF3ZWs2YlFuREVBQ19lWURUd2Yxa2dIb3ZXdDgtUFpJLWZHMEdnTGVxaGd1T2w0VXhmRkRzTVRFSkNEdWJEWkVZRHRGQ3N1OTFwcUpYRDVmWnRsNExCc1JxT3RZMWVYREc5SlNfSF9uNGFlTE40LTNXdVczd0hVWmZYV050N1FUV2UtQ1FqTEx3NV9SSHM2X0pqWVpaM0lWUjZ0bXdlSzVBV2pR?oc=5"
+ },
+ {
+  "company": "Fabric",
+  "signal": "acquisition",
+  "detail": "Fabric acquired virtual primary care platform PlushCare and closed a Series B round to expand its clinical care intelligence ecosystem.",
+  "location": "New York, USA",
+  "nyc": true,
+  "why_relevant": "Rapidly growing digital health company utilizing clinical AI models to automate patient symptom analysis and engagement.",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFZINHdCeEd0Zm5mWnNRS0QyQ3NZdl9pcFN2dHF0VjhNOVRqcUhrejFVUnpvZkJzeHhudGRWajlWQlZkeS1HMW94Z1N2TFhBUzVyNzNrN3RoUF95VWhvdEg3VUhPMmxXeWZyTHhNU1FYdDZTSnZZYmlVMGV0Q2ZBN2JfTU15Q2F2OGxEcTVkZkg3N1VpMVE?oc=5"
+ },
+ {
+  "company": "Jacobs Institute",
+  "signal": "fda",
+  "detail": "The Jacobs Institute received FDA clearance for its 3D-printed anatomical vascular models used in medical device testing and planning.",
+  "location": "Buffalo, USA",
+  "nyc": false,
+  "why_relevant": "Provides specialized translational modeling and testing environments for interventional neurological and vascular devices.",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1VRZHZXZXhJWmxDcEpqZTZjT240akp3VXpXTUg5N2otU0RNcGpqQXkxZ1dkb0xPZFNpOXVmREdRV2lWclVpbzNyT29QenIyLXJkbEdlY1FlWUZfeTNfZ3lHRGt6ZU5zamtua2djRjFiSy1oNDhLRjdfZ3VXa0lkSXJiQlF2YjZvNjQwR2NjNHBzSzdweWlsMW44Y29sc2pFWGk0?oc=5"
+ }
+]

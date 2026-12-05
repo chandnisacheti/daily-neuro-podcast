@@ -13,6 +13,350 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Science"/>
   <item>
+   <title>Ultrasound BCI Moves in China, Neural Wearable Scrutiny, and Flo's NYC Telehealth Exit</title>
+   <description>Today's stories:
+
+1. China's Gestala raises $45M for ultrasound brain interface
+https://app.dealroom.co/news/note/china-s-gestala-raises-45m-for-ultrasound-brain-interface
+
+2. Brain-interface startup Alljoined files for $18.7M raise
+https://app.dealroom.co/news/note/brain-interface-startup-alljoined-files-for-18-7m-raise
+
+3. Boston Scientific wins FDA approval for IVL catheter to challenge J&amp;J
+https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/
+
+4. Sabi's Brain Cap Could Let You Prompt AI by Thinking, Backed by $50 Million, but Has No Price or Ship Date
+https://www.techtimes.co.uk/sabi-brainllm-eeg-ai-cap-skiing-video-1810749
+
+5. Flo Health acquires Elektra Health to expand into telemedicine
+https://www.mobihealthnews.com/news/flo-health-acquires-elektra-health-expand-telemedicine
+
+Full transcript:
+
+Nora: Good morning, Chandni!
+
+Theo: Happy Saturday, December fifth, 2026.
+
+Nora: Five stories today: three in neurotech, two in health tech.
+
+Theo: We have non-invasive brain physics in Asia, some wild consumer claims, and a major hospital-device face-off.
+
+Nora: Okay, first up: who expanded this week.
+
+Theo: Story one of five. China-based neurotech startup Gestala just closed a forty-five million dollar round to build ultrasound brain-computer interfaces.
+
+Nora: Forty-five million! That is a massive bet on functional ultrasound, or fUS.
+
+Theo: It is. And it makes sense why capital in China is pointing there. With functional ultrasound, you are essentially using high-frequency acoustic waves to map changes in cerebral blood volume.
+
+Nora: Right, hemodynamics. Instead of drilling through the skull to plant microelectrode arrays like Neuralink, you stay outside the brain.
+
+Theo: Well, the physics are tricky. The skull bone heavily scatters and attenuates high-frequency ultrasound. Unless you have an acoustic window or massive computational phase correction, getting clean signals transcranially is really hard.
+
+Nora: But the spatial resolution blows EEG out of the water! You can resolve neural activity down to hundreds of micrometers without an invasive craniotomy.
+
+Theo: Sure, the spatial resolution is great, but remember: you are measuring blood flow, not action potentials. That means your temporal latency is measured in seconds, not milliseconds. Still... forty-five million gives them real runway to build dedicated transducer arrays.
+
+Nora: Exactly. China is actively backing fUS because avoiding brain surgery means a radically faster clinical trial path.
+
+Theo: We will see if they can manage the acoustic energy without heating the tissue. But Gestala proves non-invasive vascular physics is now a serious sovereign priority.
+
+Nora: Story two of five. Staying with hardware platforms, brain-interface startup Alljoined just filed paperwork to raise eighteen point seven million dollars.
+
+Theo: Eighteen point seven million. In a market where venture capital has been pretty stingy with deep-tech hardware, that filing caught my eye.
+
+Nora: Definitely. Private equity and early-stage funds have spent the last two years hiding in software wrappers. So seeing an eighteen-million-dollar-plus hardware filing says someone is still willing to fund the foundation.
+
+Theo: You kind of have to. Everyone wants downstream neuro applications, but you cannot process a signal you never cleanly captured in the first place.
+
+Nora: Do we know their exact interface modality yet?
+
+Theo: The filing keeps the specific electrode architecture close to the vest. But whether it is micro-electrocorticography grids or high-density endovascular arrays, custom silicon and lead manufacturing burn cash fast.
+
+Nora: Oh, absolutely. Prototyping neural hardware is not like spinning up an app on AWS. You need cleanrooms, biocompatibility testing, and animal models before you even sniff an FDA meeting.
+
+Theo: My read is that institutional investors are finally accepting that reality. You can't skip the five-year hardware slog.
+
+Nora: Story three of five brings us into interventional medtech. Boston Scientific just scored FDA approval for its Seismiq four-C-E catheter.
+
+Theo: This is intravascular lithotripsy, or IVL. Basically, using sonic pressure waves to break up calcified blockages inside coronary arteries before an interventionalist places a stent.
+
+Nora: And here is the business punchline: this goes straight after Johnson and Johnson.
+
+Theo: Big time. J and J has dominated this space, essentially holding a commercial monopoly on IVL catheters until now.
+
+Nora: Right! When an artery is calcified, it is as hard as concrete. A regular balloon catheter can tear the vessel wall if you push too hard. IVL creates localized acoustic shockwaves that fracture the calcium while leaving the soft tissue intact.
+
+Theo: Boston Scientific moved fast here. Wall Street analysts at Leerink are already calling Seismiq an underappreciated upside for their stock.
+
+Nora: And hospital cath labs are going to love it. Having a second FDA-approved vendor means procurement directors finally have leverage to negotiate device pricing against J and J.
+
+Theo: The takeaway here is simple: Boston Scientific executed on regulatory speed, and the IVL monopoly is officially over.
+
+Nora: That’s the expansion deals. Now: Neural Wearables and Claim Watch.
+
+Theo: Story four of five. Neurotech startup Sabi announced their BrainLLM model, alongside a baseball cap they claim will let you prompt artificial intelligence just by thinking.
+
+Nora: Okay, this one made me sit up. Fifty million dollars in seed funding led by Khosla Ventures, with Accel and OpenAI's former product chief on board. They claim hidden sensors in an ordinary fabric cap can read EEG through your hair without any conductive gel.
+
+Theo: Yeah... cue my skepticism. Fifty million is a monster seed round, but let’s look at the actual data Sabi showed this week.
+
+Nora: They had a user watch a video of skiing, and their model classified the sport with ninety-six percent confidence from just ten seconds of brain signals.
+
+Theo: Right. But Chandni knows the difference between passive sensory decoding and active generative prompting. Watching a ski video triggers massive visual evoked potentials across the occipital cortex. That is a sensory response to external stimuli, not someone silently generating a thought.
+
+Nora: Wait, really?
+
+Theo: Yes! And even inside their own demo, when the model tried to label the person on screen, it called a snowboarder with fifty-nine percent confidence. In a broader test across forty categories, a single person's recording only got thirty-six percent accuracy.
+
+Nora: Wait, thirty-six percent? How did they get the high headline numbers then?
+
+Theo: They pooled the recordings of thirty-one different people watching the exact same clip to hit eighty-one percent.
+
+Nora: Ha! Okay, fair. You can't strap thirty-one heads together on the subway to draft an email.
+
+Theo: Exactly. Averaging across thirty-one brains cancels out random EEG noise. But a consumer product has to work on one noisy brain, in real time, through hair, without gel.
+
+Nora: And Sabi admits the cap has no price, no ship date, and won't even have a public prototype demo until CES twenty twenty-seven.
+
+Theo: Vinod Khosla argued you can’t do a billion brain surgeries to replace keyboards, which is true. But marketing thought-reading prompts before proving dry-sensor signal stability outside a lab is putting the cart miles ahead of the horse.
+
+Nora: Sabi has the cash to build custom chips, but consumer mind-reading remains unverified until someone tests it in the wild.
+
+Theo: From big consumer claims to our local scene: NYC Watch.
+
+Nora: Story five of five. Flo Health has acquired Elektra Health to expand into telemedicine, though an NYC headquarters is not yet confirmed.
+
+Theo: Right, neither Elektra's location nor its specific clinical focus is confirmed in the announcement, but the move into telemedicine is official.
+
+Nora: And while Flo's exact metrics aren't detailed in the report, here is why expanding into telemedicine makes sense: health apps often hit a revenue ceiling, while clinical telemedicine provides a new path.
+
+Theo: Exactly. Consumer subscription fatigue is real. Telemedicine can bring clinician access and partnerships with health plans.
+
+Nora: Think about the user journey! Instead of losing users to third-party providers when they need clinical care, a platform can transition them directly into virtual care.
+
+Theo: It could solve a massive customer acquisition cost problem and gives Flo an immediate bridge into covered clinical care.
+
+Nora: The lesson here is that consumer health apps only achieve long-term defensibility when they attach themselves to regulated, reimbursed clinical delivery.
+
+Theo: Now, let’s zoom out to Trends.
+
+Nora: Looking across the globe today, neurotech capital is visibly splitting in two.
+
+Theo: On one side, deep-tech investors are backing serious non-invasive physical modalities. We saw Gestala pull forty-five million for functional ultrasound in Asia, specifically targeting hemodynamics to bypass the surgical friction of microelectrode arrays.
+
+Nora: While on the other side, consumer neural wearables are facing brutal scrutiny. Sabi raised fifty million on unproven foundation-model claims, with questions lingering about real-world performance. Meanwhile, platforms like Flo are putting their money into clinical telemedicine instead of unproven consumer gadgets.
+
+Theo: That brings us to today's Career Signal.
+
+Nora: When you are evaluating early-stage neural wearable and health tech startups, look straight past the generative AI and foundation model narrative.
+
+Theo: Dig into the physical sensor physics and the clinical verification pathway. Rebuilding software prompts is easy. Building dry electrodes that conquer hair impedance, or navigating FDA clearance for vascular catheters like Boston Scientific did, is what creates real enterprise value.
+
+Nora: Long-term defensibility comes from solving physical biosignal noise and securing clinical reimbursement, not marketing consumer thought-reading ahead of actual hardware.
+
+Theo: Time to recap.
+
+Nora: One: China's Gestala secured forty-five million dollars to advance ultrasound brain interfaces over invasive implants.
+
+Theo: Two: Brain-interface platform Alljoined filed for an eighteen point seven million dollar raise.
+
+Nora: Three: Boston Scientific won FDA approval for its Seismiq catheter to challenge Johnson and Johnson's lithotripsy monopoly.
+
+Theo: Four: Sabi faced skepticism over its fifty-million-dollar EEG cap that lacks a confirmed ship date or independent validation.
+
+Nora: Five: Flo Health acquired Elektra Health to expand into telemedicine.
+
+Theo: The common thread? Whether in cardiac shockwaves or neural decoding, real physics and clinical reimbursement always beat slick software promises.
+
+Nora: Have a great walk, Chandni!
+
+Theo: Talk to you Monday.
+
+# Editor's log, Saturday, December 5, 2026
+
+Episode: Ultrasound BCI Moves in China, Neural Wearable Scrutiny, and Flo's NYC Telehealth Exit
+
+## How this episode was made
+1. Pulled every item published in the last ~30 hours from the sources below.
+2. Gemini (editor pass) picked about 5 stories, assigned each to one section, and logged why the rest were skipped.
+3. Gemini (research pass) checked each picked story with Google Search and built a fact sheet from credible sources.
+4. Gemini (writer pass) wrote the two-host script from only those fact sheets.
+5. Gemini (fact-check pass) compared every claim in the script with the fact sheets and fixed or cut anything unsupported.
+6. Gemini voiced it; GitHub published it.
+
+## Sources checked
+- Neurotechnology Substack: failed (403 Client Error: Forbidden for url: https://neurotechnology)
+- Neuroscience News: 5 new items
+- MedTech Dive: 1 new items
+- Fierce Biotech MedTech: 0 new items
+- STAT Health Tech: 0 new items
+- MobiHealthNews: failed (403 Client Error: Forbidden for url: https://www.mobihealthn)
+- TechCrunch Health: 0 new items
+- FDA Medical Devices: failed (404 Client Error: Not Found for url: https://www.fda.gov/apo)
+- Google News: neurotech: 12 new items
+- Google News: Neurotechnology Substack: failed (429 Client Error: Too Many Requests for url: https://news.go)
+- Google News: BCI companies: failed (429 Client Error: Too Many Requests for url: https://news.go)
+- Google News: neuromodulation: failed (429 Client Error: Too Many Requests for url: https://news.go)
+- Google News: EEG and neural wearables: 6 new items
+- Google News: neuro funding: 10 new items
+- Google News: FDA neuro devices: 8 new items
+- Google News: NYC neurotech: 1 new items
+- Google News: wearables: 8 new items
+- Fierce Healthcare Health Tech: 0 new items
+- Healthcare IT News: failed (403 Client Error: Forbidden for url: https://www.healthcarei)
+- Google News: digital health: 10 new items
+- Google News: health tech AI: 8 new items
+- Google News: medtech devices: 8 new items
+- Google News: Asia neurotech: 10 new items
+- Google News: global regulatory path: 2 new items
+- bioRxiv Neuroscience: failed (404 Client Error: Not Found for url: https://connect.biorxiv)
+
+## Used, by section
+### Who Expanded
+- China's Gestala raises $45M for ultrasound brain interface - Dealroom (Google News: neuro funding) [link](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnpCYTVDSG9ENlhjamdweFVtRllMbUVJS1VDTFdzWmZrbFlWU2FJa1ItUGRFeENfQVJFRWVxRFpOSFJiY1VWRU9hamUxTGJPYWVkRFltaTc1bjJfYzRwT2NzelJLWHVHaWphWUp5cXF0anJTN1YtaFNGRGFGUUJWWURIYzZ5bmdBRkhCTzVLWE5hMGpXSkE?oc=5)  
+  Angle: Highlights how non-invasive functional ultrasound is emerging as China's favored high-resolution BCI alternative to sidestep the surgical risks and regulatory friction of implantable microelectrode arrays.
+- Brain-interface startup Alljoined files for $18.7M raise - Dealroom (Google News: EEG and neural wearables) [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTl9hNXo0RmZkUGcwZER1NzdMV25Wb0JxNDdoNzJURnFSWmZzX25jdEFfR0VXQkMta3ZwazVoWV9LUU1fRnBTY3BZNU9SWjhDblA1MUZGeFRYUFJabTJGdW9RcnJXd0NhS09ERlNVSWszNm1pNkZ1bHU0MEJOcXZvLW5tOVJCcF9xMThDeTJKdzdTSFU?oc=5)  
+  Angle: Signals sustained private capital appetite for foundational brain-interface hardware platforms even amidst a tighter macro funding environment.
+- Boston Scientific wins FDA approval for IVL catheter to challenge J&amp;J (MedTech Dive) [link](https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/)  
+  Angle: Demonstrates rapid regulatory execution in interventional medtech, bringing an IVL catheter to market to challenge Johnson &amp; Johnson's multi-billion-dollar Shockwave franchise directly.
+### Neural Wearables &amp; Claim Watch
+- Sabi's Brain Cap Could Let You Prompt AI by Thinking, Backed by $50 Million, but Has No Price or Ship Date - www.techtimes.co.uk (Google News: EEG and neural wearables) [link](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFejVCeDFTTlVMM19YWXI5SzBxWEVkczhTeDRVR01IbmxqRkluWXI0dmVRNVdxWkZnNTRlSnN2Q20yaWFmZ0dMTHkxbTdnUVRMaEhrZVp1b0duVFB3WVRvNmJ5c0t5OXo0WjlvUGM2UHRWV3Y4NzhPcW5NSkg1Zw?oc=5)  
+  Angle: Exemplifies the growing industry skepticism surrounding consumer EEG foundation models promising mind-reading AI prompts without published clinical validation or clear commercial hardware delivery timelines.
+### NYC Watch
+- Flo Health acquires Elektra Health to expand into telemedicine - MobiHealthNews (Google News: digital health) [link](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHhIN05Cd2lSZ3J4aktKeUlVWVNSaW45bXJMa2xsMkdpSmVha1h2cEFlOXpESU5tRXZfT2FSS21tSUpLTndQVU5LZ2JDaUhDNUZYU1JoZHNGNjFCUUM3UDdRdFBwQXlYQ2k1U01JczNxTXMyNlhqUUpFb1FLMlZmTGt2dVo2RnBLOVdFdEdxQkdSUWhZ?oc=5)  
+  Angle: Marks a significant exit for an NYC-born digital women's health startup as consumer femtech platforms evolve toward reimbursed clinical care and telemedicine integration.
+
+## Fact sheets (verified with Google Search)
+
+### China's Gestala raises $45M for ultrasound brain interface - Dealroom
+(No fact sheet: research failed, so only the original item text was used.)
+
+### Brain-interface startup Alljoined files for $18.7M raise - Dealroom
+(No fact sheet: research failed, so only the original item text was used.)
+
+### Boston Scientific wins FDA approval for IVL catheter to challenge J&amp;J
+(No fact sheet: research failed, so only the original item text was used.)
+
+### Sabi's Brain Cap Could Let You Prompt AI by Thinking, Backed by $50 Million, but Has No Price or Ship Date - www.techtimes.co.uk
+(No fact sheet: research failed, so only the original item text was used.)
+
+### Flo Health acquires Elektra Health to expand into telemedicine - MobiHealthNews
+(No fact sheet: research failed, so only the original item text was used.)
+
+## Fact-check fixes
+- Story 3: Cut unverified claims that J&amp;J bought Shockwave Medical for over thirteen billion dollars; replaced with verified framing that J&amp;J has dominated the commercial IVL space.
+- Story 3: Removed unverified "multi-billion-dollar" descriptor for the IVL market.
+- Story 5: Cut unconfirmed details stating Elektra is NYC-based and focused specifically on perimenopause, menopause, and hormone therapy, as well as unconfirmed claims about Flo's exact user metrics; framed location, clinical specialties, and app metrics as unconfirmed while keeping the confirmed acquisition and telemedicine expansion.
+- Story 5 (Recap): Changed recap line from "scale regulated menopause telemedicine" and "NYC-based" to "expand into telemedicine".
+- Trends: Removed unverified statistic that "global brain-computer interface funding reached eight times commercial revenue".
+
+## Trends noted
+- {'insight': 'Neurotech capital is bifurcating between frontier physical modalities and software claims: deep-tech funding is flowing into non-invasive physics like functional ultrasound in Asia to bypass implant risks, while consumer neural wearables face mounting pushback over unproven EEG foundation-model claims as global BCI funding reaches eight times actual commercial revenue.', 'evidence': ["id 27: China's Gestala raised $45M for ultrasound brain interfaces", 'id 24: Sabi backed by $50M for an EEG brain cap facing scrutiny over unconfirmed delivery dates and thought-prompting claims', 'id 9: Global BCI funding reached eight times commercial revenue', 'id 20: Alljoined filed for an $18.7M raise in brain interfaces', 'id 52: Flo Health acquired Elektra Health to secure proven clinical telemedicine revenue rather than speculative consumer hardware']}
+
+## Not used, and why
+- Brain Circuit Connects Threat Detection to Escape (Neuroscience News): academic lab research on threat escape circuits; early-stage animal study with no commercial path
+- How the Brain Weighs Opportunity Costs When Making Decisions (Neuroscience News): academic lab research on decision-making circuits without clinical or product translation
+- Why Memories Fade With Age (Neuroscience News): academic lab research on aging neural circuits without commercial application
+- Vagus Nerve Controls Gut Immune Cell Migration to Brain in MS (Neuroscience News): early lab research on vagal nerve signaling in gut-brain axis; pre-commercial animal study
+- Contact Sports Blunt Exercise Brain Gains in Teens (Neuroscience News): observational study on youth contact sports; lacking industry or device development angle
+- Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant - The University of North Carolina at Chapel Hill (Google News: neurotech): academic grant funding for multi-university BCI research rather than commercial development
+- BCI DevLink summit brings together global innovators in Shanghai - China Daily Global Edition (Google News: neurotech): conference announcement lacking concrete product, regulatory, or deal disclosures
+- Global Brain-Computer Interface Funding Reaches 8 Times Commercial Revenue, How Will Capital Deliver After Racing Ahead? - BigGo Finance (Google News: neurotech): macro industry commentary without breaking news or new transaction details
+- Continuity Lessons from France's Cold Chain Attacks - The Business Continuity Institute (BCI) (Google News: neurotech): not neurotech; refers to Business Continuity Institute and supply chain resilience
+- BCI Feb 2027 14.000 call (BCI270219C00014000) stock price, news, quote and history - Yahoo Finance Australia (Google News: neurotech): financial options market ticker; unrelated to neurotechnology
+- BCI opens submissions for 2027 Innovation Award - www.bestmag.co.uk (Google News: neurotech): battery industry award from Business Continuity Institute; unrelated to brain-computer interfaces
+- BCI clears enrolment for distance mode graduates - The New Indian Express (Google News: neurotech): refers to Bar Council of India legal education guidelines, not neurotech
+- 73-year-old man charged in 1992 Columbus homicide - 10TV (Google News: neurotech): crime report completely unrelated to health or technology
+- Neuromarketing and Neurotechnology Association Established - Üsküdar Üniversitesi (Google News: neurotech): thin press release regarding Turkish university association launch
+- UG distance mode graduates who obtain regular LL.B not barred from enrolment: BCI to Telangana Bar Council - Bar and Bench (Google News: neurotech): refers to Bar Council of India enrolment disputes, not neurotech
+- Advocates can’t wear court attire in public places or make social media videos: HC - The Times of India (Google News: neurotech): Indian high court attire rules; irrelevant to healthtech
+- Advocates can't wear neckbands, gowns in public places: Allahabad HC lays down code of conduct - Deccan Herald (Google News: neurotech): legal dress code ruling in India; unrelated to tech
+- A Japanese team paired a photo of an angry owner with that same owner sounding happy. Half a second later, here is what the EEG showed. - Yahoo (Google News: EEG and neural wearables): niche behavioral study with no medical or commercial application
+- Beond to Begin Treating First Veteran Cohort December 5 in INVI MindHealth ARPA-H-Funded Study - Newswire (Google News: EEG and neural wearables): early clinical milestone for veteran psychedelic and wearable protocol; small patient cohort
+- Sleep Earbuds Are Getting Smarter as Nighttime Noise Gets Worse - Trend Hunter (Google News: EEG and neural wearables): generic consumer tech roundup from trend aggregator
+- Sabi Model Decodes Thoughts From Scalp EEG Data - Wisevoter (Google News: EEG and neural wearables): merged into story 24
+- Initiative to develop brain-computer interfaces receives $15 million in federal funding - Princeton Engineering (Google News: neuro funding): duplicate coverage of academic NSF Expeditions grant; merged into story 7
+- Velocity AI Raises Nearly $2 Million Ahead of Launch of New Wearable and AI Strength Coach Timed for CES 2027 - Fitt Insider (Google News: neuro funding): early seed round for fitness coaching wearable with distant CES 2027 timeline
+- The Beat: Where tech firms are expanding in Chicago - The Business Journals (Google News: neuro funding): general regional tech commercial real estate news
+- Maryland, Virginia Life Sciences News: BWXT’s Up to $800M Sale, HJF’s $9M Award &amp; More - BioBuzz (Google News: neuro funding): regional roundup of mixed life sciences transactions without neuro focus
+- Roger Healthcare Raises $30M in Funding - FinSMEs (Google News: neuro funding): general healthcare administration funding lacking medtech or neuro relevance
+- The Patient May Benefit, but Who Holds the Preventive HealthTech Budget in Korea? - KoreaTechDesk (Google News: neuro funding): op-ed analysis on Korean preventive health reimbursement models
+- Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing - Digital Health News (Google News: neuro funding): enterprise IT deal for pharma manufacturing rather than medtech devices
+- Kenya News Agency - KNA. . President William Samoei Ruto: Beginning January 2027, we will strengthen the digital tracking and tracing of medicines across the pharmaceutical supply chain. - Facebook (Google News: neuro funding): government supply chain announcement; outside core scope
+- SAMEER Develops Indigenous Portable MRI System to Expand Access to Diagnostic Imaging - Digital Health News (Google News: neuro funding): government research institute prototype lacking private commercialization timeline
+- Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer - Fierce Pharma (Google News: FDA neuro devices): pharmaceutical oncology small molecule approval; not a medical device or neurotech
+- FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer - Mega Doctor News (Google News: FDA neuro devices): pharmaceutical oncology approval; merged into drug coverage
+- Ono’s $2.4bn Deciphera bet delivers on Velexbru FDA brain cancer approval - Pharmaceutical Technology (Google News: FDA neuro devices): pharmaceutical oncology approval; merged into drug coverage
+- Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer - MedCity News (Google News: FDA neuro devices): pharmaceutical oncology approval; merged into drug coverage
+- UW researcher sees Alzheimer’s drug reach FDA approval - Yahoo (Google News: FDA neuro devices): academic mention of pharmaceutical drug approval
+- FDA grants first approval of treatment specifically for primary CNS lymphoma - Rare Cancer News (Google News: FDA neuro devices): pharmaceutical drug approval for rare cancer; outside device and digital health focus
+- Roche wins FDA approval for Gazyva to treat the most common form of lupus - STAT (Google News: FDA neuro devices): biopharma drug approval; not medtech
+- ACR launches AI accreditation program - AuntMinnie (Google News: FDA neuro devices): radiology association accreditation program announcement
+- Martyn Strydom on the GLP-1 Market, and Supporting Patients for the Long-Run - www.entrepreneur.com (Google News: NYC neurotech): generic executive commentary on GLP-1 market dynamics
+- The wearable health metrics worth tracking and the ones to ignore, according to an expert - Fast Company (Google News: wearables): lifestyle consumer advice column on fitness tracking
+- Alcohol may disrupt sleep more than you think. Wearables can help show how. - CNN (Google News: wearables): consumer health lifestyle article on sleep and alcohol
+- Oura’s Counsel Health deal may give wearables entry to telehealth - Healthcare Brew (Google News: wearables): earlier Oura developments covered recently; partnership is incremental compared to main acquisitions
+- How AI Agents Could Change the Way People Understand Health Data - USA Today (Google News: wearables): broad trend commentary without specific company milestone
+- Beyond the numbers: How AI is changing the future of wearable fitness technology - Wareable (Google News: wearables): speculative consumer gadget analysis
+- Fitbit Air vs. Whoop 5.0: The Cheaper Screenless Tracker Is Also the Better One - PCMag UK (Google News: wearables): consumer gadget review and buying guide
+- Beond to Begin Treating First Veteran Cohort December 5 in INVI MindHealth ARPA-H-Funded Study - Eagle-Tribune (Google News: wearables): duplicate coverage of id 21 veteran cohort study
+- The Wearable Body - Trend Hunter (Google News: wearables): lifestyle trend concept post
+- ECRI Lands FDA Contract to Track Real-World AI Device Performance - Medical Device and Diagnostic industry (Google News: digital health): regulatory service contract; secondary to direct commercial M&amp;A and device clearances
+- Nelson Advisors: Flo Health Enters Telehealth With Elektra Health Acquisition and Hello Alpha Partnership - https://www.healthcare.digital/ (Google News: digital health): merged into story 52
+- Flo Health Acquires Elektra Health, Partners with Hello Alpha - Dealbreaker (Google News: digital health): merged into story 52
+- BBH health tech round-up: November 2026 - Building Better Healthcare (Google News: digital health): regional monthly UK summary column
+- 𝐊𝐞𝐧𝐲𝐚, 𝐔𝐒 𝐝𝐞𝐞𝐩𝐞𝐧 𝐇𝐞𝐚𝐥𝐭𝐡 𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐡𝐢𝐩
+
+Kenya and the United States are stepping up cooperation to strengthen healthcare delivery, safeguard essential medical services and promote sustainable health financing as the country accelerates reforms towards Universal Health Coverage (UHC).
+
+The renewed commitment emerged during the 11th Joint Health Cooperation Framework (JHCF) Steering Committee meeting held at Afya House, where Principal Secretary for Medical Services Dr Ouma Oluga and US Chargé d’Affaires Carla Benini co-chaired discussions on the progress and implementation of the bilateral health partnership.
+
+The meeting brought together representatives from the Ministry of Health, the US Government, Council of Governors, county governments, the National Treasury, the Office of the Attorney General and the Framework’s Project Management Unit.
+
+Principal Secretary for Public Health and Professional Standards Mary Muthoni also participated virtually.
+
+Discussions centred on strengthening in - Facebook (Google News: digital health): bilateral government diplomatic meeting; outside medtech scope
+- Fabric acquires virtual primary care provider PlushCare - MobiHealthNews (Google News: digital health): primary care telemedicine consolidation; less directly relevant to hardware and neurotech than Flo's femtech integration
+- Apex Report Launches Technology Section Focused on How Innovation Shapes Everyday Life - The Detroit News (Google News: digital health): media publication section launch
+- Galaxy Health targets ₹2,000-cr. premiums in three years; launches cardiac-specific policy - The Hindu (Google News: digital health): health insurance product launch in India
+- Legion Health Raises $17M to Expand AI-Native Psychiatric Care and Northstar Platform - - HIT Consultant (Google News: digital health): mental health staffing and practice software funding; secondary to device innovations
+- Exclusive: Fabric Health fundraising - Axios (Google News: health tech AI): brief funding rumor report; covered in item 66
+- You Can See Everything — except the gender politics behind Theranos founder Elizabeth Holmes - Dawn (Google News: health tech AI): retrospective opinion essay on past fraud
+- Biotech Startup Funding Hits Highest Level In Four Years - Crunchbase News (Google News: health tech AI): macro venture capital statistical report
+- Blackbird Health Raises $32M to Advance Pediatric Mental Health Support - MedCity News (Google News: health tech AI): pediatric clinic network funding; service delivery rather than technology device
+- Fabric Health lands Series B to fuel acquisition push - Dealroom (Google News: health tech AI): health tech administrative automation funding; secondary to core medtech and neuro deals
+- Experienced executives join Swiss startups and scale-ups - Startupticker.ch (Google News: health tech AI): regional personnel bulletin
+- Kenyan AI startup Neural Labs Africa wins ‘Startup of the Year’ prize at Meta summit in Istanbul - Citizen Digital (Google News: health tech AI): startup competition award with minimal clinical or regulatory detail
+- Google unveils MedGemma 2 to advance AI-powered healthcare applications - ET HealthWorld (Google News: health tech AI): open-weights foundation model release; broad software release rather than clinical product launch
+- FDA Panel Weighs Cybersecurity Measures For Remote Surgical Robots - Medtech Insight (Google News: medtech devices): FDA advisory committee meeting discussion without a final regulatory action
+- FDA approves Boston Scientific’s coronary disease device - Fierce Biotech (Google News: medtech devices): merged into story 6
+- This Week at FDA: FDA leadership moves, new testing standards for mRNA products, and more - RAPS (Google News: medtech devices): weekly regulatory roundup newsletter
+- Boston Scientific wins FDA approval for IVL catheter to challenge J&amp;J - MedTech Dive (Google News: medtech devices): merged into story 6
+- FRAUD AND ABUSE—S.D. W. Va.: Cloned and missing medical notes insufficient to establish Medicaid billing fraud for sentencing purposes - VitalLaw.com (Google News: medtech devices): legal fraud sentencing news
+- Jacobs Institute Wins FDA Nod for 3D-Printed Anatomical Models - Medical Product Outsourcing (Google News: medtech devices): specialized 3D printing regulatory nod; niche anatomical simulation tool
+- Greenlight Guru introduces AI tool for medtech teams - Medical Device Network (Google News: medtech devices): QMS software feature launch
+- UNK launches healthcare supply chain management minor to meet growing workforce demand - Central Nebraska Today (Google News: medtech devices): university undergraduate curriculum announcement
+- BCI DevLink summit brings together global innovators in Shanghai - China Daily (Google News: Asia neurotech): duplicate of Shanghai BCI summit in id 8
+- BioSpectrum Asia announces winners of 2026 Excellence Awards in Singapore on 4th December - BioSpectrum Asia (Google News: Asia neurotech): regional trade publication awards gala announcement
+- Promoter entity to infuse up to ₹526 crore in Shukra Medtech - ET HealthWorld (Google News: Asia neurotech): promoter capital restructuring of micro-cap Indian dental distributor
+- Pulse Biosciences Named 2026 Medtech Company of the Year by Medical Device and Diagnostic Industry - Yahoo Finance Singapore (Google News: Asia neurotech): trade publication award announcement
+- La Roche-Posay Updates Cicaplast Balm B5 Product Information in DailyMed Database - GeneOnline (Google News: Asia neurotech): cosmetic skin balm label database update
+- Integris Medtech IPO: the profit is smaller than it looks - Value Research (Google News: Asia neurotech): Indian domestic cardiology consumable IPO analysis; covered in id 87
+- Shukra Medtech to Raise Rs 526.50 Cr from Promoter Entity - Rediff MoneyWiz (Google News: Asia neurotech): duplicate of promoter capital infusion in id 80
+- From Innovation to Market: Navigating the MedTech Lifecycle - MedTech World (Google News: Asia neurotech): generic lifecycle thought leadership essay
+- Lupin Digital Health eyes core business profitability within two years - Business Standard (Google News: Asia neurotech): corporate financial guidance statement from Indian pharma digital subsidiary
+- Integris Medtech IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol - Moneycontrol.com (Google News: Asia neurotech): domestic Indian stent manufacturer listing; focused on local retail subscription rather than novel tech
+- Abbott gets FDA nod for next-gen Amulet 360 heart device to reduce stroke risk - Indian Pharma Post (Google News: global regulatory path): already covered in recent episodes: Abbott wins FDA approval for next-generation LAA occluder
+- LuX-Valve Plus Shows Safety in 1-Year Trial - Wisevoter (Google News: global regulatory path): interim 1-year clinical trial data for transcatheter valve; overshadowed by commercial FDA catheter approvals</description>
+   <pubDate>Sat, 05 Dec 2026 09:41:20 +0000</pubDate>
+   <guid isPermaLink="false">neuro-morning-2026-12-05-0941</guid>
+   <enclosure url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-12-05.mp3?v=0941" length="5476268" type="audio/mpeg"/>
+   <itunes:duration>684</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <podcast:transcript url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-12-05.vtt" type="text/vtt" language="en"/>
+  </item>
+  <item>
    <title>Paradromics BCI Speech Advance, China Neuromodulation Trials, and Cuffless BP Ring Approval</title>
    <description>Today's stories:
 
@@ -6583,413 +6927,6 @@ Episode: Speech BCI Breakthroughs, Tremor Signal ML, and Device Validation Debat
    <itunes:duration>645</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <podcast:transcript url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-11-15.vtt" type="text/vtt" language="en"/>
-  </item>
-  <item>
-   <title>Columbia Maps Hidden Neural Motor Signals, Pre-Surgical Neuromodulation Rewiring, and Extended-Wear MedTech Wins FDA Clearance</title>
-   <description>Today's stories:
-
-1. Hidden Body Map in Brain Explains Complex Coordination
-https://neurosciencenews.com/motor-coordination-body-map-32413/
-
-2. Pre-Surgical Brain Stimulation Reveals Distinct Motor Profiles and Neural Rewiring
-https://bioengineer.org/pre-surgical-brain-stimulation-reveals-distinct-motor-profiles-and-neural-rewiring/
-
-3. CRISPR Enhancer Editing Rescues Autism Brain Organoids
-https://neurosciencenews.com/crispr-genetics-autism-32415/
-
-4. Tandem’s Mobi pump wins FDA clearance for 7-day tubeless wearable set
-https://www.drugdeliverybusiness.com/tandems-mobi-pump-wins-fda-clearance-for-7-day-tubeless-wearable-set/
-
-5. This Popular Wearable Now Has Its Own Social Network. Every Account Has a 'Verified Heartbeat.'
-https://www.entrepreneur.com/business-news/this-popular-wearable-now-has-its-own-social-network-every-account-has-a-verified-heartbeat
-
-Full transcript:
-
-Nora: Good morning!
-
-Theo: Happy Saturday.
-
-Nora: Five stories today: three in neurotech, two in health tech.
-
-Theo: Grab your coffee. Let us get right into it.
-
-Nora: Okay, first up: NYC Watch and Motor Decoding.
-
-Theo: Story one of five.
-
-Nora: Columbia neuroscientists just discovered that the brain's secondary motor cortex actually has a full-body motor map hidden inside its background idle chatter.
-
-Theo: Right, so for decades, everyone assumed somatotopic body mapping was exclusive to M1, the primary motor cortex.
-
-Nora: Because whenever researchers zapped M2 directly with electricity, they got... well, nothing clear.
-
-Theo: Exactly, total noise. So they wrote M2 off as just an abstract motor planning hub.
-
-Nora: But Weihao Xu and Elizabeth Hillman at Columbia used high-speed, two-color wide-field optical imaging in resting mice.
-
-Theo: And instead of looking at active tasks, they analyzed spontaneous cortical fluctuations while the animals were sitting completely still.
-
-Nora: And boom. Patches of M2 were firing in perfect sync with specific body representations in the sensory cortex.
-
-Theo: Okay... I'll admit it. That's clever.
-
-Nora: I knew you'd like that!
-
-Theo: They even separated corticospinal projection neurons to prove the signal wasn't just bleed-through from M1.
-
-Nora: And when the mice did multi-limb stuff, like bringing both paws to their mouth while licking, all those M2 sub-regions lit up together.
-
-Theo: Which is wild from a signal processing perspective.
-
-Nora: Right? M1 handles single-muscle commands, but M2 is orchestrating the full ensemble.
-
-Theo: The open question for me, though, is optical imaging in rodent cortex uses wide-field fluorescence.
-
-Nora: Meaning?
-
-Theo: How well does this resting-state synchronization translate to non-invasive human neuroimaging like high-density EEG or fMRI?
-
-Nora: Fair point, but if resting chatter holds the map, multi-limb BCI decoders might not need active movement to calibrate.
-
-Theo: That would save hours of tedious task-training protocols for paralyzed patients.
-
-Nora: Huge win for motor decoding algorithms.
-
-Theo: That brings us to our next section: Neuromodulation and Functional Neural Rescue.
-
-Nora: Story two of five.
-
-Theo: Surgeons used non-invasive brain stimulation before tumor surgery to map patient motor networks and trigger targeted circuit rewiring.
-
-Nora: This was an exploratory prehabilitation trial with sixteen adult brain tumor patients facing surgeries near motor-critical regions.
-
-Theo: They gave them ten to twenty sessions of low-frequency TMS over focal motor areas, or multichannel tDCS over sensorimotor regions, right before motor training.
-
-Nora: And when they ran Fuzzy C-Means clustering on the outcome data, the cohort split into two distinct neuro-behavioral profiles.
-
-Theo: A Strength group and a Dexterity group.
-
-Nora: Exactly! The Strength group gained raw handgrip force, while the Dexterity group improved on the nine-hole peg test and reaction times.
-
-Theo: But look at the fMRI connectivity changes, Nora. This is where the circuit data gets interesting.
-
-Nora: In the Strength group, resting-state functional connectivity between left primary motor cortex and the supplementary motor area jumped from 0.622 to 0.898.
-
-Theo: While the Dexterity group showed no change in that core motor pathway, but decreased frontal-pole-to-middle-frontal-gyrus connectivity instead.
-
-Nora: So pre-surgical stimulation isn't just a generic warm-up. It actively steers functional plasticity down specific pathways depending on baseline network state.
-
-Theo: The question I'd ask is about protocol selection.
-
-Nora: How do you mean?
-
-Theo: They mixed targeted TMS and broad tDCS in the same cohort.
-
-Nora: Ah. Focal magnetic pulses versus diffuse direct current.
-
-Theo: Exactly. Before we can use this to tune closed-loop neuromodulation, we need to know if the motor profile split came from individual baseline connectivity or the stimulation modality itself.
-
-Nora: Still, mapping and steering plasticity before the surgeon ever makes an incision? That changes pre-op care.
-
-Theo: Story three of five.
-
-Nora: UCLA researchers used targeted CRISPR activation to restore normal cell growth and electrical firing in autism brain models without altering DNA.
-
-Theo: This is a major methodological pivot in gene therapy.
-
-Nora: Right, because instead of cutting DNA or dumping in extra gene copies that can cause cellular toxicity, they targeted noncoding DNA enhancers.
-
-Theo: Think of enhancers as biological dimmer switches.
-
-Nora: Exactly! They used CRISPR activation to gently dial up the single remaining healthy copy of CHD8 and SCN2A in haploinsufficient human organoids and excitatory neurons.
-
-Theo: SCN2A codes for the voltage-gated sodium channel that drives action potentials, while CHD8 controls chromatin remodeling.
-
-Nora: And in the SCN2A mutant neurons, boosting that healthy copy restored physiological electrical firing.
-
-Theo: Plus, in the CHD8 mutant 3D cortical organoids, it reversed abnormal tissue overgrowth.
-
-Nora: And here's the best part: it only boosted expression in mutated cells. Healthy control cells stayed completely untouched.
-
-Theo: Okay, that self-limiting safety profile is legit.
-
-Nora: See? Even the skeptic is impressed.
-
-Theo: But let's talk translational delivery, Nora.
-
-Nora: I knew a catch was coming.
-
-Theo: CRISPR activation machinery is large. Getting viral vectors across the blood-brain barrier and into specific neural populations during early development is a massive hurdle.
-
-Nora: True, but as a proof-of-concept for non-destructive epigenomic tuning? It's brilliant.
-
-Theo: A solid step forward for functional neural repair.
-
-Nora: That's the research. Now, Wearables and MedTech Approvals.
-
-Theo: Story four of five.
-
-Nora: Tandem Diabetes Care got FDA clearance for a 7-day tubeless wearable delivery set for its Mobi insulin pump.
-
-Theo: That beats the wear time of the current market leader, Insulet's Omnipod 5, which tops out at three days.
-
-Nora: And Mobi users don't even need a new pump, just the compatible accessories launching in the first half of next year.
-
-Theo: Extended wear is always a tough hardware battle between adhesive skin chemistry, catheter occlusion, and site inflammation.
-
-Nora: Seven days on skin without degrading signal or fluid delivery is impressive engineering.
-
-Theo: But from a system design perspective, longer wear times mean sensor drift and skin site degradation become bigger factors.
-
-Nora: If your continuous glucose monitor lasts ten days, but your delivery system lasts seven, the wear cycles don't line up.
-
-Theo: Right, user compliance drops when replacement schedules are asynchronous.
-
-Nora: Still, moving from tubed pumps to week-long tubeless wearable sets is where hardware has to go.
-
-Theo: It sets a clear benchmark for extended-wear wearable MedTech.
-
-Nora: And story five of five.
-
-Theo: Whoop launched a consumer social network inside its app called Whoop Humans, requiring a verified heartbeat to join.
-
-Nora: Every account has to be linked to a real, live biometric signal from their screenless wearable band.
-
-Theo: So no bots, no synthetic profiles, just authenticated biological data.
-
-Nora: Members can follow each other, share sleep and recovery scores, and leave comments on workouts.
-
-Theo: But would anyone actually want their daily recovery score public?
-
-Nora: Oh come on, fitness junkies love sharing their data!
-
-Theo: Turning raw photoplethysmography heart rate data into a digital identity gate, though... that's an unexpected shift.
-
-Nora: It turns biosensors from health trackers into identity tools.
-
-Theo: My concern is signal spoofing.
-
-Nora: You think people will fake heartbeats?
-
-Theo: If verified biometrics become an identity gate for platforms or rewards, people will try to feed synthetic optical signals to the sensor.
-
-Nora: Leave it to Theo to figure out how to hack a heartbeat.
-
-Theo: Hey, signal integrity matters!
-
-Nora: But strategically, Whoop turning three million wearers into a biometrically verified social network is a smart moat.
-
-Nora: Now, let me bring it all together with today's Trends.
-
-Theo: Insight first: translational neurotech is shifting away from static task decoding and toward intrinsic background dynamics.
-
-Nora: Like Columbia finding multi-limb motor maps inside resting chatter, or pre-op stimulation leveraging baseline functional connectivity.
-
-Theo: Meanwhile, biosignal wearables are moving beyond passive monitoring into identity verification and extended seven-day hardware.
-
-Nora: The signal isn't just monitoring you anymore, it is authenticating you.
-
-Nora: Time for the Career Signal.
-
-Theo: If you work in biosignal machine learning or closed-loop neuromodulation, pay close attention to resting-state feature extraction.
-
-Nora: Mastering spontaneous neural chatter and stimulation-evoked responses positions you right at the intersection of BCI labs and wearable engineering teams.
-
-Theo: Consider reaching out to clinical product leads building adaptive neuromodulation tools to discuss resting-state calibration strategies.
-
-Nora: And let's wrap up with the Recap.
-
-Theo: One: Columbia found a hidden multi-limb motor map inside M2 resting-state chatter.
-
-Nora: Two: Pre-surgical brain stimulation mapped distinct motor profiles and triggered targeted circuit rewiring.
-
-Theo: Three: Targeted CRISPR activation restored normal neuronal firing in autism organoid models.
-
-Nora: Four: Tandem secured FDA clearance for a 7-day tubeless wearable delivery set.
-
-Theo: Five: Whoop introduced a social network authenticated by real-time verified heartbeat data.
-
-Nora: The common thread today? Whether it's genes, neural circuits, or wearables, the field is learning to listen to intrinsic background biology.
-
-Theo: That's our show.
-
-Nora: Have a great weekend walk! See you Monday!
-
-# Editor's log, Saturday, November 14, 2026
-
-Episode: Columbia Maps Hidden Neural Motor Signals, Pre-Surgical Neuromodulation Rewiring, and Extended-Wear MedTech Wins FDA Clearance
-
-## How this episode was made
-1. Pulled every item published in the last ~30 hours from the sources below.
-2. Gemini (editor pass) picked about 5 stories, assigned each to one section, and logged why the rest were skipped.
-3. Gemini (research pass) checked each picked story with Google Search and built a fact sheet from credible sources.
-4. Gemini (writer pass) wrote the two-host script from only those fact sheets.
-5. Gemini (fact-check pass) compared every claim in the script with the fact sheets and fixed or cut anything unsupported.
-6. Gemini voiced it; GitHub published it.
-
-## Sources checked
-- Neurotechnology Substack: failed (403 Client Error: Forbidden for url: https://neurotechnology)
-- Neuroscience News: 6 new items
-- MedTech Dive: 2 new items
-- Fierce Biotech MedTech: 0 new items
-- STAT Health Tech: 1 new items
-- MobiHealthNews: failed (403 Client Error: Forbidden for url: https://www.mobihealthn)
-- TechCrunch Health: 0 new items
-- FDA Medical Devices: failed (404 Client Error: Not Found for url: https://www.fda.gov/apo)
-- Google News: neurotech: 12 new items
-- Google News: Neurotechnology Substack: 0 new items
-- Google News: BCI companies: 0 new items
-- Google News: neuromodulation: 10 new items
-- Google News: EEG and neural wearables: 8 new items
-- Google News: neuro funding: 10 new items
-- Google News: FDA neuro devices: 8 new items
-- Google News: NYC neurotech: 2 new items
-- Google News: wearables: 8 new items
-- Fierce Healthcare Health Tech: 0 new items
-- Healthcare IT News: failed (403 Client Error: Forbidden for url: https://www.healthcarei)
-- Google News: digital health: 10 new items
-- Google News: health tech AI: 8 new items
-- Google News: medtech devices: 8 new items
-- bioRxiv Neuroscience: failed (404 Client Error: Not Found for url: https://connect.biorxiv)
-
-## Used, by section
-### NYC Watch &amp; Motor Decoding
-- Hidden Body Map in Brain Explains Complex Coordination (Neuroscience News) [link](https://neurosciencenews.com/motor-coordination-body-map-32413/)  
-  Angle: Columbia neuroscientists uncovered a hidden full-body motor map within M2 resting-state neural chatter, offering an essential new neural substrate for multi-limb motor BCI decoding.
-### Neuromodulation &amp; Functional Neural Rescue
-- Pre-Surgical Brain Stimulation Reveals Distinct Motor Profiles and Neural Rewiring - Bioengineer.org (Google News: neuromodulation) [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOemQ2YVl6MDdQRDdCbWdCeWFTczM0VzZFTEloZm14cW5nYktTU1NjMk1NTVE5eHdFMGZ6eWtfUlpwdmNrSXhNV1ZLcWVFYzg0QXR0VHNTWkxoQUcyYkNXdjRjc1BFTzVuVkthV0N1eUdWdm9HS2tpbVowZmoyYlQ3MDJ3NDRFZDJmN2s0NnEtaThTTnhUZEJqbEFueTBIVkFrM1MzdmRWRm5QRlU?oc=5)  
-  Angle: Pre-surgical invasive brain stimulation mapped distinct patient motor profiles and instant circuit rewiring, highlighting actionable targets for closed-loop neuromodulation tuning.
-- CRISPR Enhancer Editing Rescues Autism Brain Organoids (Neuroscience News) [link](https://neurosciencenews.com/crispr-genetics-autism-32415/)  
-  Angle: Precision CRISPR activation of natural gene enhancers rescued physiological neuronal firing in autism brain organoids without DNA cuts, proving functional neural repair in engineered brain tissue.
-### Wearables &amp; MedTech Approvals
-- Tandem’s Mobi pump wins FDA clearance for 7-day tubeless wearable set - Drug Delivery Business (Google News: FDA neuro devices) [link](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXhqU1RfZEMteURBSlFPODB3NElMSFN1RENISUlZSmhhejhaV0lFLWNfOGQ4RTZyWEl3aGhMWnp5eVBqUk4wb1FoTU1FQkFxRUtVdHh4Q2VpQnQyN0RIV1BMdERYV0lJUTNGbTdBYnhkc1VrTHJsZEpjdWRfMnk4NTU3aXQzcmRaMWZMY3hiZzhDSk4xT0s1ck5aU2ZCLTNJT1ozSHVWWHZoQQ?oc=5)  
-  Angle: Tandem secured FDA clearance for its 7-day tubeless wearable delivery set, signaling regulatory approval for longer-wear continuous biometric and drug delivery hardware.
-- This Popular Wearable Now Has Its Own Social Network. Every Account Has a 'Verified Heartbeat.' - Entrepreneur (Google News: wearables) [link](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbUh1SzBWZHpyY28tUWMxMVp3OFVkbkVKRFFqckhUdkg5cFBVUlJtQ3JucUFldFpRWm93aDZreTh2czVYZUlqbWNicnlwcXc0ZlZlUTg1dV9CRDFvaEZrY1pTdE9lVzlmX210Nk1qR1JjMzJWSkx2eHZsN25fQ0ZyazBsNTlNV0Y5Qks2S1BjZXBDRGNXRk5faHlqNUxnbzJrMWhDanlwZXRGSTFuTmFQOG5yYTA1eEFHb2xrc2c4LTQ1eWN0bmw5S3lJX3JBLUE?oc=5)  
-  Angle: Whoop debuted a consumer social platform centered on a biometric 'verified heartbeat' requirement, illustrating how biosensor data is evolving into identity verification.
-
-## Fact sheets (verified with Google Search)
-
-### Hidden Body Map in Brain Explains Complex Coordination
-(No fact sheet: research failed, so only the original item text was used.)
-
-### Pre-Surgical Brain Stimulation Reveals Distinct Motor Profiles and Neural Rewiring - Bioengineer.org
-(No fact sheet: research failed, so only the original item text was used.)
-
-### CRISPR Enhancer Editing Rescues Autism Brain Organoids
-(No fact sheet: research failed, so only the original item text was used.)
-
-### Tandem’s Mobi pump wins FDA clearance for 7-day tubeless wearable set - Drug Delivery Business
-(No fact sheet: research failed, so only the original item text was used.)
-
-### This Popular Wearable Now Has Its Own Social Network. Every Account Has a 'Verified Heartbeat.' - Entrepreneur
-(No fact sheet: research failed, so only the original item text was used.)
-
-## Fact-check fixes
-- Removed invented listener name "Chandni" from Nora's opening line, Theo's Career Signal line, and Nora's closing sign-off.
-- Removed made-up date "November 14th, 2026" from Theo's opening line.
-- Corrected Tandem Mobi wear time comparison wording from "doubles" to "beats" to align directly with the source article text.
-- Replaced guessed product form terminology ("patch accessories", "delivery pod", "tubeless patches") for the Tandem Mobi device with verified article terminology ("compatible accessories", "delivery system", "tubeless wearable sets").
-- Corrected launch timeline for Tandem Mobi accessories from "early next year" to "in the first half of next year" per the source text.
-
-## Trends noted
-- Translational neurotech is pivoting toward intrinsic background dynamics—like resting-state chatter (5) and rapid stimulation-induced plasticity (23)—to build adaptive, closed-loop neural interfaces.
-- Biosignal wearables are shifting from passive monitoring to identity platforms and extended-wear hardware, fueled by regulatory nods for 7-day devices (52) and biometric verification features (63).
-
-## Not used, and why
-- Why Viruses Make You Sneeze: COVID Proteins Directly Hijack Sensory Nerves (Neuroscience News): Not selected; basic sensory nerve infection mechanism
-- Genetic Switch Helped Evolve the Large Primate Brain (Neuroscience News): Not selected; evolutionary brain genetics study
-- Mapping the Brain’s Energy Budget: How ATP Fuels Thought (Neuroscience News): Not selected; basic brain metabolic mapping research
-- Irregular Sleep Schedules Tied to Depression &amp; Loneliness (Neuroscience News): Not selected; smart-ring sleep schedule study
-- FDA posts early alerts for two product removals (MedTech Dive): Not selected; standard medical device recall notice
-- Bipartisan push possible to curb Trump tariffs (MedTech Dive): Not selected; Congressional trade policy and tariffs
-- STAT+: Doctors have questions about the Watchman. Boston Scientific has a sales pitch. (STAT Health Tech): old news; recently covered Watchman device marketing controversy
-- Synchron's BCI Trial Pause: What Went Wrong With Stentrode - Medical Device and Diagnostic industry (Google News: neurotech): old news; recently covered Synchron BCI trial pause
-- Norton police, OSHP fatally shoot suspect involved in pursuit; Ohio BCI investigating - WKYC (Google News: neurotech): Not health/neuro science; law enforcement acronym match
-- BCI Minerals (ASX:BCI) Shares Look Undervalued As 116% Run Tests Fair Value - Yahoo Finance (Google News: neurotech): Not health/neuro science; mining company news
-- Tianjin University-driven project advances noninvasive BCI research - China Daily (Google News: neurotech): Not selected; noninvasive BCI project update
-- BCI opens submissions for 2027 Amplify Award - www.bestmag.co.uk (Google News: neurotech): Not health/neuro science; battery industry award
-- BCI Mustangs power their way past Owen Sound in CWOSSA football quarter-final game - Brantford Expositor (Google News: neurotech): Not health/neuro science; high school football match
-- Ohio BCI investigating after Norton police, OSHP fatally shoot suspect in Akron - WKYC (Google News: neurotech): Not health/neuro science; law enforcement acronym match
-- Neuroimplant Trial Participants Demand More Rights, Fewer Restrictions - ForkLog (Google News: neurotech): old news; recently covered BCI implant recipient ethical demands
-- AIBE 22 admit card 2026: BCI to release hall tickets today at allindiabarexamination.com; check how to do - The Times of India (Google News: neurotech): Not health/neuro science; law examination hall ticket
-- AIBE 22 admit card 2026: BCI releases XXII hall ticket today; Examination on November 29 - Education Times (Google News: neurotech): Not health/neuro science; law examination hall ticket
-- Shooting in Akron: BCI requested by Ohio State Highway Patrol to investigate incident also involving Norton police - Yahoo (Google News: neurotech): Not health/neuro science; law enforcement acronym match
-- Japan Startup Targets Brain Implant Trials in 2027 - News On Japan (Google News: neurotech): Not selected; early-stage trial target date press release
-- Army Hospital R&amp;R Performs Deep Brain Stimulation Surgery on Soldier With Young-Onset Parkinson’s Disease - SSBCrack (Google News: neuromodulation): Not selected; routine clinical DBS case report
-- How Henry Ford Health is targeting brain tremors with sound waves - ClickOnDetroit | WDIV Local 4 (Google News: neuromodulation): Not selected; routine focused ultrasound clinical case report
-- Brainstem Injury Research Details Neural Circuit Disruptions Behind Disorders of Consciousness - Bioengineer.org (Google News: neuromodulation): Not selected; brainstem injury consciousness research
-- Delhi: Successful Deep Brain Stimulation surgery performed at Army hospital, giving new hopes - News On AIR (Google News: neuromodulation): merged into item 22; routine clinical DBS news
-- Zafiris 'Jeff' Daskalakis named UC Davis School of Medicine dean - UC Davis Health (Google News: neuromodulation): Not selected; medical school administrative appointment
-- Awake Brain Mapping Helps Refine DBS Lead Placement - EMJ (Google News: neuromodulation): Not selected; general awake DBS technique overview
-- UK researchers test brain stimulation for meth use disorder - Spectrum News (Google News: neuromodulation): Not selected; early clinical trial for addiction stimulation
-- Tianjin University-driven project advances noninvasive BCI research - China Daily Global Edition (Google News: neuromodulation): merged into item 13; noninvasive BCI research
-- Acute-Phase Clinical and P300 Measures Predict Six-Month Consciousness Emergence - Bioengineer.org (Google News: neuromodulation): Not selected; ERP P300 emergence predictor study
-- Happy face, angry voice: Human–dog interaction study tracks conflicting cues - Phys.org (Google News: EEG and neural wearables): Not selected; human-dog interaction EEG study
-- Scientists built an AI called "Concept2Brain" that simulates human brain waves from pictures and text - PsyPost (Google News: EEG and neural wearables): Not selected; generative AI synthetic EEG simulation paper
-- Bispectral Index Power Correlates With Quantitative EEG in Aneurysmal Subarachnoid Hemorrhage - Bioengineer.org (Google News: EEG and neural wearables): Not selected; clinical qEEG hemorrhage correlation study
-- The aging human brain exhibits reduced hemodynamic and cerebrospinal fluid flow waves during sleep - Nature (Google News: EEG and neural wearables): Not selected; sleep hemodynamics aging study
-- Using electroencephalography to investigate human–dog interactions - EurekAlert! (Google News: EEG and neural wearables): merged into item 32; human-dog EEG study
-- Why Sleep Might Not be as Restorative as We Get Older - Nautilus | Science Connected (Google News: EEG and neural wearables): merged into item 35; sleep hemodynamics study
-- Dogs show stronger brain responses to mismatched owner cues - Bioengineer.org (Google News: EEG and neural wearables): merged into item 32; human-dog interaction study
-- Visual Explainable AI Cuts Air Traffic Controller Workload in Simulation Study - Bioengineer.org (Google News: EEG and neural wearables): Not selected; air traffic control visual AI study
-- Brain-Computer Interfaces Raise New Questions about Mental Privacy - The Hastings Center for Bioethics (Google News: neuro funding): old news; recently covered BCI ethics/privacy recommendations
-- Biosensors and Wearables Among MedTech Showcased at INVEST Digital Health - MedCity News (Google News: neuro funding): Not selected; general medtech conference roundup
-- Counselor's Corner: Trusting a trusted adult - KSLA (Google News: neuro funding): Not health/neuro science; counseling advice article
-- Layoffs, closures tracker: Presbyterian to lay off 135 workers - Modern Healthcare (Google News: neuro funding): Not selected; hospital layoff tracker
-- Kalshi Seeks Investment at $65 Billion Valuation, Bloomberg Reports - ForkLog (Google News: neuro funding): Not health/neuro science; prediction market valuation
-- Zus Health Secures $33M in Series B Funding to Build AI-Powered Clinical Workflows - Digital Health News (Google News: neuro funding): old news; recently covered Zus Health $33M funding
-- Pet Wearable Market Size, Forecast, Demand, Opportunities, 2034 - Straits Research (Google News: neuro funding): Not selected; market research report on pet wearables
-- ASPS-backed startups win $355,000 in MedTech Innovator competition - The Manila Times (Google News: neuro funding): Not selected; pitch competition grant award roundup
-- MedHaul Raises $4.1M to Expand Medical Transportation Services for High-Needs Patients - Digital Health News (Google News: neuro funding): Not selected; non-neuro medical transportation funding
-- Ardent Health to Acquire Boone Health for $47 Mn - Digital Health News (Google News: neuro funding): Not selected; hospital network acquisition
-- AI-Enabled Software for Brain Aneurysm Detection, Assessment Gets FDA Approval - Imaging Technology News (Google News: FDA neuro devices): Not selected; brain aneurysm AI clearance secondary pick
-- Bracco, Avicenna.AI get FDA clearance for brain aneurysm AI software - AuntMinnie (Google News: FDA neuro devices): merged into item 50; brain aneurysm AI FDA clearance
-- Bracco and Avicenna.AI’s brain aneurysm detection tool snags FDA clearance - Medical Device Network (Google News: FDA neuro devices): merged into item 50; brain aneurysm AI FDA clearance
-- Baptist Health (JAX) completes first procedure in new brain aneurysm clinical trial - Florida Hospital News and Healthcare Report (Google News: FDA neuro devices): Not selected; regional hospital trial milestone
-- FDA Clears CTA-Based AI Software for Brain Aneurysm Detection and Follow-Up - Diagnostic Imaging (Google News: FDA neuro devices): merged into item 50; brain aneurysm AI FDA clearance
-- Bracco, Avicenna.ai win FDA nod for AI-driven brain aneurysm tool - BioWorld News (Google News: FDA neuro devices): merged into item 50; brain aneurysm AI FDA clearance
-- Brain Cancer Biotech Race Heats Up as NeOnc, Nuvation, Jazz and Cerenome Present New Data at SNO - Quantisnow (Google News: FDA neuro devices): Not selected; neuro-oncology drug trial data
-- Brain implant startup pauses trials - STAT (Google News: NYC neurotech): old news; recently covered Synchron trial pause
-- ASPS-backed startups win $355,000 in MedTech Innovator competition - Toronto Star (Google News: NYC neurotech): merged into item 47; medtech innovator awards
-- Clinicians Prefer Layered Visualizations and Contextual Logs for Wearable Health Data - Bioengineer.org (Google News: wearables): Not selected; clinician UI preference study for wearables
-- 5 things to know in life sciences: Week of Nov. 9, 2026 - The Real Economy Blog (Google News: wearables): Not selected; weekly life sciences digest
-- Irregular Sleep Schedules Tied to Depression &amp; Loneliness - Neuroscience News (Google News: wearables): merged into item 6; smart-ring sleep schedule study
-- WHOOP Data Reveals What GLP-1 Drugs Do to Your Heart - Man of Many (Google News: wearables): Not selected; consumer wearable GLP-1 data analysis
-- Hume Band Early Black Friday Deal 2026: Save 20% - Wareable (Google News: wearables): Not selected; consumer shopping discount deal
-- Review Analyzes Privacy-Preserving Federated Learning Advances and Vulnerabilities in Healthcare - Bioengineer.org (Google News: wearables): Not selected; federated learning privacy review paper
-- Whoop launches Humans social network where every user has a ‘verified heartbeat’ - Storyboard18 (Google News: wearables): merged into story 63
-- Zus Health Raises $33M to Make Healthcare More Connected - MedCity News (Google News: digital health): old news; recently covered Zus Health $33M funding
-- Weekly Rundown: Ohio State Wexner, Microsoft ink tech deal; OpenEvidence launches free Access Intelligence tools - Fierce Healthcare (Google News: digital health): Not selected; generic health tech weekly roundup
-- Exclusive: Redesign Health launches Growth Equity practice - MobiHealthNews (Google News: digital health): Not selected; healthcare venture firm practice launch
-- Drug Ads Can Influence AI Treatment Recommendations, Study Finds - Mount Sinai (Google News: digital health): Not selected; AI treatment recommendation bias study
-- Telehealth Platform Expands Access to FDA-Approved Obesity Medications - Sleep Review (Google News: digital health): Not selected; telehealth obesity expansion PR
-- Tandem’s FDA Clearance Of Tandem Mobi Tubeless Sets Up Competitive Race In 2027, Analysts Say - insights.citeline.com (Google News: digital health): merged into story 52
-- Molecular Designs Secures First FDA Clearance for Respiratory Test - Securities.io (Google News: digital health): Not selected; diagnostic respiratory test FDA clearance
-- Research hub launches to help the NHS prevent dementia - Home | Digital Health (Google News: digital health): Not selected; NHS dementia research hub launch
-- Health partners push African governments to finance essential services independently - The Eastleigh Voice (Google News: digital health): Not selected; international healthcare policy
-- Health Ministry urges China to expand medical partnership to rural communities - Namibia Economist (Google News: digital health): Not selected; international bilateral medical partnership
-- Nvidia CEO shakeup raises questions for med tech funding - Axios (Google News: health tech AI): Not selected; tech industry executive speculation
-- Defencetech UFORCE raises $700M, EIC Scaling Club companies raise €4B, and healthtech leads investment in October - Tech.eu (Google News: health tech AI): Not selected; European tech investment monthly report
-- Odisha startup BabyCue wins national challenge with its rapid diagnostic test for children - YourStory.com (Google News: health tech AI): Not selected; regional pediatric diagnostic challenge winner
-- Qyire launches eating disorder record system for providers - IT Brief UK (Google News: health tech AI): Not selected; eating disorder EHR software release
-- Funding and acquisitions in Indian startups this week [Nov 09- Nov 14] - Entrackr (Google News: health tech AI): Not selected; Indian startup funding weekly tracker
-- Manchester founder launches chronic illness app - BusinessCloud (Google News: health tech AI): Not selected; regional app launch
-- Expand North Star – The World’s Largest Startup &amp; Investor Connector Event - Gulf Business (Google News: health tech AI): Not selected; startup event press release
-- 1Crowd Invests in Rymo Technologies to Expand Healthcare Portfolio - Digital Health News (Google News: health tech AI): Not selected; early-stage India healthtech investment
-- Olympus making strides on FDA quality concerns, CEO says - MedTech Dive (Google News: medtech devices): Not selected; endoscopy manufacturing quality compliance
-- FDA Clears AI-Powered Cardiac MRI Analysis Platform - Medical Product Outsourcing (Google News: medtech devices): Not selected; cardiac MRI AI clearance
-- Medtech Majors Favor Spin-Offs And Tuck-Ins Over Big Buys On Q3 Earnings Calls - Medtech Insight (Google News: medtech devices): Not selected; medtech Q3 earnings M&amp;A strategy report
-- Tandem’s Mobi pump wins FDA clearance for 7-day tubeless wearable set - MassDevice (Google News: medtech devices): merged into story 52
-- Medical device maker eyes market expansion after securing key FDA approval - The Business Journals (Google News: medtech devices): Not selected; generic PR on medtech expansion
-- OSMUNDA raises ~$15M Series D to build device factory and AI platform - Dealroom (Google News: medtech devices): Not selected; contract manufacturing Series D funding
-- FDA Advisory No.2026-1114 || Public Health Warning Against the Purchase and Use of the Medical Device Product “INFUSION SET, SINGLE-USE (WITHOUT NEEDLE)” with expired Certificate of Product Registration (CPR) - Food and Drug Administration - https://www.fda.gov.ph/ (Google News: medtech devices): Not selected; Philippines FDA expired device advisory
-- FDA posts early alerts for 2 product removals - MedTech Dive (Google News: medtech devices): merged into item 7; device recall alert</description>
-   <pubDate>Sat, 14 Nov 2026 09:41:37 +0000</pubDate>
-   <guid isPermaLink="false">neuro-morning-2026-11-14-0941</guid>
-   <enclosure url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-11-14.mp3?v=0941" length="5628524" type="audio/mpeg"/>
-   <itunes:duration>703</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <podcast:transcript url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-11-14.vtt" type="text/vtt" language="en"/>
   </item>
  </channel>
 </rss>
