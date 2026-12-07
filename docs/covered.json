@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-11-30",
-  "titles": [
-   "FDA clears Neuralink to start the first pivotal US trial of an implantable brain-computer interface - Yahoo Tech",
-   "Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time - South China Morning Post",
-   "Chinese researchers develop BCI system for treatment-resistant depression - China Daily",
-   "RMIT spinoff targets US nod for gel-free ECG patch - MobiHealthNews",
-   "ScreenPoint Launches MammoCloud and Unveils TRI5 Breast Cancer Risk AI - Unite.AI"
-  ]
- },
- {
   "slug": "2026-12-01",
   "titles": [
    "J&J nabs FDA approval for faster Varipulse Pro pulsed field ablation system - MassDevice",
@@ -67,6 +57,16 @@
    "China Launches Preparations for National Brain-Computer Interface Data Center as Industry Commercialization Accelerates - BigGo Finance",
    "Fitbit co-founder James Park on choosing wearables for older adults and building Luffu - Mezha.net",
    "=Strava's $3.2B valuation, Antidote raises $200M - Axios"
+  ]
+ },
+ {
+  "slug": "2026-12-07",
+  "titles": [
+   "Polarity Surgical Raises $10.5M in Seed Funding - FinSMEs",
+   "OMP raises $18.5m for drug-free weight pill - BusinessCloud",
+   "Nuropod Wearable Auricular VNS Announced Amid Growing Neuromodulation Interest - USA Today",
+   "Bid Farewell to Channel Count Involution: Visual Reconstruction Brain-Computer Interfaces Compete on Evidence Quality and Accessibility - 36Kr",
+   "Miniature brain implant uses heat and cold to control brain activity - Advanced Science News"
   ]
  }
 ]
