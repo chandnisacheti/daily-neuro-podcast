@@ -19,6 +19,7 @@ import sys
 import tempfile
 import time
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import feedparser
 import requests
@@ -236,7 +237,7 @@ that story is told and skip NYC Watch). Rename or reorder sections when that mak
 Trends, Career Signal and Recap tie together stories already told and must not introduce repeats as
 new stories.
 
-FRESHNESS: this is a DAILY show. Only pick news that first became public in the last 2 days. Skip an item
+FRESHNESS: this is a DAILY show. Only pick news that first became public in the last {fresh_days} days (the show skips weekends and US holidays, so this covers the days since the last episode). Skip an item
 if it is a follow-up, analysis or re-report of an announcement made earlier (look for words like "earlier
 this month", "last week", or a known older event), and log it in skipped as "old news".
 
@@ -395,7 +396,7 @@ def plan_episode(items):
                 "trends": [], "career_signal": "", "skipped": [{"id": it["id"], "reason": "test"} for it in items[1:]]}
     recent = load_recent_titles() or ["(none)"]
     slim = [{k: it[k] for k in ("id", "source", "title", "summary")} for it in items[:120]]
-    body = {"contents": [{"parts": [{"text": EDITOR_PROMPT.format(recent=json.dumps(recent, ensure_ascii=False),
+    body = {"contents": [{"parts": [{"text": EDITOR_PROMPT.format(recent=json.dumps(recent, ensure_ascii=False), fresh_days=FRESH_DAYS,
                                                                     items=json.dumps(slim, ensure_ascii=False))}]}],
             "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"}}
     out = gemini(TEXT_MODEL, body)
@@ -960,13 +961,60 @@ def make_audio(lines, mp3_path):
     return int(probe(mp3_path))
 
 
+# ---------- show days: weekdays only, no US federal holidays ----------
+NY = ZoneInfo("America/New_York")
+FRESH_DAYS = 2
+
+
+def _nth_weekday(year, month, weekday, n):
+    d = dt.date(year, month, 1)
+    d += dt.timedelta(days=(weekday - d.weekday()) % 7)
+    return d + dt.timedelta(weeks=n - 1)
+
+
+def _last_weekday(year, month, weekday):
+    d = dt.date(year, month, calendar.monthrange(year, month)[1])
+    return d - dt.timedelta(days=(d.weekday() - weekday) % 7)
+
+
+def _observed(d):
+    return d - dt.timedelta(days=1) if d.weekday() == 5 else d + dt.timedelta(days=1) if d.weekday() == 6 else d
+
+
+def us_holidays(year):
+    return {
+        _observed(dt.date(year, 1, 1)), _nth_weekday(year, 1, 0, 3), _nth_weekday(year, 2, 0, 3),
+        _last_weekday(year, 5, 0), _observed(dt.date(year, 6, 19)), _observed(dt.date(year, 7, 4)),
+        _nth_weekday(year, 9, 0, 1), _nth_weekday(year, 10, 0, 2), _observed(dt.date(year, 11, 11)),
+        _nth_weekday(year, 11, 3, 4), _observed(dt.date(year, 12, 25)), _observed(dt.date(year + 1, 1, 1)),
+    }
+
+
+def is_show_day(d):
+    return d.weekday() < 5 and d not in us_holidays(d.year)
+
+
+def days_since_last_show(d):
+    gap, prev = 1, d - dt.timedelta(days=1)
+    while not is_show_day(prev) and gap < 10:
+        gap, prev = gap + 1, prev - dt.timedelta(days=1)
+    return gap
+
+
 # ---------- main ----------
 def main():
+    global FRESH_DAYS
     if not KEY and not DRY:
         sys.exit("GEMINI_API_KEY is not set")
     now = dt.datetime.now(dt.timezone.utc)
     date_str = now.astimezone(dt.timezone(dt.timedelta(hours=-5))).strftime("%A, %B %-d, %Y")
     slug = now.strftime("%Y-%m-%d")
+    today_ny = now.astimezone(NY).date()
+    if not is_show_day(today_ny) and os.environ.get("FORCE_EPISODE") != "1":
+        log(f"{today_ny} is a weekend or US holiday; no episode today")
+        return
+    gap = days_since_last_show(today_ny)
+    FRESH_DAYS = 1 + gap
     EPISODES.mkdir(parents=True, exist_ok=True)
     if os.environ.get("SKIP_IF_EXISTS") == "1" and (EPISODES / f"{slug}.mp3").exists():
         log(f"episode {slug} already exists; skipping backup run")
@@ -974,7 +1022,7 @@ def main():
 
     if not DRY:
         pick_models()
-    items = gather_news()
+    items = gather_news(hours=30 + 24 * (gap - 1))
     log(f"{len(items)} news items")
     if not items and not DRY:
         sys.exit("No news found; skipping today")
