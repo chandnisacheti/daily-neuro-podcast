@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-01",
-  "titles": [
-   "J&J nabs FDA approval for faster Varipulse Pro pulsed field ablation system - MassDevice",
-   "Grey Matter unveils depression-fighting ultrasound helmet as it gears up for clinical trial - BetaKit",
-   "Apricity Robotics raises US$16.1 million for robotic ultrasound assistant - Health Tech World",
-   "One in Three Young Adults Turn to AI Chatbots for Mental Health Support",
-   "US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 820 cr - People Matters - HR News"
-  ]
- },
- {
   "slug": "2026-12-02",
   "titles": [
    "Medtronic gains FDA nod for renal denervation wrist access",
@@ -67,6 +57,16 @@
    "Nuropod Wearable Auricular VNS Announced Amid Growing Neuromodulation Interest - USA Today",
    "Bid Farewell to Channel Count Involution: Visual Reconstruction Brain-Computer Interfaces Compete on Evidence Quality and Accessibility - 36Kr",
    "Miniature brain implant uses heat and cold to control brain activity - Advanced Science News"
+  ]
+ },
+ {
+  "slug": "2026-12-08",
+  "titles": [
+   "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface - SingularityHub",
+   "Medtech company raises $167M to get new heart valve tech closer to FDA approval - Cardiovascular Business",
+   "Kernel Unveils Next-Generation Brain Imaging System Flow 2e and Launches Initiative to Build a Multimodal Foundation Model of the Human Brain - Business Wire",
+   "China's BrainCo says it fitted 10,000 amputees with bionic hands in a year—no brain surgery required - Fortune",
+   "Seers Wins Approval in Australia for Wearable ECG AI Solution, Expanding Overseas Reach - 파이낸셜뉴스"
   ]
  }
 ]
