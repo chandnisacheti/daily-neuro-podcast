@@ -2,121 +2,76 @@
  "date": "2026-12-08",
  "leads": [
   {
-   "company": "Neuralink",
+   "company": "BrainsWay",
    "signal": "fda",
-   "detail": "Neuralink received FDA approval to launch its pivotal clinical trial enrolling 20 participants to evaluate its implantable brain-computer interface for individuals with severe paralysis from ALS.",
-   "location": "Fremont, USA",
+   "detail": "BrainsWay received FDA 510(k) clearance expanding the indication of its Deep Transcranial Magnetic Stimulation system to treat adults with major depressive disorder and co-occurring PTSD symptoms.",
+   "location": "",
    "nyc": false,
-   "why_relevant": "This pivotal BCI study directly aligns with cutting-edge implantable neural decoding, electrode-tissue interfaces, and real-time biosignal ML engineering.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkpNWjFqZFZvMzdpUVpyUWZtUFdOeGJwQlJES1RoaEN0Uk5tSG9sbWp2NHM4UDFEemFtX3I1Mks5cUdYNEpPTDgwUXlzcDEydFlFckdJc0JhdlI0ak12SFpZcFpvUkJVUjExR093ektxdWRKazZVRDVjZm1fa21GTGJWel9kZ3hfR2tKb04zejdTSldaMHRuTkgxTUNGY1F1MS1lMjNYZjhMUU02MWgwc0plRUc?oc=5"
+   "why_relevant": "Provides high-value commercial and clinical exposure to non-invasive transcranial magnetic neuromodulation systems and therapeutic protocol design.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZEZjb0RaZG9SX1pxZEV3bUF0NXQ4SWZZZHRILV9tVUpSd29BZE4zQ29Uc2tvMnRzbGRVMlBrUklrVEFWcDdfSW0xT3htd2UwNU9KdHo3bEozTkQ1WExXNnA5VndsLUVrbVY4c052VFkxcEFPREo0aXFRNEhBMVVfVHRzRGNOSWdT?oc=5"
+  },
+  {
+   "company": "Mayo Clinic",
+   "signal": "research",
+   "detail": "Mayo Clinic researchers developed the Brain-State Foundation Model trained on 17.9 billion intracranial EEG data points to predict seizures up to four hours early and guide closed-loop neuromodulation.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Directly targets biosignal machine learning, foundation models for electrophysiology, and next-generation closed-loop neuromodulation control.",
+   "link": "https://neurosciencenews.com/ai-brain-states-seizures-32465/"
   },
   {
    "company": "Kernel",
    "signal": "expansion",
-   "detail": "Kernel unveiled its next-generation Flow 2e wearable whole-head brain imaging system and launched an initiative to build a multimodal foundation model of the human brain.",
-   "location": "Culver City, USA",
+   "detail": "Kernel released a wearable whole-head brain imager designed for non-invasive neural monitoring and neurotech research.",
+   "location": "",
    "nyc": false,
-   "why_relevant": "The release focuses directly on non-invasive wearable neuroimaging hardware combined with foundation ML models for decoding brain activity.",
-   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRTRBX2c2N19kUjUyRWN6SU5ZUnR2N2kxZGJtbFgwVjM2cWxlN3lDbTBkVk53TjU5WXdZMTExclFNR3FUVE1aZzA1QWM3RzdocWozTnpkVldLQUJIbnlBcVVPQnE3WGt3NXY3VWhtTHpnUGkxUUU4c3pDZHduZ1JoSmVmeTV6bDZDWkJEbmFUOVhkZnJRQk4wenJJZmhqQnBHcWdObHpNdU9pT0FFaThzUW1ZQ2wwSnVaR056UFVpdFNBR3hieDVlakdfcGhOSHNBRWNfeDdSem1SWGVZdnZEVU9HMEtmV2Zicng2eWJZSWFfYlhWejl5YXdCa2M0QU5xTklnNXQxVHNFZnh2cDNiRGx1T2RldV9sa1dNTjc0a0lFR2tI?oc=5"
-  },
-  {
-   "company": "BrainCo",
-   "signal": "funding",
-   "detail": "BrainCo raised $280 million in a funding round co-led by IDG Capital and Walden International to expand commercial production of its non-invasive EMG and EEG wearable prosthetics.",
-   "location": "Hangzhou, China",
-   "nyc": false,
-   "why_relevant": "BrainCo specializes in non-invasive neural decoding algorithms using EMG and EEG signals to control robotic prosthetics in real time.",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzTnhZTXh0aERzRTA1VURnT1loVWRMc3BkOHFMblJodzF2ZXNhMG1iY29KSnpqaEtmRTNJY3ltMExVeGV3XzFvYl9PbTFIblR6UmgtQ3VydkllbHpJcHh4Q01pVGV2RHNscmZCWUxsTTBybVk?oc=5"
-  },
-  {
-   "company": "LivaNova",
-   "signal": "fda",
-   "detail": "LivaNova submitted two FDA Premarket Approval (PMA) applications to advance its neuromodulation technologies.",
-   "location": "Houston, USA",
-   "nyc": false,
-   "why_relevant": "LivaNova is a leader in clinical neuromodulation, making its device approvals highly relevant to therapeutic vagus nerve and bioelectric stimulation.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcWFDSEpETm9hQl85N25KN0thNzN1elpCMEZDaG5mSGRuWlk4ckJlOVpwbDVsSF9MZVBLN29lWWVwcmNWa3BLc3NpbjJmWjVXYW85RzFkc3hFTGNzcS1STjhHc3lucnJBeW9pU1pUaGtwZFBQaWhDcUhvbVloZjJiWjRpUDZHM1lZbDA4a0NUcDltVDZ2TnBWX0hpSndrSXU3dGllZw?oc=5"
+   "why_relevant": "Directly aligns with neural wearables, non-invasive brain imaging hardware, and large-scale biosignal time-series analysis.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWUJkLTE1elc5SHl4QlBvZGJzdEIwMmpEeHAzUU15Z05Xb0laOFRnblhhcjVyME14M0p5VDI4V3Z5cFBTU1lEckVxbTE1ZlROaVQ5aUl2MWRpNDg4M01HbWRiOWlEOUNmcDJyVFpJSjRHQllraXI2b0pqWkwxaUlKNmNWLXlGRWoydmI0U0ZJRHQ?oc=5"
   },
   {
    "company": "Masimo",
    "signal": "fda",
-   "detail": "Masimo received FDA clearance for its smartSedLine Brain Monitoring System for electroencephalography-based depth-of-anesthesia monitoring.",
-   "location": "Irvine, USA",
+   "detail": "Masimo received FDA 510(k) clearance for smartSedLine, a next-generation brain function monitoring platform providing responsive EEG tracking of patient brain states under anesthesia.",
+   "location": "",
    "nyc": false,
-   "why_relevant": "This clearance involves EEG bio-signal processing algorithms and non-invasive neuromonitoring sensor arrays.",
+   "why_relevant": "Involves commercial-scale EEG biosignal processing, real-time brain state estimation, and automated physiological feature extraction.",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFJ3RnZVTmpxUl85cjMzQmtQUldIVGNodF9INzVORjZPZkRqTkNleTNoUGUwUzhyai1HSDh6eXpldW5NVVJ6MERqVjZJVmFqa09YeTJlVkZSQV9vWUNfSW5GWTVDcGdna2pTajA5alVJZ2hFWmx1TlRQZzMtVFZXaklyTzluQ1hjc3FtWkJjNkxfZUlOb05NNllNZk9ZeUJDc3kxWHk5WmRScEJiYzFlRzJSOG9sc0VvR0VXX25ndw?oc=5"
   },
   {
-   "company": "Pengnao Technology",
+   "company": "SynSense",
    "signal": "funding",
-   "detail": "Pengnao Technology raised a $1.5 million angel round to develop brain-computer health devices.",
+   "detail": "SynSense secured a Series C funding round to advance its commercial neuromorphic computing chip architecture.",
    "location": "",
    "nyc": false,
-   "why_relevant": "The funding supports early-stage growth in brain-computer interface hardware and bio-signal analytical software.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEkxSERrTXFGZlpOc2QxWnRKUW94WHFuMW1hbjAyc3NPR2s1eXdqZFhicERmaHE3VmVKalFab3VuZGh6QVpJaExhTDhPVTFTLUNsM0ZhbzVRbnMxcDJaZkptQ04xNTJvclVSTEZIektFREtkWTlPUXdMRlBKeWJXcEc3enlDMnhkUnNmMVRfa2hnUEN1Z25PSm9UMndqMmQwRUdLNGNNLUZSUllRZTFn?oc=5"
+   "why_relevant": "Neuromorphic edge-AI hardware is critical for ultra-low-power, on-device biosignal decoding in next-generation neural interfaces and wearables.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGdieEItdzd3T1l1T2tVSXJlTFRrR0Focl9pYmVOQzlRU3AzblFDRmVCSkdoRkJFWDBlVkNhOUxHUDJaM3FRVGJxNTdtV2l5QzRLQnRCOUhOTHBkT0l0TjFXM1ZjbEtCZkhBQjFUYTk4MmViZDBLS25NRDM1aGF1eEFVeDBlcDJJV1o4eFhoYXNDaFk?oc=5"
   },
   {
-   "company": "SK Biopharmaceuticals",
+   "company": "BrainCo",
    "signal": "expansion",
-   "detail": "SK Biopharmaceuticals expanded its AI healthcare portfolio with plans to launch a wearable EEG device and an AI-driven epilepsy app next year.",
-   "location": "Seoul, South Korea",
+   "detail": "BrainCo reached a milestone of fitting 10,000 amputees in a single year with non-invasive, biosignal-driven bionic hands.",
+   "location": "China",
    "nyc": false,
-   "why_relevant": "Integrates wearable biosensors (EEG) with machine learning algorithms targeted at seizure detection and neurological monitoring.",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlQ3NBRG5nUE5yX2ptQV9ialU4aVI5WF9oaC1UT21CMGhGbEswallNbWRLUTVvbG1JUHAzYnJqcE1MSWxERlNjZHpUNA?oc=5"
+   "why_relevant": "Demonstrates commercial translation of surface EMG and neural biosignal decoding into robotic prosthetic motor control.",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzTnhZTXh0aERzRTA1VURnT1loVWRMc3BkOHFMblJodzF2ZXNhMG1iY29KSnpqaEtmRTNJY3ltMExVeGV3XzFvYl9PbTFIblR6UmgtQ3VydkllbHpJcHh4Q01pVGV2RHNscmZCWUxsTTBybVk?oc=5"
   },
   {
-   "company": "Cebreo Medical",
+   "company": "SOZOHealth Holdings",
    "signal": "fda",
-   "detail": "Cebreo Medical received European regulatory clearance for its wearable EEG device targeted at extended ambulatory patient monitoring.",
+   "detail": "SOZOHealth Holdings received expanded FDA clearance for its SOZO Pro bioimpedance spectroscopy platform.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Demonstrates commercial translation of wearable EEG sensors for continuous, non-invasive neurological telemetry.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcUhYSl94bzM4QUlEUGxUT19LMVZTT3NQcVFsM1c0X3Q1aFdIZ2d1ZG5Yc0pUZlB6cDI3RlVHM1lMU1dHREQ3WHB0bXlRdnh5M1ZPcExKUkx6YnRPQm55SW9zNG5paDFZOWdSWWhGelBsdVpZYVZWZTBMcG9ROF9CUnh0X1hRZUl5U180Q3ZqamR4MW1qZTRyS1dDTzRHVlFIZXRBMnRsMDNabTlTVmVlX2FReVQ3TGJnempXeUFtbWtYcG8?oc=5"
-  },
-  {
-   "company": "Seers",
-   "signal": "fda",
-   "detail": "Seers obtained TGA approval in Australia for its mobiCARE AI-driven wearable ECG analysis system, adding to its previous FDA 510(k) clearance.",
-   "location": "Seoul, South Korea",
-   "nyc": false,
-   "why_relevant": "Combines physiological signal sensing (wearable ECG patch) with AI bio-signal interpretation algorithms for clinical arrhythmia diagnosis.",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hTHpZTV9aZjJ3OVoySEIyV0ppdG9uelpoQWg4MHdFb1pjNXRCLWNlWm1NS1dBNmt1dXdhVFJyakdvS3hPRTB3UWF0ZDRaQlJJLVFVdmNaR2I?oc=5"
-  },
-  {
-   "company": "Nurosym",
-   "signal": "expansion",
-   "detail": "Nurosym announced wearable vagus nerve stimulation technology aimed at modulating autonomic tone and improving heart rate variability.",
-   "location": "London, United Kingdom",
-   "nyc": false,
-   "why_relevant": "Directly applicable to non-invasive peripheral nerve stimulation, autonomic biometrics (HRV), and closed-loop biofeedback.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXlzY3VXZF8zR0gtekRCRHVkY01VbXJ3WV9OYi1sSDBfWU81dGVUdFZETy03c3o5bFFoYzdLeGI1OGh5S29icjlKT2ZQRTAwMmIwalQ2b3JrTGZqVjJJVnN1YjFKZEpQS1gzR01xa3piV3FjdldWLTluU1VLVkJlUThHYUU3aUtBMXhpc21pbkRaM2I3VHk0MkQtWXU0N2JZdnhsenB2Y2tJOTBnUVdNa1RXdkNUZjNDWmtORVNRMWlaWXQyOHpV?oc=5"
-  },
-  {
-   "company": "VDyne",
-   "signal": "funding",
-   "detail": "VDyne raised $167 million in financing led by Vensana Capital to advance its TriNova transcatheter tricuspid valve replacement system through clinical trials toward regulatory approval.",
-   "location": "Maple Grove, USA",
-   "nyc": false,
-   "why_relevant": "Provides structural cardiovascular device design experience applicable to catheter instrumentation and biomechanics engineering.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2pWaW5PemxNY3QtR2xfLTFRNHRKdVpZeldTeVRaSzhtTjdQUmpDWm1qbW10Rmc2Z3Btdnhaa3NnMXQ4S05KMGF1Wm41b25Kay1HVThJN09seG02M0plSUVJZ1JBWWVYNEJRXzdzX2podTdYZTZUcXhCNW9zMXdWRjBYcEJaWDZKcWdIOFRBbTNwbmVfS2lRWkcyS09BWGhjTmRPbHlWbEFjaWl3SldEUGJJVTRiSjNUampMdVR5MHFnWjlLRXFZRWJpcGs4dHI1QXRicVpMWGdwUmxiQzlWUjExSQ?oc=5"
+   "why_relevant": "Employs physiological bioimpedance signal measurement and non-invasive hardware sensing relevant to wearable diagnostic tools.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTzAxTkk2OWZGVGtSc3pIY1l0TlNaVXF2RHZZdTFrU2RsNTZzdVNvdkRfb0ZIUDJsNlZRWklEZnNjcGtQcDFQbUFIb2N2SFlpRzlGdGlwWm1ESUwxSzlfTjYtV3haajgtV0hDVng0MURYbV8ydnRJRnoyQ25UWWxhU3l0NHJFU3JBOFctcG9OZUNmZ0xVSHJCemNqOFM5VS15SVFnRWZoRWk5ZnI2NWQxWHV1TGVQUmRfVDluSk1OZldGV0k2Mk5XMXZmN1EzS2JpVjl5SzlVbkZpN1pySHVWSkpqZ3hoRlhB?oc=5"
   },
   {
    "company": "Relief Cardiovascular",
    "signal": "funding",
-   "detail": "Relief Cardiovascular raised $62 million to fund the development of a smart heart failure implantable device.",
+   "detail": "Relief Cardiovascular raised $62 million in Series B funding to advance clinical trials for its therapeutic heart failure decongestion device.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Involves smart implantable sensors, embedded telemetry, and physiological signal monitoring for cardiovascular healthtech.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhwbmx5SlZ3aVdxQm9SM2xNSy1JN2dzcmRMNFg1MmdoZUdFNHpzVWRLRFRWdkNGNGFZT0taQkF6Rk1Xb0xjOTl0RkNKcWVQWWhwdjF3ckljZS1rT04xNEtocVVOekR0dy1BTGFJZ09Mc0RHRk4wYjJQUWk2Q2JUUnpuUEZfbGRpZzBDRmtjSDNPTUk3LU92ZWYzMThvcHU1?oc=5"
-  },
-  {
-   "company": "Boston Scientific",
-   "signal": "acquisition",
-   "detail": "Boston Scientific announced plans to acquire Penumbra for $14.5 billion while offloading embolization coil assets to Merit Medical.",
-   "location": "Marlborough, USA",
-   "nyc": false,
-   "why_relevant": "Massive corporate expansion in neurovascular and peripheral interventional medtech devices.",
-   "link": "https://www.medtechdive.com/news/boston-scientific-offloads-peripheral-embolization-coils-ahead-of-penumbra/876563/"
+   "why_relevant": "Provides high-growth medical device engineering and clinical verification experience in an active medtech startup environment.",
+   "link": "https://www.medtechdive.com/news/relief-cardiovascular-raises-62m-for-heart-failure-clinical-trials/876640/"
   }
  ]
 }
