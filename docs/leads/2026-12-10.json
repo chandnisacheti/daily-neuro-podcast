@@ -1,0 +1,92 @@
+[
+ {
+  "company": "Kaon",
+  "signal": "funding",
+  "detail": "Brain-computer interface startup Kaon launched and emerged from stealth with $265 million in funding to turn UCSF speech-decoding research into a clinical device.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Translating speech-decoding BCI research into a commercial implant directly involves advanced biosignal ML and neural decoding algorithms.",
+  "link": "https://www.massdevice.com/brain-computer-interface-startup-kaon-launches-with-265m/"
+ },
+ {
+  "company": "NeuroXess",
+  "signal": "research",
+  "detail": "NeuroXess has initiated a GCP registrational trial for its Triple-F speech brain-computer interface.",
+  "location": "Shanghai, China",
+  "nyc": false,
+  "why_relevant": "Registrational clinical trials of speech BCIs require robust real-time neural decoding and biosignal machine learning pipelines.",
+  "link": "https://pandaily.com/neuroxess-triple-f-speech-bci-gcp-registrational-trial"
+ },
+ {
+  "company": "SynSense",
+  "signal": "funding",
+  "detail": "SynSense raised hundreds of millions of yuan to advance neuromorphic computing chips and brain-computer interfaces.",
+  "location": "China",
+  "nyc": false,
+  "why_relevant": "Neuromorphic hardware offers ultra-low-power, event-driven signal processing critical for on-device ML in next-generation BCI implants.",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3pPN3p5TldDOXBEZzdYc0hBbDJIRHMtQWozakRsVmg4RlUzU0hzQmllTXZnc1ZVTEdFa3luQXpDT2ZEdklvS05JU2Nyekt4UEVkQWdoNlRqRW9qRFBnZE9sZEg2LTlYRGJjZ1RMaWp0Q2FiYUdqQVpPNzNnVlp4N0tGLWJrZUMwY0dPbmZiZlZFUi1vUExiUjBCTDBLeTBjb0VCTS1RTks1N3FUNDRHNEZPaGNSTWdtYXpHNGtxWjRSbXVpZzBHTE9n?oc=5"
+ },
+ {
+  "company": "BrainsWay",
+  "signal": "fda",
+  "detail": "BrainsWay secured FDA clearance for its Deep TMS device to treat depression and PTSD symptoms in adults aged 22 and older.",
+  "location": "Jerusalem, Israel",
+  "nyc": false,
+  "why_relevant": "BrainsWay is a leader in non-invasive neuromodulation, presenting practical applications for students focusing on brain stimulation technologies.",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEhhT0ZxdlF0blBHYS1MYi1oRUZLUEdkTDlmVFdlZk9EWEZwandxQXNSbG1BSnZubGlqUlJSTHRiQmd3cDRkUWJ2Y2tpdGRZaVVhWFRobkRIQlh6NHZVT2ZOV0szbTlIU1I4N1g5cUJBTnFjOGhJLVo0cDZoZnRGSGdRWGh1cTc5ZGJuQm1RYnY?oc=5"
+ },
+ {
+  "company": "Subsense",
+  "signal": "hiring",
+  "detail": "Subsense appointed former Blackrock Neurotech CFO Thomas Thiele as its new Chief Financial Officer.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Executive hires from top BCI firms like Blackrock Neurotech indicate organizational scaling within the neural engineering space.",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnNEbURJa2lmN0NaeUFUbXNNM3E0NG42TVpmMElvcXI0XzFqdjNPZU9KQ1llcWtwR0ZtYTVNTWhhSGZ4SUJXejF3czc2cjJ5c3VGdXFSeEx1WjUxVE4zd0F1WkZWdlJKWWFfRWZlOTVJYW42VkVfamlUR1ZIQVVvT1NXTlB5eTdZNlRDSFd6UkF2QlpEQjVUOW91U2o5WDA3WjBTSXZTMmk0NmRWUWZJZUtRT0l3LWxiVDBTXy1FT3Y1MmQ4Y004?oc=5"
+ },
+ {
+  "company": "Oura",
+  "signal": "partnership",
+  "detail": "Oura joined a federal ARPA-H project to evaluate how smart ring wearable sensor data can power an AI agent for heart failure management.",
+  "location": "Oulu, Finland",
+  "nyc": false,
+  "why_relevant": "This project integrates commercial consumer physiological wearable data with predictive health AI, a core topic in biosignal ML.",
+  "link": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/"
+ },
+ {
+  "company": "Berlin Heals",
+  "signal": "funding",
+  "detail": "Medtronic led a $38 million investment round in Berlin Heals to advance its implantable cardiac microcurrent electrical stimulation therapy for heart failure.",
+  "location": "Berlin, Germany",
+  "nyc": false,
+  "why_relevant": "Bioelectric stimulation and implantable microcurrent delivery directly align with bioengineering principles used in neuromodulation devices.",
+  "link": "https://www.medtechdive.com/news/medtronic-leads-38m-investment-in-heart-failure-startup-berlin-heals/876783/"
+ },
+ {
+  "company": "Abbott",
+  "signal": "partnership",
+  "detail": "Abbott was named by the FDA as one of nine finalists in a home innovation challenge to create devices aimed at reducing hospital readmissions.",
+  "location": "Abbott Park, IL, USA",
+  "nyc": false,
+  "why_relevant": "Developing smart home medical devices involves physiological sensor monitoring and edge biosignal processing.",
+  "link": "https://www.medtechdive.com/news/fda-names-finalists-for-home-innovation-challenge/876737/"
+ },
+ {
+  "company": "BD",
+  "signal": "partnership",
+  "detail": "BD was selected as an FDA finalist to build innovative home monitoring devices designed to curb hospital readmissions.",
+  "location": "Franklin Lakes, NJ, USA",
+  "nyc": false,
+  "why_relevant": "Large medtech initiatives in remote physiological tracking require expertise in wearable biomedical sensors and clinical signal analysis.",
+  "link": "https://www.medtechdive.com/news/fda-names-finalists-for-home-innovation-challenge/876737/"
+ },
+ {
+  "company": "Ro",
+  "signal": "funding",
+  "detail": "Ro secured up to $2 billion in growth financing commitment from General Catalyst's Customer Value Fund to expand its digital health platform.",
+  "location": "New York, NY, USA",
+  "nyc": true,
+  "why_relevant": "Massive capital access at an NYC-based digital health company supports extensive engineering, healthtech data infrastructure, and AI development.",
+  "link": "https://www.fiercehealthcare.com/finance/ro-secures-2b-financing-commitment-general-catalyst-fuel-growth"
+ }
+]

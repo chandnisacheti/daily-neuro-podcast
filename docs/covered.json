@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-02",
-  "titles": [
-   "Medtronic gains FDA nod for renal denervation wrist access",
-   "Neurava Raises $3.5 Million to Advance FDA Clearances and Market Readiness of Novel Epilepsy Monitoring Platform - Morningstar",
-   "Oura Knicks Partnership Expands to Garden Concerts as Suit Challenges Ring's Sleep-Stage Claims - Tech Times",
-   "Exclusive: Polarity Surgical raises $10.5M for MRI-guided surgical robot - Axios",
-   "BrainPatch eyes US, India and China expansion - Business Weekly"
-  ]
- },
- {
   "slug": "2026-12-03",
   "titles": [
    "BCI SONICS Announces Nearly US$42 Million in Cumulative Funding, Outlines NeuroAI Strategy - BioSpace",
@@ -67,6 +57,15 @@
    "Relief Cardiovascular raises $62M for heart failure clinical trials",
    "Connect & Heal raises US$50m from Novo Holdings - Health Tech World",
    "AI Tool Maps Shared Brain States Across People to Predict Seizures"
+  ]
+ },
+ {
+  "slug": "2026-12-10",
+  "titles": [
+   "Brain-computer interface startup Kaon launches with $265M - MassDevice",
+   "Ro secures $2B financing commitment from General Catalyst to fuel growth - Fierce Healthcare",
+   "Serenity Medical Receives FDA IDE Approval for Shepherd SOUND, a Pivotal Randomized Controlled Trial in Severe Pulsatile Tinnitus - BioSpace",
+   "Oura joins ARPA-H project to build AI agent for heart disease"
   ]
  }
 ]

@@ -1,77 +1,95 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "leads": [
   {
-   "company": "BrainsWay",
-   "signal": "fda",
-   "detail": "BrainsWay received FDA 510(k) clearance expanding the indication of its Deep Transcranial Magnetic Stimulation system to treat adults with major depressive disorder and co-occurring PTSD symptoms.",
+   "company": "Kaon",
+   "signal": "funding",
+   "detail": "Brain-computer interface startup Kaon launched and emerged from stealth with $265 million in funding to turn UCSF speech-decoding research into a clinical device.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Provides high-value commercial and clinical exposure to non-invasive transcranial magnetic neuromodulation systems and therapeutic protocol design.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZEZjb0RaZG9SX1pxZEV3bUF0NXQ4SWZZZHRILV9tVUpSd29BZE4zQ29Uc2tvMnRzbGRVMlBrUklrVEFWcDdfSW0xT3htd2UwNU9KdHo3bEozTkQ1WExXNnA5VndsLUVrbVY4c052VFkxcEFPREo0aXFRNEhBMVVfVHRzRGNOSWdT?oc=5"
+   "why_relevant": "Translating speech-decoding BCI research into a commercial implant directly involves advanced biosignal ML and neural decoding algorithms.",
+   "link": "https://www.massdevice.com/brain-computer-interface-startup-kaon-launches-with-265m/"
   },
   {
-   "company": "Mayo Clinic",
+   "company": "NeuroXess",
    "signal": "research",
-   "detail": "Mayo Clinic researchers developed the Brain-State Foundation Model trained on 17.9 billion intracranial EEG data points to predict seizures up to four hours early and guide closed-loop neuromodulation.",
-   "location": "",
+   "detail": "NeuroXess has initiated a GCP registrational trial for its Triple-F speech brain-computer interface.",
+   "location": "Shanghai, China",
    "nyc": false,
-   "why_relevant": "Directly targets biosignal machine learning, foundation models for electrophysiology, and next-generation closed-loop neuromodulation control.",
-   "link": "https://neurosciencenews.com/ai-brain-states-seizures-32465/"
-  },
-  {
-   "company": "Kernel",
-   "signal": "expansion",
-   "detail": "Kernel released a wearable whole-head brain imager designed for non-invasive neural monitoring and neurotech research.",
-   "location": "",
-   "nyc": false,
-   "why_relevant": "Directly aligns with neural wearables, non-invasive brain imaging hardware, and large-scale biosignal time-series analysis.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWUJkLTE1elc5SHl4QlBvZGJzdEIwMmpEeHAzUU15Z05Xb0laOFRnblhhcjVyME14M0p5VDI4V3Z5cFBTU1lEckVxbTE1ZlROaVQ5aUl2MWRpNDg4M01HbWRiOWlEOUNmcDJyVFpJSjRHQllraXI2b0pqWkwxaUlKNmNWLXlGRWoydmI0U0ZJRHQ?oc=5"
-  },
-  {
-   "company": "Masimo",
-   "signal": "fda",
-   "detail": "Masimo received FDA 510(k) clearance for smartSedLine, a next-generation brain function monitoring platform providing responsive EEG tracking of patient brain states under anesthesia.",
-   "location": "",
-   "nyc": false,
-   "why_relevant": "Involves commercial-scale EEG biosignal processing, real-time brain state estimation, and automated physiological feature extraction.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFJ3RnZVTmpxUl85cjMzQmtQUldIVGNodF9INzVORjZPZkRqTkNleTNoUGUwUzhyai1HSDh6eXpldW5NVVJ6MERqVjZJVmFqa09YeTJlVkZSQV9vWUNfSW5GWTVDcGdna2pTajA5alVJZ2hFWmx1TlRQZzMtVFZXaklyTzluQ1hjc3FtWkJjNkxfZUlOb05NNllNZk9ZeUJDc3kxWHk5WmRScEJiYzFlRzJSOG9sc0VvR0VXX25ndw?oc=5"
+   "why_relevant": "Registrational clinical trials of speech BCIs require robust real-time neural decoding and biosignal machine learning pipelines.",
+   "link": "https://pandaily.com/neuroxess-triple-f-speech-bci-gcp-registrational-trial"
   },
   {
    "company": "SynSense",
    "signal": "funding",
-   "detail": "SynSense secured a Series C funding round to advance its commercial neuromorphic computing chip architecture.",
-   "location": "",
-   "nyc": false,
-   "why_relevant": "Neuromorphic edge-AI hardware is critical for ultra-low-power, on-device biosignal decoding in next-generation neural interfaces and wearables.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGdieEItdzd3T1l1T2tVSXJlTFRrR0Focl9pYmVOQzlRU3AzblFDRmVCSkdoRkJFWDBlVkNhOUxHUDJaM3FRVGJxNTdtV2l5QzRLQnRCOUhOTHBkT0l0TjFXM1ZjbEtCZkhBQjFUYTk4MmViZDBLS25NRDM1aGF1eEFVeDBlcDJJV1o4eFhoYXNDaFk?oc=5"
-  },
-  {
-   "company": "BrainCo",
-   "signal": "expansion",
-   "detail": "BrainCo reached a milestone of fitting 10,000 amputees in a single year with non-invasive, biosignal-driven bionic hands.",
+   "detail": "SynSense raised hundreds of millions of yuan to advance neuromorphic computing chips and brain-computer interfaces.",
    "location": "China",
    "nyc": false,
-   "why_relevant": "Demonstrates commercial translation of surface EMG and neural biosignal decoding into robotic prosthetic motor control.",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzTnhZTXh0aERzRTA1VURnT1loVWRMc3BkOHFMblJodzF2ZXNhMG1iY29KSnpqaEtmRTNJY3ltMExVeGV3XzFvYl9PbTFIblR6UmgtQ3VydkllbHpJcHh4Q01pVGV2RHNscmZCWUxsTTBybVk?oc=5"
+   "why_relevant": "Neuromorphic hardware offers ultra-low-power, event-driven signal processing critical for on-device ML in next-generation BCI implants.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3pPN3p5TldDOXBEZzdYc0hBbDJIRHMtQWozakRsVmg4RlUzU0hzQmllTXZnc1ZVTEdFa3luQXpDT2ZEdklvS05JU2Nyekt4UEVkQWdoNlRqRW9qRFBnZE9sZEg2LTlYRGJjZ1RMaWp0Q2FiYUdqQVpPNzNnVlp4N0tGLWJrZUMwY0dPbmZiZlZFUi1vUExiUjBCTDBLeTBjb0VCTS1RTks1N3FUNDRHNEZPaGNSTWdtYXpHNGtxWjRSbXVpZzBHTE9n?oc=5"
   },
   {
-   "company": "SOZOHealth Holdings",
+   "company": "BrainsWay",
    "signal": "fda",
-   "detail": "SOZOHealth Holdings received expanded FDA clearance for its SOZO Pro bioimpedance spectroscopy platform.",
-   "location": "",
+   "detail": "BrainsWay secured FDA clearance for its Deep TMS device to treat depression and PTSD symptoms in adults aged 22 and older.",
+   "location": "Jerusalem, Israel",
    "nyc": false,
-   "why_relevant": "Employs physiological bioimpedance signal measurement and non-invasive hardware sensing relevant to wearable diagnostic tools.",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTzAxTkk2OWZGVGtSc3pIY1l0TlNaVXF2RHZZdTFrU2RsNTZzdVNvdkRfb0ZIUDJsNlZRWklEZnNjcGtQcDFQbUFIb2N2SFlpRzlGdGlwWm1ESUwxSzlfTjYtV3haajgtV0hDVng0MURYbV8ydnRJRnoyQ25UWWxhU3l0NHJFU3JBOFctcG9OZUNmZ0xVSHJCemNqOFM5VS15SVFnRWZoRWk5ZnI2NWQxWHV1TGVQUmRfVDluSk1OZldGV0k2Mk5XMXZmN1EzS2JpVjl5SzlVbkZpN1pySHVWSkpqZ3hoRlhB?oc=5"
+   "why_relevant": "BrainsWay is a leader in non-invasive neuromodulation, presenting practical applications for students focusing on brain stimulation technologies.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEhhT0ZxdlF0blBHYS1MYi1oRUZLUEdkTDlmVFdlZk9EWEZwandxQXNSbG1BSnZubGlqUlJSTHRiQmd3cDRkUWJ2Y2tpdGRZaVVhWFRobkRIQlh6NHZVT2ZOV0szbTlIU1I4N1g5cUJBTnFjOGhJLVo0cDZoZnRGSGdRWGh1cTc5ZGJuQm1RYnY?oc=5"
   },
   {
-   "company": "Relief Cardiovascular",
-   "signal": "funding",
-   "detail": "Relief Cardiovascular raised $62 million in Series B funding to advance clinical trials for its therapeutic heart failure decongestion device.",
+   "company": "Subsense",
+   "signal": "hiring",
+   "detail": "Subsense appointed former Blackrock Neurotech CFO Thomas Thiele as its new Chief Financial Officer.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Provides high-growth medical device engineering and clinical verification experience in an active medtech startup environment.",
-   "link": "https://www.medtechdive.com/news/relief-cardiovascular-raises-62m-for-heart-failure-clinical-trials/876640/"
+   "why_relevant": "Executive hires from top BCI firms like Blackrock Neurotech indicate organizational scaling within the neural engineering space.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnNEbURJa2lmN0NaeUFUbXNNM3E0NG42TVpmMElvcXI0XzFqdjNPZU9KQ1llcWtwR0ZtYTVNTWhhSGZ4SUJXejF3czc2cjJ5c3VGdXFSeEx1WjUxVE4zd0F1WkZWdlJKWWFfRWZlOTVJYW42VkVfamlUR1ZIQVVvT1NXTlB5eTdZNlRDSFd6UkF2QlpEQjVUOW91U2o5WDA3WjBTSXZTMmk0NmRWUWZJZUtRT0l3LWxiVDBTXy1FT3Y1MmQ4Y004?oc=5"
+  },
+  {
+   "company": "Oura",
+   "signal": "partnership",
+   "detail": "Oura joined a federal ARPA-H project to evaluate how smart ring wearable sensor data can power an AI agent for heart failure management.",
+   "location": "Oulu, Finland",
+   "nyc": false,
+   "why_relevant": "This project integrates commercial consumer physiological wearable data with predictive health AI, a core topic in biosignal ML.",
+   "link": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/"
+  },
+  {
+   "company": "Berlin Heals",
+   "signal": "funding",
+   "detail": "Medtronic led a $38 million investment round in Berlin Heals to advance its implantable cardiac microcurrent electrical stimulation therapy for heart failure.",
+   "location": "Berlin, Germany",
+   "nyc": false,
+   "why_relevant": "Bioelectric stimulation and implantable microcurrent delivery directly align with bioengineering principles used in neuromodulation devices.",
+   "link": "https://www.medtechdive.com/news/medtronic-leads-38m-investment-in-heart-failure-startup-berlin-heals/876783/"
+  },
+  {
+   "company": "Abbott",
+   "signal": "partnership",
+   "detail": "Abbott was named by the FDA as one of nine finalists in a home innovation challenge to create devices aimed at reducing hospital readmissions.",
+   "location": "Abbott Park, IL, USA",
+   "nyc": false,
+   "why_relevant": "Developing smart home medical devices involves physiological sensor monitoring and edge biosignal processing.",
+   "link": "https://www.medtechdive.com/news/fda-names-finalists-for-home-innovation-challenge/876737/"
+  },
+  {
+   "company": "BD",
+   "signal": "partnership",
+   "detail": "BD was selected as an FDA finalist to build innovative home monitoring devices designed to curb hospital readmissions.",
+   "location": "Franklin Lakes, NJ, USA",
+   "nyc": false,
+   "why_relevant": "Large medtech initiatives in remote physiological tracking require expertise in wearable biomedical sensors and clinical signal analysis.",
+   "link": "https://www.medtechdive.com/news/fda-names-finalists-for-home-innovation-challenge/876737/"
+  },
+  {
+   "company": "Ro",
+   "signal": "funding",
+   "detail": "Ro secured up to $2 billion in growth financing commitment from General Catalyst's Customer Value Fund to expand its digital health platform.",
+   "location": "New York, NY, USA",
+   "nyc": true,
+   "why_relevant": "Massive capital access at an NYC-based digital health company supports extensive engineering, healthtech data infrastructure, and AI development.",
+   "link": "https://www.fiercehealthcare.com/finance/ro-secures-2b-financing-commitment-general-catalyst-fuel-growth"
   }
  ]
 }
