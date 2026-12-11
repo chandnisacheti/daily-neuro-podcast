@@ -1,0 +1,92 @@
+[
+ {
+  "company": "Kaon",
+  "signal": "funding",
+  "detail": "Kaon raised $265 million to advance technology designed to decode brain signals and restore communication in people living with paralysis.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Directly focuses on decoding neural biosignals and brain-computer interface development for motor and speech restoration.",
+  "link": "https://www.medtechdive.com/news/kaon-raises-265m-to-decode-brain-signals-and-restore-communication/876920/"
+ },
+ {
+  "company": "Neuralink",
+  "signal": "expansion",
+  "detail": "Neuralink received a $5,842,037 Texas Semiconductor Innovation Fund grant toward a new $100M+ advanced manufacturing and semiconductor R&D facility in Del Valle, creating 50 jobs.",
+  "location": "Del Valle, Texas, USA",
+  "nyc": false,
+  "why_relevant": "Pioneers high-channel implantable brain-computer interfaces requiring advanced neural signal processing hardware and decoding algorithms.",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2xMZ2l1cFhnY185MkNkZTI0U3U1U3A1U1VPdTBQdF9uUzhrM0w3N25zcTF5SnN1Ymtyd0wyVTIyNUNtd25ZdGFJYlRGeHRTb1hJdmIyVm5aRVlGLWIwSGhERThsSWNjalZOaV9OYjFkVHJVMWJnZTFQYl9IdFNubjRVMzJSb21NTkVkaDV2VkhaSGNPa0NVc2JpSHhSd0hrZHlFTzRTY3oxNVNyV2I4R1Y5R20?oc=5"
+ },
+ {
+  "company": "Archimedes Vascular",
+  "signal": "funding",
+  "detail": "Archimedes Vascular secured $16 million in Series B funding to advance its Barostent device, an endovascular implant providing mechanical neuromodulation of baroreceptors for hypertension.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Provides exposure to autonomic neuromodulation mechanisms and implantable bio-device engineering.",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNkQ0OUhzMUhWWUY2TXJWaF9CbWVVbzRick1wVFU5bVFGSVFHdktCU0NUR2NXcDNjRTd5bDVESGE5OURjaVFWc196dG5IYzg4Y3hZUm4tb2M1MFItN1l3TGlFc2txdGVsSmRuM2lzTkhnemstT3hTOHhDZWZSZVVhT0RnRmhxZXNBMElvSXQ5Q2dIbU54YkZGT0xVcHhDcEQxcDQxOUxHRW5yT19OaXJPTnFCQQ?oc=5"
+ },
+ {
+  "company": "Xsensio",
+  "signal": "partnership",
+  "detail": "Xsensio joined the MIT-led PYTHIA project consortium to collaborate on developing an advanced wearable biosensing patch.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Involves wearable sensor design and real-time physiological signal monitoring relevant to wearable healthtech.",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmg4UUphQWVpRG85TjJ3eG9mMUJMci1MTURlbjRoYnlFbXlQdThuRWtOc25DaDBDTXVxaV9XSzF0bzJqYy04dTh6ZF9KeGprRmItSUZtcXlfQVEtWjRLei1ERFhCcVVyVkpxak51SkVLN2V5bWJ3ODFiQkUzTVJzRk01N0ZQZGFzckhXMw?oc=5"
+ },
+ {
+  "company": "Aster DM Healthcare",
+  "signal": "expansion",
+  "detail": "Aster DM Healthcare launched Aster Walk Again, an advanced robotic neuro-rehabilitation centre in the UAE.",
+  "location": "UAE",
+  "nyc": false,
+  "why_relevant": "Applies robotic neuro-rehabilitation and closed-loop motor recovery technologies relevant to biomedical instrumentation.",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWnN3c3NyTHRBLXBlcERPejdVWVRTYy1rcmdBNGx2aXl0Nm1IT2lxVUtUd1c5Wmw5eEJuV3JDZWVlZG9LWEtmaHhySEh0bDZuWEdudHEzVVhQZFI2YnE4OW5ldGJfRVhTR1l2VXVoZFZSd0l2NkhmazVQYms2VWh1RUFsQ215TDRad2xMcmpUZl9VNW03cUxLY3RNOWpNZDFlZXpoOE0yMzhOTWlaMlFlRmVoZy00VEJwT2o1dzE0TThYTkJ2VmlXd2ZTclQxczlFRzhjdG82Y19vMTVOSUlxejVqbXZfWlpHZlQyQWtWS0RDTnZNVnpCRjRJRHRrbzFkWDhzVjRsbkhOSFBZZFE?oc=5"
+ },
+ {
+  "company": "Terumo Neuro",
+  "signal": "partnership",
+  "detail": "Terumo Neuro secured exclusive distribution rights across the EMEA region for two neurovascular medical devices.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Offers perspective on neuro-interventional device development and large-scale clinical device translation.",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdE9zX1gtUHg5Y3dkMm4zaDM3MUNrM0FMR2NTZmFCRnp2T2I4RmtWVUNwUG5YRWVWWTZwX21YS3JkaTF5ZGNlRXhVRWh4RWVTUGNDeWh1ZGJhU3dhZWhDN0VsVW5kNFhFS0M1YUJZNXkwb0FDVlJrWndIQzVreGEyV3Z0b2tFQmFkVXVuVlNUbHRuMllhQ2dPY1U5Z2RsMjR0enNtaV9wTS0wZVhRWWJnbGlQWQ?oc=5"
+ },
+ {
+  "company": "Ascertain",
+  "signal": "funding",
+  "detail": "Ascertain closed a $24 million funding round to scale agentic artificial intelligence solutions for healthcare workflows.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Demonstrates commercial adoption of machine learning applications within healthtech operations.",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYnNPeG4xMXlhaU16dmV1ckppeVVoOWVaMjZGMTBsd0N6QmN3b0ZVeUtxVlkzeU04RkkzcGlnTC1IVXp0blVNWklISDkyZ1c2d1ZCTzlfbElZR29lVDVHdWZVdklPbWhLUW5vRklWSHowWEt6aU53WlEtTzhveHU5RnFVeGNLU29nMkRXMm9OOUdISlp2WUdvbk9wejNqUDJ2LS1Pdm43Y3NHZTBPWElZenV4RzNGVE5qUmtWcmp4VmVvUQ?oc=5"
+ },
+ {
+  "company": "Stryker",
+  "signal": "fda",
+  "detail": "Stryker obtained FDA clearance for its peripheral intravascular lithotripsy (IVL) system.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Showcases regulatory success and clinical therapeutic device engineering at a leading medtech company.",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVJCcTNDMXAxd0FuOXUtMTJzYVFuSnJqemNsSzQwQmZ3YUNxaGlESnFCODF1SGpPNk5TTDhaVjU5MUxjeGNrLUZIempWNjV4NFMtb0NPOTFzeWw0NHZ4S0JDWkFYbUVUV0c4dDFsSkQ2bnY2ZnlKZnIyRURlMkJRWEIxZndObExVWTAyNm9xb0NwMW15bUV5WEt4WFRvQQ?oc=5"
+ },
+ {
+  "company": "Riverain",
+  "signal": "fda",
+  "detail": "Riverain received FDA clearance for its ClearRead CT Aorta imaging analysis software.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Involves machine learning deployment on clinical imaging datasets within an FDA-regulated pipeline.",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUp1R2RsSHFWdzhaZkNuTi00Yk5KOFBuRVVkOHd3RmxIRlZsaDFoeUJqb3VPa3RiRlpmSzhjVkRFZ1ZmMW43NjBtZ3VpaEJUZlJPdlRpMFo2aTU3V3lXQVpmNy05ZGdDdzk2WEJUU3NrYkk0SXg3ejdYTXRwMzlkXzlqM3lHckJxaFc1RGxSbjBjNklubkdBc2VOS0JuYmVsQ1V1WEJuY3FlR0d1Ny16MnFPdkdnSnlLekZQZlczWVdKOTB1cl9QZkJR?oc=5"
+ },
+ {
+  "company": "CustoMED",
+  "signal": "fda",
+  "detail": "CustoMED achieved FDA 510(k) clearance for its 3D surgical visualisation medical software.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Highlights medical software engineering and 3D visualization algorithms applied to surgical planning.",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzlvc2RnZjBJNHFFWEFiMWFJQmFHM0FCbXl0WTF1ejhvOHRZcEpoLVhoOGY0VFJfdWVMQ1NCNGtLM2syUFF1OWticFV4alFIQlFtVGVsODhsV28zc3M2ZEVJcjZEYjRYZ0N4emFKWjMxT1p1NDJrb3dlcFVoWFZuRkk0SFhqMkp0SUJLdmJLNEtsYWczVHFUb0VqWGlQdk1Ob01Z?oc=5"
+ }
+]

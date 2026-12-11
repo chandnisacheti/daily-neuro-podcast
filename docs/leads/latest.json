@@ -1,95 +1,95 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "leads": [
   {
    "company": "Kaon",
    "signal": "funding",
-   "detail": "Brain-computer interface startup Kaon launched and emerged from stealth with $265 million in funding to turn UCSF speech-decoding research into a clinical device.",
+   "detail": "Kaon raised $265 million to advance technology designed to decode brain signals and restore communication in people living with paralysis.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Translating speech-decoding BCI research into a commercial implant directly involves advanced biosignal ML and neural decoding algorithms.",
-   "link": "https://www.massdevice.com/brain-computer-interface-startup-kaon-launches-with-265m/"
+   "why_relevant": "Directly focuses on decoding neural biosignals and brain-computer interface development for motor and speech restoration.",
+   "link": "https://www.medtechdive.com/news/kaon-raises-265m-to-decode-brain-signals-and-restore-communication/876920/"
   },
   {
-   "company": "NeuroXess",
-   "signal": "research",
-   "detail": "NeuroXess has initiated a GCP registrational trial for its Triple-F speech brain-computer interface.",
-   "location": "Shanghai, China",
+   "company": "Neuralink",
+   "signal": "expansion",
+   "detail": "Neuralink received a $5,842,037 Texas Semiconductor Innovation Fund grant toward a new $100M+ advanced manufacturing and semiconductor R&D facility in Del Valle, creating 50 jobs.",
+   "location": "Del Valle, Texas, USA",
    "nyc": false,
-   "why_relevant": "Registrational clinical trials of speech BCIs require robust real-time neural decoding and biosignal machine learning pipelines.",
-   "link": "https://pandaily.com/neuroxess-triple-f-speech-bci-gcp-registrational-trial"
+   "why_relevant": "Pioneers high-channel implantable brain-computer interfaces requiring advanced neural signal processing hardware and decoding algorithms.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2xMZ2l1cFhnY185MkNkZTI0U3U1U3A1U1VPdTBQdF9uUzhrM0w3N25zcTF5SnN1Ymtyd0wyVTIyNUNtd25ZdGFJYlRGeHRTb1hJdmIyVm5aRVlGLWIwSGhERThsSWNjalZOaV9OYjFkVHJVMWJnZTFQYl9IdFNubjRVMzJSb21NTkVkaDV2VkhaSGNPa0NVc2JpSHhSd0hrZHlFTzRTY3oxNVNyV2I4R1Y5R20?oc=5"
   },
   {
-   "company": "SynSense",
+   "company": "Archimedes Vascular",
    "signal": "funding",
-   "detail": "SynSense raised hundreds of millions of yuan to advance neuromorphic computing chips and brain-computer interfaces.",
-   "location": "China",
+   "detail": "Archimedes Vascular secured $16 million in Series B funding to advance its Barostent device, an endovascular implant providing mechanical neuromodulation of baroreceptors for hypertension.",
+   "location": "",
    "nyc": false,
-   "why_relevant": "Neuromorphic hardware offers ultra-low-power, event-driven signal processing critical for on-device ML in next-generation BCI implants.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3pPN3p5TldDOXBEZzdYc0hBbDJIRHMtQWozakRsVmg4RlUzU0hzQmllTXZnc1ZVTEdFa3luQXpDT2ZEdklvS05JU2Nyekt4UEVkQWdoNlRqRW9qRFBnZE9sZEg2LTlYRGJjZ1RMaWp0Q2FiYUdqQVpPNzNnVlp4N0tGLWJrZUMwY0dPbmZiZlZFUi1vUExiUjBCTDBLeTBjb0VCTS1RTks1N3FUNDRHNEZPaGNSTWdtYXpHNGtxWjRSbXVpZzBHTE9n?oc=5"
+   "why_relevant": "Provides exposure to autonomic neuromodulation mechanisms and implantable bio-device engineering.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNkQ0OUhzMUhWWUY2TXJWaF9CbWVVbzRick1wVFU5bVFGSVFHdktCU0NUR2NXcDNjRTd5bDVESGE5OURjaVFWc196dG5IYzg4Y3hZUm4tb2M1MFItN1l3TGlFc2txdGVsSmRuM2lzTkhnemstT3hTOHhDZWZSZVVhT0RnRmhxZXNBMElvSXQ5Q2dIbU54YkZGT0xVcHhDcEQxcDQxOUxHRW5yT19OaXJPTnFCQQ?oc=5"
   },
   {
-   "company": "BrainsWay",
+   "company": "Xsensio",
+   "signal": "partnership",
+   "detail": "Xsensio joined the MIT-led PYTHIA project consortium to collaborate on developing an advanced wearable biosensing patch.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Involves wearable sensor design and real-time physiological signal monitoring relevant to wearable healthtech.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmg4UUphQWVpRG85TjJ3eG9mMUJMci1MTURlbjRoYnlFbXlQdThuRWtOc25DaDBDTXVxaV9XSzF0bzJqYy04dTh6ZF9KeGprRmItSUZtcXlfQVEtWjRLei1ERFhCcVVyVkpxak51SkVLN2V5bWJ3ODFiQkUzTVJzRk01N0ZQZGFzckhXMw?oc=5"
+  },
+  {
+   "company": "Aster DM Healthcare",
+   "signal": "expansion",
+   "detail": "Aster DM Healthcare launched Aster Walk Again, an advanced robotic neuro-rehabilitation centre in the UAE.",
+   "location": "UAE",
+   "nyc": false,
+   "why_relevant": "Applies robotic neuro-rehabilitation and closed-loop motor recovery technologies relevant to biomedical instrumentation.",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWnN3c3NyTHRBLXBlcERPejdVWVRTYy1rcmdBNGx2aXl0Nm1IT2lxVUtUd1c5Wmw5eEJuV3JDZWVlZG9LWEtmaHhySEh0bDZuWEdudHEzVVhQZFI2YnE4OW5ldGJfRVhTR1l2VXVoZFZSd0l2NkhmazVQYms2VWh1RUFsQ215TDRad2xMcmpUZl9VNW03cUxLY3RNOWpNZDFlZXpoOE0yMzhOTWlaMlFlRmVoZy00VEJwT2o1dzE0TThYTkJ2VmlXd2ZTclQxczlFRzhjdG82Y19vMTVOSUlxejVqbXZfWlpHZlQyQWtWS0RDTnZNVnpCRjRJRHRrbzFkWDhzVjRsbkhOSFBZZFE?oc=5"
+  },
+  {
+   "company": "Terumo Neuro",
+   "signal": "partnership",
+   "detail": "Terumo Neuro secured exclusive distribution rights across the EMEA region for two neurovascular medical devices.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Offers perspective on neuro-interventional device development and large-scale clinical device translation.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdE9zX1gtUHg5Y3dkMm4zaDM3MUNrM0FMR2NTZmFCRnp2T2I4RmtWVUNwUG5YRWVWWTZwX21YS3JkaTF5ZGNlRXhVRWh4RWVTUGNDeWh1ZGJhU3dhZWhDN0VsVW5kNFhFS0M1YUJZNXkwb0FDVlJrWndIQzVreGEyV3Z0b2tFQmFkVXVuVlNUbHRuMllhQ2dPY1U5Z2RsMjR0enNtaV9wTS0wZVhRWWJnbGlQWQ?oc=5"
+  },
+  {
+   "company": "Ascertain",
+   "signal": "funding",
+   "detail": "Ascertain closed a $24 million funding round to scale agentic artificial intelligence solutions for healthcare workflows.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Demonstrates commercial adoption of machine learning applications within healthtech operations.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYnNPeG4xMXlhaU16dmV1ckppeVVoOWVaMjZGMTBsd0N6QmN3b0ZVeUtxVlkzeU04RkkzcGlnTC1IVXp0blVNWklISDkyZ1c2d1ZCTzlfbElZR29lVDVHdWZVdklPbWhLUW5vRklWSHowWEt6aU53WlEtTzhveHU5RnFVeGNLU29nMkRXMm9OOUdISlp2WUdvbk9wejNqUDJ2LS1Pdm43Y3NHZTBPWElZenV4RzNGVE5qUmtWcmp4VmVvUQ?oc=5"
+  },
+  {
+   "company": "Stryker",
    "signal": "fda",
-   "detail": "BrainsWay secured FDA clearance for its Deep TMS device to treat depression and PTSD symptoms in adults aged 22 and older.",
-   "location": "Jerusalem, Israel",
-   "nyc": false,
-   "why_relevant": "BrainsWay is a leader in non-invasive neuromodulation, presenting practical applications for students focusing on brain stimulation technologies.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEhhT0ZxdlF0blBHYS1MYi1oRUZLUEdkTDlmVFdlZk9EWEZwandxQXNSbG1BSnZubGlqUlJSTHRiQmd3cDRkUWJ2Y2tpdGRZaVVhWFRobkRIQlh6NHZVT2ZOV0szbTlIU1I4N1g5cUJBTnFjOGhJLVo0cDZoZnRGSGdRWGh1cTc5ZGJuQm1RYnY?oc=5"
-  },
-  {
-   "company": "Subsense",
-   "signal": "hiring",
-   "detail": "Subsense appointed former Blackrock Neurotech CFO Thomas Thiele as its new Chief Financial Officer.",
+   "detail": "Stryker obtained FDA clearance for its peripheral intravascular lithotripsy (IVL) system.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Executive hires from top BCI firms like Blackrock Neurotech indicate organizational scaling within the neural engineering space.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnNEbURJa2lmN0NaeUFUbXNNM3E0NG42TVpmMElvcXI0XzFqdjNPZU9KQ1llcWtwR0ZtYTVNTWhhSGZ4SUJXejF3czc2cjJ5c3VGdXFSeEx1WjUxVE4zd0F1WkZWdlJKWWFfRWZlOTVJYW42VkVfamlUR1ZIQVVvT1NXTlB5eTdZNlRDSFd6UkF2QlpEQjVUOW91U2o5WDA3WjBTSXZTMmk0NmRWUWZJZUtRT0l3LWxiVDBTXy1FT3Y1MmQ4Y004?oc=5"
+   "why_relevant": "Showcases regulatory success and clinical therapeutic device engineering at a leading medtech company.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVJCcTNDMXAxd0FuOXUtMTJzYVFuSnJqemNsSzQwQmZ3YUNxaGlESnFCODF1SGpPNk5TTDhaVjU5MUxjeGNrLUZIempWNjV4NFMtb0NPOTFzeWw0NHZ4S0JDWkFYbUVUV0c4dDFsSkQ2bnY2ZnlKZnIyRURlMkJRWEIxZndObExVWTAyNm9xb0NwMW15bUV5WEt4WFRvQQ?oc=5"
   },
   {
-   "company": "Oura",
-   "signal": "partnership",
-   "detail": "Oura joined a federal ARPA-H project to evaluate how smart ring wearable sensor data can power an AI agent for heart failure management.",
-   "location": "Oulu, Finland",
+   "company": "Riverain",
+   "signal": "fda",
+   "detail": "Riverain received FDA clearance for its ClearRead CT Aorta imaging analysis software.",
+   "location": "",
    "nyc": false,
-   "why_relevant": "This project integrates commercial consumer physiological wearable data with predictive health AI, a core topic in biosignal ML.",
-   "link": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/"
+   "why_relevant": "Involves machine learning deployment on clinical imaging datasets within an FDA-regulated pipeline.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUp1R2RsSHFWdzhaZkNuTi00Yk5KOFBuRVVkOHd3RmxIRlZsaDFoeUJqb3VPa3RiRlpmSzhjVkRFZ1ZmMW43NjBtZ3VpaEJUZlJPdlRpMFo2aTU3V3lXQVpmNy05ZGdDdzk2WEJUU3NrYkk0SXg3ejdYTXRwMzlkXzlqM3lHckJxaFc1RGxSbjBjNklubkdBc2VOS0JuYmVsQ1V1WEJuY3FlR0d1Ny16MnFPdkdnSnlLekZQZlczWVdKOTB1cl9QZkJR?oc=5"
   },
   {
-   "company": "Berlin Heals",
-   "signal": "funding",
-   "detail": "Medtronic led a $38 million investment round in Berlin Heals to advance its implantable cardiac microcurrent electrical stimulation therapy for heart failure.",
-   "location": "Berlin, Germany",
+   "company": "CustoMED",
+   "signal": "fda",
+   "detail": "CustoMED achieved FDA 510(k) clearance for its 3D surgical visualisation medical software.",
+   "location": "",
    "nyc": false,
-   "why_relevant": "Bioelectric stimulation and implantable microcurrent delivery directly align with bioengineering principles used in neuromodulation devices.",
-   "link": "https://www.medtechdive.com/news/medtronic-leads-38m-investment-in-heart-failure-startup-berlin-heals/876783/"
-  },
-  {
-   "company": "Abbott",
-   "signal": "partnership",
-   "detail": "Abbott was named by the FDA as one of nine finalists in a home innovation challenge to create devices aimed at reducing hospital readmissions.",
-   "location": "Abbott Park, IL, USA",
-   "nyc": false,
-   "why_relevant": "Developing smart home medical devices involves physiological sensor monitoring and edge biosignal processing.",
-   "link": "https://www.medtechdive.com/news/fda-names-finalists-for-home-innovation-challenge/876737/"
-  },
-  {
-   "company": "BD",
-   "signal": "partnership",
-   "detail": "BD was selected as an FDA finalist to build innovative home monitoring devices designed to curb hospital readmissions.",
-   "location": "Franklin Lakes, NJ, USA",
-   "nyc": false,
-   "why_relevant": "Large medtech initiatives in remote physiological tracking require expertise in wearable biomedical sensors and clinical signal analysis.",
-   "link": "https://www.medtechdive.com/news/fda-names-finalists-for-home-innovation-challenge/876737/"
-  },
-  {
-   "company": "Ro",
-   "signal": "funding",
-   "detail": "Ro secured up to $2 billion in growth financing commitment from General Catalyst's Customer Value Fund to expand its digital health platform.",
-   "location": "New York, NY, USA",
-   "nyc": true,
-   "why_relevant": "Massive capital access at an NYC-based digital health company supports extensive engineering, healthtech data infrastructure, and AI development.",
-   "link": "https://www.fiercehealthcare.com/finance/ro-secures-2b-financing-commitment-general-catalyst-fuel-growth"
+   "why_relevant": "Highlights medical software engineering and 3D visualization algorithms applied to surgical planning.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzlvc2RnZjBJNHFFWEFiMWFJQmFHM0FCbXl0WTF1ejhvOHRZcEpoLVhoOGY0VFJfdWVMQ1NCNGtLM2syUFF1OWticFV4alFIQlFtVGVsODhsV28zc3M2ZEVJcjZEYjRYZ0N4emFKWjMxT1p1NDJrb3dlcFVoWFZuRkk0SFhqMkp0SUJLdmJLNEtsYWczVHFUb0VqWGlQdk1Ob01Z?oc=5"
   }
  ]
 }

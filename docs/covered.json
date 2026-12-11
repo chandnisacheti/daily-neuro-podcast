@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-03",
-  "titles": [
-   "BCI SONICS Announces Nearly US$42 Million in Cumulative Funding, Outlines NeuroAI Strategy - BioSpace",
-   "Abbott wins FDA approval for next-generation LAA occluder",
-   "Grey Matter Neurosciences unveils its revolutionary non-invasive brain stimulation platform, FUS•ion One - BioSpace",
-   "BioIntelliSense Receives FDA Clearance for BioButton® Pro System, Adding Continuous Single-Lead ECG Plus SpO2 to Its Wearable Monitoring Platform Approaching 1 Million Patients Monitored - Business Wire",
-   "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare - EU-Startups"
-  ]
- },
- {
   "slug": "2026-12-04",
   "titles": [
    "VDyne raises $167M for head-to-head trial against Edwards device",
@@ -66,6 +56,16 @@
    "Ro secures $2B financing commitment from General Catalyst to fuel growth - Fierce Healthcare",
    "Serenity Medical Receives FDA IDE Approval for Shepherd SOUND, a Pivotal Randomized Controlled Trial in Severe Pulsatile Tinnitus - BioSpace",
    "Oura joins ARPA-H project to build AI agent for heart disease"
+  ]
+ },
+ {
+  "slug": "2026-12-11",
+  "titles": [
+   "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant to Neuralink - texasinsider.org",
+   "Serial entrepreneur Ray Cohen is betting on a novel neuromod implant for hypertension - Medical Design & Outsourcing",
+   "Government lays focus on development of National Framework for Neurotechnology - BioSpectrum India",
+   "Cleerly Sues Heartflow Over False Claims, Pricing Tactics - Medical Device and Diagnostic industry",
+   "Stryker snags FDA clearance for peripheral IVL system - Medical Device Network"
   ]
  }
 ]
