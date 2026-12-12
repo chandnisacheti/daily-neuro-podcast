@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-04",
-  "titles": [
-   "VDyne raises $167M for head-to-head trial against Edwards device",
-   "MicroPort NeuroTech's Cerebral Hemorrhage Visualization Device Wins China NMPA Marketing Approval - BigGo Finance",
-   "Happy Health Wins FDA Clearance for Cuffless Blood Pressure Ring - cwibc.co.id",
-   "Paradromics Achieves Real-Time Speech With Connexus Brain-Computer Interface - Medical Product Outsourcing",
-   "Chinese brain implants used to treat depression achieve 100% efficacy in early trials - South China Morning Post"
-  ]
- },
- {
   "slug": "2026-12-05",
   "titles": [
    "China's Gestala raises $45M for ultrasound brain interface - Dealroom",
@@ -66,6 +56,16 @@
    "Government lays focus on development of National Framework for Neurotechnology - BioSpectrum India",
    "Cleerly Sues Heartflow Over False Claims, Pricing Tactics - Medical Device and Diagnostic industry",
    "Stryker snags FDA clearance for peripheral IVL system - Medical Device Network"
+  ]
+ },
+ {
+  "slug": "2026-12-12",
+  "titles": [
+   "Xinsheng Vision Secures Hundred-Million-Yuan Angel Round Financing: Evolving from \"Neural Graphics Card\" to the Ultimate Form of Human Intelligence | Xinglian Portfolio Updates - 36Kr",
+   "Terumo Neuro Signs EMEA Distro Deal for SINOMED’s ICAD Devices - Medical Product Outsourcing",
+   "JR East Startup backs neurotech startup VIE to fight shift-work fatigue - Dealroom",
+   "Labcorp partners with OpenAI to integrate test results into ChatGPT",
+   "SonoMotion raises $76m to advance kidney stone platform’s US commercialisation - Medical Device Network"
   ]
  }
 ]

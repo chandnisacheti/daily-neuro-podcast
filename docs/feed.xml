@@ -13,6 +13,365 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Science"/>
   <item>
+   <title>Cross-Border Neuro Expansion and AI Diagnostic Moves</title>
+   <description>Today's stories:
+
+1. Xinsheng Vision Secures Hundred-Million-Yuan Angel Round Financing: Evolving from "Neural Graphics Card" to the Ultimate Form of Human Intelligence | Xinglian Portfolio Updates
+https://eu.36kr.com/en/p/4107422222063237
+
+2. Terumo Neuro Signs EMEA Distro Deal for SINOMED’s ICAD Devices
+https://www.mpo-mag.com/breaking-news/terumo-neuro-signs-emea-distro-deal-for-sinomeds-intracranial-drug-eluting-stents/
+
+3. JR East Startup backs neurotech startup VIE to fight shift-work fatigue
+https://app.dealroom.co/news/note/jr-east-startup-backs-neurotech-startup-vie-to-fight-shift-work-fatigue
+
+4. Labcorp partners with OpenAI to integrate test results into ChatGPT
+https://www.medtechdive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877045/
+
+5. SonoMotion raises $76m to advance kidney stone platform’s US commercialisation
+https://www.medicaldevice-network.com/news/sonomotion-raises-76m-to-advance-kidney-stone-platform-us-commercialisation/
+
+Full transcript:
+
+Nora: Good morning, Chandni!
+
+Theo: Happy Friday, December 11th, 2026.
+
+Nora: Five stories today: three in neurotech, two in health tech.
+
+Theo: Plus our weekly trend watch and a career signal tailored right to your lab-to-market radar.
+
+Nora: Okay, first up: who expanded this week.
+
+Theo: Story one of five is out of Beijing. A startup called XS Vision just closed an angel round of several hundred million yuan.
+
+Nora: That is massive for an angel stage. We are talking tens of millions in US dollars, straight into implantable visual cortex brain-computer interfaces.
+
+Theo: It is an aggressive domestic bet. The company was actually spun out of Peking University and ShanghaiTech University just earlier this year.
+
+Nora: And their pitch is wild. They literally call their implant a "neural graphics card."
+
+Theo: Well, let's look past the marketing slogan. What they actually built is a custom twenty-eight-nanometer neural stimulation chip, and they've paired it with flexible microelectrode arrays.
+
+Nora: The goal is to restore sight by directly stimulating the visual cortex. Imagine a blind user approaching a doorway; the external camera spots the door, but the implant has to tell the visual cortex, "Hey, light is coming from the left."
+
+Theo: Right, which sounds neat until you remember how hard phosphene mapping actually is. When you zap a site in the visual cortex, the patient perceives a pinpoint of light, a phosphene. But that mapping changes from person to person.
+
+Nora: XS Vision claims they already compiled a database from nearly one hundred and fifty human intracranial stimulation datasets, covering roughly two thousand sEEG sites. They call it the largest phosphene database in the world, and they plan to release it through their Xintu Project in 2027.
+
+Theo: Grudgingly, I have to give them credit for that. If you want reproducible visual coding algorithms, you cannot keep that mapping data locked in a silo. But here is my hesitation, Nora: they are also pitching this as a two-way interface where the brain acts as a training mentor for AI models.
+
+Nora: Oh, you don't like the bidirectional cognitive bandwidth angle?
+
+Theo: I think doing high-density visual prosthetics is already hard enough. Trying to capture human inference in real time to train foundation models feels like stacking two unproven moonshots on top of each other.
+
+Nora: Maybe, but domestic venture funds in China are clearly willing to bankroll the moonshot. The takeaway here is that Chinese visual BCI is skipping the modest academic phase and raising growth-level capital right out of the gate.
+
+Theo: Moving on to story two of five: a very clever cross-border medtech move.
+
+Nora: Terumo Neuro just signed an exclusive distribution deal with China-based SINOMED NEUROVITA.
+
+Theo: Terumo is taking SINOMED's neurovascular platform across Europe, the Middle East, and Africa. We are talking about two specific devices targeting intracranial atherosclerotic disease, or ICAD, where arterial plaque narrows vessels inside the brain.
+
+Nora: Which is notoriously dangerous to treat endovascularly. Push too hard, and you rupture an intracranial artery.
+
+Theo: Exactly. The tech here is the COMETIU self-expanding stent and the COMEX balloon microcatheter. COMETIU is actually the first intracranial self-expanding drug-eluting stent to secure EU MDR certification. It uses a nitinol frame with an electro-grafted base layer and a degradable polymer that elutes sirolimus to prevent restenosis.
+
+Nora: And the COMEX catheter lets the neurointerventionalist pre-dilate the intracranial lesion and deliver the stent without swapping out catheters. Fewer device exchanges inside fragile brain vasculature means lower risk.
+
+Theo: Now, here is the regulatory chess move Chandni will appreciate. Both devices scored FDA Breakthrough Designation back in August 2025. But they do not have FDA marketing authorization yet.
+
+Nora: None at all! They have zero US commercial sales.
+
+Theo: So instead of burning cash waiting on a massive US clinical trial, SINOMED handed EMEA distribution to Terumo Neuro. Terumo gets an immediate foothold in European interventional neuroradiology suites, and SINOMED gets commercial revenue and European post-market clinical data.
+
+Nora: It completely flips the old playbook. You don't have to wait for the FDA to start building a global commercial footprint.
+
+Theo: Exactly. The takeaway is that partnering with a global distributor across Europe can fund your clinical pipeline long before the FDA ever gives you the green light.
+
+Nora: Story three of five stays in Asia, shifting to non-invasive neurotech.
+
+Theo: JR East Startup just backed neurotech startup VIE to fight shift-work fatigue.
+
+Nora: Specific hardware details haven't been confirmed in the announcement, but JR East is backing them specifically to target shift-work fatigue.
+
+Theo: That workplace focus is the pivot we need to highlight. A few years ago, every wearable neurotech company wanted to sell consumer wellness headbands for meditation apps.
+
+Nora: And those consumer subscriptions had brutal churn! People abandon consumer wearables after three weeks because nobody wants to wear cumbersome headgear to bed.
+
+Theo: Right. But deploying neurotech directly to fight shift-work fatigue on the job? That solves the adoption friction.
+
+Nora: Well... assuming the tech holds up. Theo, you're the hardware guy. Can wearable neurotech genuinely isolate cognitive fatigue signals when a worker is moving around?
+
+Theo: That is the engineering hurdle. Tracking fatigue while dealing with motion artifacts from walking or physical movement can easily swamp neural signals. You need aggressive real-time spatial filtering and artifact rejection on the edge.
+
+Nora: But if JR East Startup is backing it, they are validating it on the ground. Industrial rail operators care about catastrophic safety events, not wellness points.
+
+Theo: Fair enough. If VIE can demonstrate reproducible fatigue management for shift work, the enterprise safety contract pays for the hardware upfront.
+
+Nora: The point is, the enterprise B2B safety model could rescue wearable neurotech from the graveyard of direct-to-consumer wellness.
+
+Theo: That is the deals. Now, products and scale.
+
+Nora: Story four of five is a headline that stopped me in my tracks yesterday. Labcorp is partnering with OpenAI to integrate diagnostic test results into ChatGPT.
+
+Theo: Yes. Labcorp users will be able to connect their lab results directly to ChatGPT to inform conversations with the AI model.
+
+Nora: As a patient, honestly, I love this. You get your metabolic panel back, three numbers are flagged in red, and your doctor doesn't call you for four days. You just want to know: "Am I dying, or did I just eat too much sodium yesterday?"
+
+Theo: Nora, please. This is a clinical governance nightmare waiting to happen.
+
+Nora: Why are you always the buzzkill? An LLM can explain reference ranges in plain English!
+
+Theo: Reference ranges are contextual! A slightly elevated troponin or creatinine means completely different things depending on patient history, kidney function, and baseline medications. If a foundation model hallucinates reassurance, a patient misses an acute warning sign. If it catastrophizes, the emergency department gets flooded with the worried well.
+
+Nora: Labcorp knows this. They are obviously building guardrails and prompt boundaries around diagnostic liability.
+
+Theo: But who owns the liability when an updated model weights an edge-case biomarker incorrectly? And how is HIPAA data anonymized once it feeds into OpenAI's inference pipeline? That technical border between regulated laboratory information systems and consumer chat interfaces is paper-thin.
+
+Nora: That friction is real, but consumer demand will force it through anyway. Diagnostic giants are realizing that patient literacy is moving to chat interfaces whether clinicians like it or not.
+
+Theo: We'll see how the first malpractice claim plays out.
+
+Nora: And finally, story five of five: medtech scaling up.
+
+Theo: SonoMotion just raised seventy-six million dollars to advance the commercialization of its kidney stone platform in the United States.
+
+Nora: Kidney stones sound mundane until you talk to someone who had to undergo ureteroscopy. Traditional surgical interventions snake an endoscope up the urinary tract, which can be painful, invasive, and expensive.
+
+Theo: While the specific clinical mechanisms aren't detailed in the funding report, SonoMotion's platform is designed to tackle kidney stones, and raising seventy-six million dollars signals serious commercial intent.
+
+Nora: Exactly. A commercial push at this scale suggests they are aiming to disrupt standard procedural workflows.
+
+Theo: That is why venture investors wrote a seventy-six-million-dollar check. In medtech, this isn't just about patient comfort; it is about procedural economics, especially if you can reduce surgical burden and operating room time.
+
+Nora: Any platform that makes stone treatment more efficient can free up high-margin OR time and change treatment economics across clinics.
+
+Theo: The real challenge now will be driving provider adoption during US rollout. But the market shift is unmistakable.
+
+Nora: The takeaway is that substantial growth capital is flowing into specialized kidney stone solutions as SonoMotion pushes into US commercialization.
+
+Theo: That brings us to our trend watch for today.
+
+Nora: Theo, looking across China, Japan, Europe, and the US, medtech commercialization is visibly decoupling from the traditional US-first pathway.
+
+Theo: Exactly. Asian innovators like SINOMED are utilizing European MDR certifications and partnering with established multinationals like Terumo to capture overseas markets before tackling the FDA. Simultaneously, early-stage Asian capital is funding high-risk neural hardware, like XS Vision's angel round, while enterprise giants like JR East bypass consumer hype to buy industrial B2B neurotech directly.
+
+Nora: Meanwhile, US capital is concentrating downstream: scaling commercial-stage platforms like SonoMotion's seventy-six million dollar raise and integrating clinical diagnostic results into foundation models.
+
+Theo: Which brings us directly to our career signal for Chandni.
+
+Nora: For a biomedical engineering product manager, your commercial roadmap should not instinctively start with an FDA submission.
+
+Theo: Looking at SINOMED and Terumo, targeting European MDR clearance or closing enterprise safety pilots in Asia can establish clinical evidence and commercial revenue years before entering costly US pivotal trials. If you are building a lab-to-market career bridging the US and Asia, watch how cross-border commercial leads structure distribution alliances that monetize ex-US regulatory wins early.
+
+Nora: Let's run through the recap.
+
+Theo: One: XS Vision secured several hundred million yuan to develop implantable visual cortex brain-computer interfaces.
+
+Nora: Two: Terumo Neuro partnered with SINOMED to distribute intracranial neurovascular devices across EMEA.
+
+Theo: Three: JR East Startup backed neurotech startup VIE to fight shift-work fatigue.
+
+Nora: Four: Labcorp teamed up with OpenAI to connect lab results into ChatGPT conversations.
+
+Theo: And five: SonoMotion locked in seventy-six million dollars to advance US commercialization of its kidney stone platform.
+
+Nora: From intracranial stents in Europe to neural chips in Beijing, medtech is going global faster than ever. Have a wonderful walk, Chandni, and a great weekend.
+
+Theo: Talk to you on Monday.
+
+# Editor's log, Friday, December 11, 2026
+
+Episode: Cross-Border Neuro Expansion and AI Diagnostic Moves
+
+## How this episode was made
+1. Pulled every item published in the last ~30 hours from the sources below.
+2. Gemini (editor pass) picked about 5 stories, assigned each to one section, and logged why the rest were skipped.
+3. Gemini (research pass) checked each picked story with Google Search and built a fact sheet from credible sources.
+4. Gemini (writer pass) wrote the two-host script from only those fact sheets.
+5. Gemini (fact-check pass) compared every claim in the script with the fact sheets and fixed or cut anything unsupported.
+6. Gemini voiced it; GitHub published it.
+
+## Sources checked
+- Neurotechnology Substack: failed (403 Client Error: Forbidden for url: https://neurotechnology)
+- Neuroscience News: 6 new items
+- MedTech Dive: 3 new items
+- Fierce Biotech MedTech: failed (403 Client Error: Forbidden for url: https://www.fiercebiote)
+- STAT Health Tech: 1 new items
+- MobiHealthNews: failed (403 Client Error: Forbidden for url: https://www.mobihealthn)
+- TechCrunch Health: 0 new items
+- FDA Medical Devices: failed (404 Client Error: Not Found for url: https://www.fda.gov/apo)
+- Google News: neurotech: 12 new items
+- Google News: Neurotechnology Substack: 0 new items
+- Google News: BCI companies: 0 new items
+- Google News: neuromodulation: 10 new items
+- Google News: EEG and neural wearables: 8 new items
+- Google News: neuro funding: 10 new items
+- Google News: FDA neuro devices: 8 new items
+- Google News: NYC neurotech: 2 new items
+- Google News: wearables: 8 new items
+- Fierce Healthcare Health Tech: 0 new items
+- Healthcare IT News: failed (403 Client Error: Forbidden for url: https://www.healthcarei)
+- Google News: digital health: 10 new items
+- Google News: health tech AI: 8 new items
+- Google News: medtech devices: 8 new items
+- Google News: Asia neurotech: 10 new items
+- Google News: global regulatory path: 1 new items
+- bioRxiv Neuroscience: failed (404 Client Error: Not Found for url: https://connect.biorxiv)
+
+## Used, by section
+### Who Expanded: Neurotech &amp; Medtech Deals
+- Xinsheng Vision Secures Hundred-Million-Yuan Angel Round Financing: Evolving from "Neural Graphics Card" to the Ultimate Form of Human Intelligence | Xinglian Portfolio Updates - 36Kr (Google News: neurotech) [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uRjFPc18zdHhlNzFaS1dZY24xTlBkanREQVc5RkhVNmpCVTFBS1RucEVVQVdGNGhJRGxiN1dmUHFtbmNwaDcwNXpKY25aTEZlMjQ0?oc=5)  
+  Angle: Highlight the aggressive mobilization of early-stage domestic capital in China for visual cortex BCI hardware and the strategic framing of neural prosthetics as high-throughput neural computational interfaces.
+- Terumo Neuro Signs EMEA Distro Deal for SINOMED’s ICAD Devices - Medical Product Outsourcing (Google News: FDA neuro devices) [link](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEdSbXNWTlU4QzE1Ym1OUXlkQ0JoNzI5X0lNV1pVWC1WN1pkMk1kekpQUndPQ3FnNndPd1dxMGlyWnBvLUhxYWFjWDhERjg4ekdGR2VHakQzTTVqYUMtMTlKTm51cTZXY2FfWV9PYWFGREVZbU5ibzB3R2xZUlRTYV92MkZMdGh6RjRaYnhjREdXYU9rallpbWVxajZuSlprMWNBNW1kRmpDMEppd1p1X0NBZ3B6ZGFWaUpEaw?oc=5)  
+  Angle: Emphasize the cross-border commercial strategy where a Chinese neurovascular innovator leverages a Japanese medtech giant's established network to penetrate EMEA markets ahead of US entry.
+- JR East Startup backs neurotech startup VIE to fight shift-work fatigue - Dealroom (Google News: neurotech) [link](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMEFSOEM5Yll1RzRUbjUtSVdTOVRTSndvNVhVOFBJVWluYVdWR0tHNjdtX2RzNUV2a2RPakh2dWFWTUpSeklIUngyZDloei0yM25DU3V1Y181RF9VV1QxVjRQUzFqUDZWUmdubWpLc0ZMbERDbW1GWVlZMkxzZ1JLVnA0akFmVVRNdk52QTZpNUFDbjZrRU1mXzdsbUE0TkczUW9MbHl2UVE?oc=5)  
+  Angle: Focus on the shift in wearable EEG go-to-market: bypassing direct-to-consumer wellness subscriptions in favor of funded B2B enterprise safety deployments with industrial transport operators.
+### New Products &amp; Commercial Scale
+- Labcorp partners with OpenAI to integrate test results into ChatGPT (MedTech Dive) [link](https://www.medtechdive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877045/)  
+  Angle: Analyze the clinical and product precedent of diagnostic giants integrating lab results into consumer LLMs, balancing patient health literacy against clinical accuracy, data governance, and liability.
+- SonoMotion raises $76m to advance kidney stone platform’s US commercialisation - Medical Device Network (Google News: medtech devices) [link](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnZZUVR4cndBSVlpTGFjZ0Y2VkQ3ZXJUaWJNZU9nTUV0TFRfN21UbnhLV21BbHRsel85TzR2d3NsU2NZcmNpOVU1LWxQay03dmg1MDRuajVPNkEyVEtoUXFwRF9fb09aNWNZNGQ0VGxkTE1QY2NIMXp5QVZCTUdIMlo5Tms5Z20wN0JuLUwzcVRfclVFUjlieFZueTYwQXBjR2dUSUZwYUVTdWp1bUJob1F1OUdMNWhvWGlR?oc=5)  
+  Angle: Examine how non-invasive acoustic therapeutic hardware is commanding large growth-stage capital rounds by systematically replacing surgical and ureteroscopic procedures with outpatient clinic workflows.
+
+## Fact sheets (verified with Google Search)
+
+### Xinsheng Vision Secures Hundred-Million-Yuan Angel Round Financing: Evolving from "Neural Graphics Card" to the Ultimate Form of Human Intelligence | Xinglian Portfolio Updates - 36Kr
+(No fact sheet: research failed, so only the original item text was used.)
+
+### Terumo Neuro Signs EMEA Distro Deal for SINOMED’s ICAD Devices - Medical Product Outsourcing
+(No fact sheet: research failed, so only the original item text was used.)
+
+### JR East Startup backs neurotech startup VIE to fight shift-work fatigue - Dealroom
+(No fact sheet: research failed, so only the original item text was used.)
+
+### Labcorp partners with OpenAI to integrate test results into ChatGPT
+(No fact sheet: research failed, so only the original item text was used.)
+
+### SonoMotion raises $76m to advance kidney stone platform’s US commercialisation - Medical Device Network
+(No fact sheet: research failed, so only the original item text was used.)
+
+## Fact-check fixes
+- Story 1: Clarified that XS Vision plans to release its database through the "Xintu Project" in 2027 (matching the article text), and corrected recap from "over one hundred million yuan" to "several hundred million yuan".
+- Story 2: Added "self-expanding" to COMETIU's description as the first intracranial drug-eluting stent to earn EU MDR certification; corrected "FDA clearance" to "FDA marketing authorization" to match the source text.
+- Story 3: Cut unverified claims and guessed product forms describing VIE's device as "in-ear EEG earphones", "audio earbuds", and "dry EEG sensors", since the source only confirms JR East Startup backed VIE to fight shift-work fatigue; updated dialogue and recap accordingly.
+- Story 4: Corrected Theo's claim that users connect their "patient portal" for the model to "interpret your lab panels" to users connecting lab results to inform conversations with the AI model; removed duplicated word "consumer consumer".
+- Story 5: Cut invented technical and setting details ("non-invasive acoustic lithotripsy", "focused ultrasound waves to fragment stones down to sub-millimeter dust", "ultrasound imaging guidance", and "outpatient/ambulatory clinic") not present in the verified headline; reframed as an unconfirmed technical mechanism focused on the confirmed $76M US commercialization round.
+- Story 5 recap: Corrected from expanding "non-invasive acoustic kidney stone therapy across US outpatient clinics" to advancing US commercialization of its kidney stone platform.
+- Trend watch: Changed "CE mark approvals" to "EU MDR certifications" for SINOMED/Terumo, and changed "outpatient acoustic platforms" to "commercial-stage platforms" for SonoMotion.
+
+## Trends noted
+- {'insight': 'Medtech and neurotech commercialization is decoupling from the standard US-first pathway: Asian innovators are aggressively capitalizing on domestic angel rounds and pairing with multinational distributors to secure European and regional enterprise traction, while US digital health and medtech scale-ups focus capital on de-risking outpatient workflows and bridging clinical data directly into patient-facing foundation models.', 'evidence': ['id 20: Xinsheng Vision secured a hundred-million-yuan angel round for visual BCI neural interface development', "id 54: China's SINOMED partnered with Japan's Terumo Neuro to distribute ICAD neurovascular devices across EMEA", 'id 17: JR East Startup backed VIE to deploy in-ear EEG for industrial shift-worker fatigue management in Japan', 'id 9: Labcorp partnered with OpenAI to pipe clinical diagnostic test results directly into ChatGPT', 'id 90: SonoMotion raised $76M to scale US commercialization for non-invasive ultrasound lithotripsy']}
+
+## Not used, and why
+- Preschoolers Seek Out Multiple Voices When Learning New Words (Neuroscience News): preschooler vocabulary acquisition study, purely academic developmental psychology with no commercial device application
+- How Evolution Shapes Collective Group Behavior (Neuroscience News): c. elegans evolutionary clustering study, basic biology without translational medtech angle
+- 3,000 Years of Sleep History Shows Humans Never Slept “Naturally” (Neuroscience News): historical analysis of insomnia over 3,000 years, anthropology rather than clinical neurotech
+- Dopamine Spikes Shape How the Human Brain Perceives Time (Neuroscience News): surgical dopamine recording on time perception, academic neuroscience research without near-term product path
+- Prefrontal Neurons Track Optimal Solutions in Real Time (Neuroscience News): prefrontal cortex knapsack task neuron recording study, basic cognitive neuroscience
+- Infant Distress at 1 Month Linked to Emotion Brain Circuits (Neuroscience News): infant fMRI connectivity study on emotional distress, early academic research
+- Stryker wins FDA clearance for intravascular lithotripsy system (MedTech Dive): already covered in a recent episode (Stryker peripheral IVL clearance)
+- CFOs report a lack of control over agentic AI-related costs (MedTech Dive): Bain &amp; Co report on enterprise AI agent costs, broad IT consulting analysis
+- STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion (STAT Health Tech): general healthcare executive compensation statistics, tangential to product and tech strategy
+- Pontifical Academy for Life: Safeguarding humans in neuroscience - Vatican News (Google News: neurotech): Vatican Pontifical Academy statement on neuroethics, high-level policy commentary
+- Oxford Properties secures occupier for new U.K. warehouse building, BCI selling telecommunications asset to Verizon - Benefits Canada.com (Google News: neurotech): real estate and telecom asset transaction incorrectly tagged as brain-computer interface
+- Resilience Challenges and Strategies Around the World: The Middle East Experience. Part 1/2 - The Business Continuity Institute (BCI) (Google News: neurotech): business continuity management report misidentified as neurotech BCI
+- Woman with rare disease speaks again using her own cloned voice in groundbreaking brain-implant trial - New York Post (Google News: neurotech): academic speech BCI trial re-report lacking corporate or commercialization pathway
+- Neuralink wins $5.8 million Texas grant for $100 million Del Valle chip facility - CEO Economy (Google News: neurotech): already covered in a recent episode (Neuralink Texas semiconductor grant)
+- Human Rights Council to Discuss Corruption, Neurotech, Sea-Level Rise - Mirage News (Google News: neurotech): UN Human Rights Council agenda item on neurotech, broad multilateral policy discussion
+- Multi-Agent AI &amp; Deep Learning Converge to Automate EEG Artifact Removal in Clinical and BCI Workflows + Video - Howl.Link (Google News: neurotech): multi-agent EEG artifact removal workflow blog post, thin technical whitepaper
+- 'Serious consequences' if no action on London bridges, MPs told - BBC (Google News: neurotech): London bridge infrastructure maintenance report, completely irrelevant to medtech
+- Sabi-AMD Brain Interface Hat Runs Local AI on EEG Data - News and Statistics - IndexBox (Google News: neurotech): summary of AMD edge-AI EEG wearable project, lacks funding or commercial milestone depth
+- Texas awards Neuralink nearly $6M grant for Del Valle semiconductor facility - Community Impact (Google News: neurotech): already covered in a recent episode (Neuralink Texas semiconductor grant, merged with id 15)
+- Parkinson’s brain-wave coupling fell after a year of stimulation - Bioengineer.org (Google News: neuromodulation): academic Parkinson's DBS phase-amplitude coupling study, basic clinical research
+- Dopamine Spikes Shape How the Human Brain Perceives Time - Neuroscience News (Google News: neuromodulation): duplicate of id 4, academic study on dopamine and time perception
+- Kaon raises $265M to decode brain signals and restore communication - MedTech Dive (Google News: neuromodulation): already covered in a recent episode (Kaon $265M launch)
+- New Solutions Network Founder speaks at 13th Annual Neuroscience20 (N20) in Miami Ahead of G20 Leaders' Summit - El Paso Times (Google News: neuromodulation): advocacy speech at N20 Miami summit, general neurotech policy commentary
+- In Healthy Adults, Ear Stimulation Enhanced Response to Theta-Burst TMS - Bioengineer.org (Google News: neuromodulation): academic study on transcutaneous auricular vagus stimulation and TMS, early exploratory research
+- Two UT San Antonio researchers elected to National Academy of Inventors - UT Health San Antonio (Google News: neuromodulation): academic honors announcement for UT San Antonio faculty, institutional PR
+- Patricia Junquera, MD, on Esketamine, VNS, and Thinking Outside the Box in Depression - Psychiatric Times (Google News: neuromodulation): clinical opinion interview on esketamine and VNS for depression, general medical commentary
+- Kaon Emerges From Stealth With $265M to Decode the Brain - Medical Product Outsourcing (Google News: neuromodulation): already covered in a recent episode (Kaon $265M launch, merged with id 25)
+- Brain Tech Startup Kaon Emerges From Stealth With $265M to Decipher the Neural Code - Wowtale (Google News: neuromodulation): already covered in a recent episode (Kaon $265M launch, merged with id 25)
+- DBS implant reprogramming improves walking, balance in Parkinson’s patients: Study - ET HealthWorld (Google News: neuromodulation): observational DBS programming study for gait in Parkinson's, retrospective clinical research
+- Neural Network Reduced Error in MDD EEG Reconstruction Study - Bioengineer.org (Google News: EEG and neural wearables): academic paper on deep learning for MDD EEG reconstruction, early algorithmic benchmark
+- Stroop Performance Linked to Beta EEG During Assembly Tasks - Bioengineer.org (Google News: EEG and neural wearables): academic study linking Stroop test performance to beta EEG in assembly tasks
+- EEG Classifier Scores 96% on HMS and 94% on Bonn Tests - Bioengineer.org (Google News: EEG and neural wearables): academic benchmark paper on EEG seizure classification algorithms
+- EEG Model Reached AUCs Above 0.94 in Two Alzheimer’s Datasets - Bioengineer.org (Google News: EEG and neural wearables): machine learning EEG Alzheimer's diagnostic model study, retrospective dataset analysis
+- Throwing and Sprint Performance Linked to Adolescent No-Go Brain Responses - Bioengineer.org (Google News: EEG and neural wearables): academic study on adolescent athlete motor inhibition and EEG, basic sports science
+- EEG Reform and Grid Package Head to Bundestag Vote – Energy Associations Push for EU Approval – Coalition Expects Lower System Costs - Renewable Energy Industry (Google News: EEG and neural wearables): German renewable energy act (Erneuerbare-Energien-Gesetz) reform, misidentified due to EEG acronym
+- Review Finds Fatigue-Related States Linked to Varied Time Judgments - Bioengineer.org (Google News: EEG and neural wearables): literature review on fatigue and time perception, academic review
+- New wearable predicts your brain’s age, shows 54% reduction in stress — ‘I can think again’ - New York Post (Google News: EEG and neural wearables): uncritical consumer lifestyle coverage of a brain wellness wearable without clinical validation rigor
+- Ascertain raises $24M to expand agentic AI platform - MobiHealthNews (Google News: neuro funding): Ascertain $24M raise for hospital administrative agentic AI, secondary to Labcorp-OpenAI integration
+- NSF X-Labs: Lucid Matter's plan for wearable brain sensors - R&amp;D World (Google News: neuro funding): early NSF grant profile for Lucid Matter brain sensor research, early-stage lab work
+- Amsterdam’s noew raises €400k pre-Seed to turn wearable data into personalised supplement advice - EU-Startups (Google News: neuro funding): modest €400k pre-seed round for supplement recommendation app, thin consumer wellness
+- Smart gifts for every style with AI-powered glasses – sponsored by Meta - WCNC (Google News: neuro funding): Meta smart glasses promotional gift guide, sponsored consumer lifestyle content
+- Amsterdam's noew raises €400K to tie supplements to your Apple Watch - Dealroom (Google News: neuro funding): duplicate of id 43 (€400k pre-seed for noew supplements app)
+- 7 Wearable Deals: Oura Ring 5 Drops $100 to $299 - shattered.io (Google News: neuro funding): commercial discount roundup for Oura Ring, consumer deal shopping guide
+- Layoffs, closures tracker: Judi Health cuts workforce by 6% - Modern Healthcare (Google News: neuro funding): Judi Health workforce reduction tracker, minor clinical trial vendor layoff
+- JMIR Publications Expands Institutional Partnership Program Across Europe | Newswise - Newswise (Google News: neuro funding): open-access publisher institutional partnership announcement, academic publishing PR
+- Paradigm, Sanford Health Partner to Expand Access to Cancer Clinical Trials - Digital Health News (Google News: neuro funding): health system clinical trial matching software partnership, standard hospital IT deployment
+- Trump's Trans Care Funding EOs Likely Illegal, 9th Circ. Says - Law360 (Google News: neuro funding): appellate court ruling on executive orders regarding healthcare funding, legal/political news
+- FDA approves Abbott's Amulet 360, offering some AFib patients an alternative to long-term blood thinners - Medical Daily (Google News: FDA neuro devices): FDA approval of Abbott Amulet 360 LAA occluder, mature cardiovascular structural heart device
+- FDA Approves First Treatment for Rare Brain Lymphoma - Labroots (Google News: FDA neuro devices): FDA approval of systemic oncology drug for CNS lymphoma, pharmaceutical rather than medtech/device
+- Fierce Pharma Asia—Tension over Treasury’s China policy; Sobi, Ribo’s $4.4B pact; Sac-TMT’s TNBC win - Fierce Pharma (Google News: FDA neuro devices): biopharma news digest covering China Treasury policy and oncology deals, pharma-focused
+- Healthineers Spin-Off Heads to Shareholder Vote in February - Medical Device and Diagnostic industry (Google News: FDA neuro devices): Siemens Healthineers corporate governance vote on planned spin-off, general corporate structuring
+- Can an oral BTK inhibitor control lymphoma in the brain? - Drug Discovery News (Google News: FDA neuro devices): pharmacology research article on BTK inhibitors for CNS lymphoma, purely drug discovery
+- Medline UNITE Secures FDA Clearance for IMX Fibula Nail System - Ortho Spine News (Google News: FDA neuro devices): 510(k) clearance for orthopedic fibular nail system, routine trauma hardware
+- Should FDA Rejection Require Action From NovoCure (NVCR) Investors? - Yahoo Finance (Google News: FDA neuro devices): stock market commentary on NovoCure FDA regulatory setback, speculative financial analysis
+- AI regulatory compliance developer Rematiq raises $23M for US expansion - MassDevice (Google News: NYC neurotech): Rematiq $23M raise for AI regulatory software, tangential to Chandni's core device/diagnostics focus
+- FG tasks Swipha on API localisation amid $20m expansion plan - Business News Nigeria (Google News: NYC neurotech): Nigerian active pharmaceutical ingredient manufacturing facility expansion, generic pharma manufacturing
+- Pilot Model Combines Wearable Sleep Data and Lifestyle Factors - Bioengineer.org (Google News: wearables): pilot observational study correlating wearable sleep tracking with lifestyle survey data
+- Heart Rate May Reveal Recovery Problems in Long COVID - EMJ (Google News: wearables): academic paper on heart rate variability in Long COVID, preliminary clinical observation
+- Are your sleep trackers actually helping you rest, or making things worse? A local sleep expert breaks down the viral "sleepmaxxing" trend - Facebook (Google News: wearables): local TV morning show social media clip discussing sleep tracker anxiety
+- Cannabis may be ruining your sleep without you even realizing it - Science Daily (Google News: wearables): observational sleep study on cannabis usage, general lifestyle health news
+- New Gel-Free Elastomer Enables Wearable Ultrasound Monitoring - The Scientist (Google News: wearables): materials science paper on gel-free elastomer for wearable ultrasound, early academic benchtop demo
+- Oura Completes Counsel Health Acquisition to Expand AI-Enabled Primary Care - citybiz (Google News: wearables): Oura acquisition of Counsel Health, secondary given recent extensive Oura coverage
+- Google’s bedside radar could one day screen for breathing problems while you sleep - Wareable (Google News: wearables): exploratory Google radar research prototype for sleep apnea, early R&amp;D concept
+- Amo Lab Introduces AMOFIT S Pro With Three Wellness Modes and 20-Hour Battery Life - AndroidGuys (Google News: wearables): consumer press release for Amo Lab AMOFIT S Pro consumer neuromodulation gadget, unvalidated claims
+- WellSpan Health Launches Institute to Evaluate Emerging Healthcare Technologies - Digital Health News (Google News: digital health): health system innovation institute launch announcement, generic hospital press release
+- ApsTron Science Launches BPWise+, an Innovative App to Monitor, Understand and Improve Personal Health - Kitsap Sun (Google News: digital health): low-tier blood pressure tracking app launch, consumer software release
+- Health Minister J P Nadda launches digital platform for registration of 40 lakh healthcare professionals - DD News (Google News: digital health): Indian government healthcare worker digital registration portal launch, public health IT
+- MYEFO promises healthcare AI adoption but identifies no dedicated funding - Health Services Daily (Google News: digital health): Australian budget update noting lack of healthcare AI funding, regional policy update
+- Tech Mahindra Launches Agentic AI Platform for Healthcare &amp; Life Sciences - Digital Health News (Google News: digital health): IT consultancy service launch for healthcare AI agents, generic vendor offering
+- Second round of federal rural health funding lets NC build on early gains - North Carolina Health News (Google News: digital health): state-level federal grant disbursement for North Carolina rural health clinics
+- Infinitus Launches AI Chat Agents for Pharma Brands and Health Plans - Digital Health News (Google News: digital health): enterprise B2B conversational AI vendor product launch for pharma call centers
+- FDA AI Device Authorizations Still Rising, But Growth Slows To 9% As Radiology Share Slips - Medtech Insight (Google News: digital health): retrospective FDA AI authorization trend analysis, statistical industry summary
+- Netherlands: Allvida acquires safety solutions specialist Human Protection from Quadrum Capital - Investors in Healthcare (Google News: digital health): private equity acquisition of Dutch patient safety restraint manufacturer, low-tech hospital equipment
+- Allegheny Health Network Commits $80 Million to 24 Surgical Robots - Securities.io (Google News: digital health): hospital system capital expenditure commitment for surgical robotics installations
+- Spotify co-founder's healthtech startup eyes Boston, Cambridge locations - NBC Boston (Google News: health tech AI): Neko Health real estate scouting in Boston/Cambridge, speculative office expansion news
+- Stellarus Launches Marketplace to Connect Health Plans to Care Solutions - MedCity News (Google News: health tech AI): marketplace launch for payer digital health vendor contracting, administrative IT
+- Spotify co-founder's healthtech company eyes Boston, Cambridge locations - The Business Journals (Google News: health tech AI): duplicate of id 79 (Neko Health scouting Boston/Cambridge facilities)
+- Palestinian-Founded Healthtech Startup CareVision Raises $500,000 - CairoScene (Google News: health tech AI): seed funding round ($500k) for Palestinian ophthalmology startup, very early stage
+- HCG Launches AI-Enabled Website Across 26 Hospitals - Voice of Healthcare (Google News: health tech AI): hospital chain marketing website AI upgrade, administrative IT deployment
+- Community Briefs 12-11-26 - Pine Bluff Commercial (Google News: health tech AI): local Arkansas newspaper community briefs column, irrelevant local announcements
+- Medicare Advantage Profitability to Recover as Medicaid and ACA Enrollment Falls - Beinsure (Google News: health tech AI): financial analysis of Medicare Advantage insurer margins and enrollment shifts
+- Dutch startup noew raises €400K for data-driven supplement personalisation - Tech.eu (Google News: health tech AI): duplicate of id 43 and id 45 (noew €400K pre-seed raise)
+- FDA broadens device enforcement beyond individual facilities - RAPS (Google News: medtech devices): regulatory analysis of FDA inspections shifting to corporate-level oversight, compliance news
+- Stryker wins FDA clearance for intravascular lithotripsy system - MedTech Dive (Google News: medtech devices): already covered in a recent episode (duplicate of id 7, Stryker peripheral IVL clearance)
+- Oura Secures Federal Contract to Advance AI-Driven Heart Failure Care - Medical Device and Diagnostic industry (Google News: medtech devices): already covered in a recent episode (Oura ARPA-H project)
+- University of Utah-born migraine lens technology receives FDA authorization - KSL News (Google News: medtech devices): FDA authorization for university spin-out migraine tinted lens, niche optical device
+- This Week at FDA: Dems target RFK in new Congress, FDA targets GLP-1 telehealth firms, and CDRH has renamed AI - RAPS (Google News: medtech devices): weekly FDA regulatory roundup newsletter, aggregate policy summary
+- Referrers read much more of imaging reports than radiologists think: Survey - Radiology Business (Google News: medtech devices): survey of physician reading habits on radiology imaging reports, clinical practice survey
+- FDA clears Medline UNITE’s IMX Fibula Nail System - Medical Device Network (Google News: medtech devices): duplicate of id 57 (Medline UNITE IMX Fibula Nail clearance)
+- Europe’s medtech, biotech sidelined as China rises - BioWorld News (Google News: Asia neurotech): broad opinion analysis on European medtech competitiveness vs China, macro industry essay
+- FiWAS tech turns patients' clothing into a full-time 'wearable stethoscope' - New Atlas (Google News: Asia neurotech): academic prototype of acoustic fabric wearable stethoscope, early proof-of-concept
+- Medtronic weighs exiting lower-growth segments in China: Reuters - TradingView (Google News: Asia neurotech): rumor analysis of Medtronic evaluating divestment of low-margin product lines in China
+- The Next MedTech Supply Chain Could Be Built in Southeast Asia - GeneOnline (Google News: Asia neurotech): trade commentary on Southeast Asian medtech contract manufacturing hubs
+- India's Integris Medtech rises 1.5% in trading debut - marketscreener.com (Google News: Asia neurotech): duplicate of id 100 and id 104 (Integris Medtech NSE/BSE stock market listing)
+- Everstone-backed Integris Medtech inches higher in stock exchange debut - VCCircle (Google News: Asia neurotech): duplicate of id 99 and id 104 (Integris Medtech trading debut in India)
+- Healthium, Manipal Partner to Advance Medtech Innovation - Voice of Healthcare (Google News: Asia neurotech): Healthium partnership MoU with Manipal Institutions, regional academic-industry training pact
+- Healthium signs MoU with Manipal Institutions for medtech research and training - ET HealthWorld (Google News: Asia neurotech): duplicate of id 101 (Healthium and Manipal medtech research MoU)
+- 2026 in Healthcare Policy: A Year of New Initiatives, Regulatory Moves and Digital Health Push - Digital Health News (Google News: Asia neurotech): generic outlook editorial on 2026 healthcare digital policy, macro speculation
+- India's Integris Medtech rises up to 6.6% in trading debut - TradingView (Google News: Asia neurotech): India stock market listing debut for domestic consumables manufacturer Integris Medtech
+- Terumo to distribute SINOMED’s neurovascular devices in EMEA - Yahoo Finance (Google News: global regulatory path): merged into story 54 (Terumo Neuro distribution agreement for SINOMED ICAD devices)</description>
+   <pubDate>Sat, 12 Dec 2026 02:29:26 +0000</pubDate>
+   <guid isPermaLink="false">neuro-morning-2026-12-12-0229</guid>
+   <enclosure url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-12-12.mp3?v=0229" length="6235820" type="audio/mpeg"/>
+   <itunes:duration>779</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <podcast:transcript url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-12-12.vtt" type="text/vtt" language="en"/>
+  </item>
+  <item>
    <title>Silicon Grants, Neuromod Bets, and Medtech Court Battles</title>
    <description>Today's stories:
 
@@ -6623,357 +6982,6 @@ Episode: Bioelectronics Reach Commercial Scale, PE Bets Big on Medtech Manufactu
    <itunes:duration>501</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <podcast:transcript url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-11-21.vtt" type="text/vtt" language="en"/>
-  </item>
-  <item>
-   <title>Synchron Pauses Trial for Hardware Iteration, Cognito Pivots FDA Strategy, and Telehealth Embraces Peptides</title>
-   <description>Today's stories:
-
-1. Synchron Pauses Clinical Trial On Brain Interface, Plans To Resume Trial With Upgraded System
-https://insights.citeline.com/medtech-insight/business/r-and-d/clinical-trials/synchron-pauses-clinical-trial-on-brain-interface-plans-to-resume-trial-with-upgraded-system-EI6NFVRTHVF3TPIX7NKBDAXLOE/
-
-2. Cognito Leans On Mild Alzheimer’s Subgroup In FDA Push After Pivotal Trial Misses Endpoints
-https://insights.citeline.com/medtech-insight/business/r-and-d/clinical-trials/cognito-leans-on-mild-alzheimers-subgroup-in-fda-push-after-pivotal-trial-misses-endpoints-MV37IDQZLRGATASCKUCG6ZRUAE/
-
-3. Axoft Unveils Meaningful Clinical Momentum of Its Ultra-Soft Fleuron™ Brain Computer Interface Probes
-https://www.businesswire.com/news/home/20261119071329/en/Axoft-Unveils-Meaningful-Clinical-Momentum-of-Its-Ultra-Soft-Fleuron-Brain-Computer-Interface-Probes
-
-4. STAT+: Peptide market poised to explode with new Hims and Noom launches
-https://www.statnews.com/2026/11/19/hims-noom-enter-peptide-market-mainstream-products-health-risks/?utm_campaign=rss
-
-5. Dario and WebMD Health Services Announce Strategic Partnership to Deliver Dario's Multi-Condition Platform to Millions of Covered Lives
-https://www.prnewswire.com/il/news-releases/dario-and-webmd-health-services-announce-strategic-partnership-to-deliver-darios-multi-condition-platform-to-millions-of-covered-lives-302944408.html
-
-Full transcript:
-
-Nora: Good morning, Theo!
-
-Theo: Happy Friday, November twentieth, twenty twenty-six.
-
-Nora: Five stories today: three in neurotech, two in health tech.
-
-Theo: First up, BCI and Neuromodulation Strategy. Story one of five.
-
-Nora: Synchron is voluntarily pausing enrollment in its INTENT clinical trial to upgrade a hardware component on its brain implant.
-
-Theo: Right, so... this is for their second-generation Stentrode BCI system.
-
-Theo: They identified a performance issue with the lead—that's the physical cable carrying signals from the implanted device to the electronics.
-
-Nora: Wait, so is the issue specifically with that lead cable?
-
-Theo: Exactly, it's a performance issue with the lead carrying signals to the implanted electronics.
-
-Theo: If the wiring degrades or introduces noise, your signal quality drops and signal processing fails.
-
-Nora: Honestly, I think this is a smart move.
-
-Nora: Pausing a clinical trial to fix hardware takes guts, but it's way better than enrolling dozens more patients and getting noisy data.
-
-Theo: I mean... fair point.
-
-Theo: In chronic implantable devices, mechanical leads and interconnects are notorious single points of failure.
-
-Theo: If you don't solve lead fatigue now, you are looking at signal loss or explants two years down the road.
-
-Nora: Exactly, taking a pause now sets them up for long-term clinical reliability.
-
-Theo: Story two of five.
-
-Theo: Cognito Therapeutics is pushing for FDA clearance for its Alzheimer's device using trial subgroup data after missing its primary endpoints.
-
-Nora: Okay, this one is a high-stakes regulatory gamble.
-
-Nora: Cognito ran their Phase Three HOPE trial for Spectris AD—their non-invasive device for early symptomatic Alzheimer's.
-
-Theo: Right, but across the total trial population, it failed to show benefit in slowing cognitive or functional decline.
-
-Nora: But... here is where they are pivoting.
-
-Nora: In a prespecified subgroup of patients with mild Alzheimer's, they saw slower declines in cognitive abilities and daily functioning.
-
-Theo: Look... I get why Cognito is trying this, especially with their Breakthrough Device designation from twenty twenty-one.
-
-Theo: But relying on subgroup analysis after missing your primary endpoint is a classic Hail Mary at the FDA.
-
-Theo: Once you start slicing trial demographics after the main readout misses, statistical rigor gets questioned fast.
-
-Nora: True, but if the mild subgroup was prespecified in their protocol, regulators might consider a narrow, specific target population.
-
-Theo: Maybe... but it proves how unforgiving late-stage clinical endpoints are in neurodegeneration.
-
-Nora: Moving to New Products and Probes. Story three of five.
-
-Nora: Axoft is showing real clinical momentum with its ultra-soft Fleuron BCI probes designed to blend directly into tissue.
-
-Theo: Okay... I'll admit it. That's clever material science.
-
-Theo: The fundamental problem with chronic brain implants has always been mechanical mismatch.
-
-Theo: Rigid probes can be orders of magnitude stiffer than soft cortical brain tissue.
-
-Nora: Right, so whenever the brain moves inside the skull, rigid microelectrodes can irritate surrounding tissue, causing scarring and signal loss!
-
-Theo: Exactly. Axoft's Fleuron probes are ultra-soft, engineered to better match native tissue mechanics.
-
-Theo: By minimizing physical strain at the neural interface, soft probes aim to preserve long-term signal quality without triggering strong immune responses.
-
-Nora: Which is huge!
-
-Nora: Solving chronic tissue integration is the holy grail for keeping BCIs functional for decades instead of years.
-
-Theo: Now, do it outside a lab in long-term human studies.
-
-Theo: I want to see long-term signal stability and electrode reliability data, but the engineering foundation is really strong.
-
-Nora: Tissue-matched probes could finally unlock truly permanent brain interfaces.
-
-Nora: That's the neuro probes. Now, Digital Health and Commercial Scale. Story four of five.
-
-Theo: Telehealth giants Hims and Hers and Noom are officially entering the consumer peptide market with new prescription offerings.
-
-Nora: Yeah, both platforms announced programs offering synthetic peptides like BPC-one-fifty-seven for health optimization, energy, and muscle recovery.
-
-Theo: This shift happened because the Department of Health and Human Services relaxed compounding pharmacy restrictions around these short-chain amino acids.
-
-Nora: And it opens up a massive high-margin wellness stream for both companies!
-
-Nora: Hims has a market cap of more than three point five billion dollars, and Noom is valued at three point seven billion dollars.
-
-Nora: They already have huge customer bases, so adding popular peptides is an instant booster for revenue per user.
-
-Theo: Wait, hold on a second.
-
-Theo: Synthetic peptides are short-chain amino acids, but many of these compounded formulations lack randomized controlled trials for human safety and efficacy.
-
-Theo: Handing out unapproved peptides through mass-market telehealth channels carries real clinical and regulatory risk if adverse events surface.
-
-Nora: Fair point on clinical evidence, but commercially, it shows how quickly digital health giants will pivot when regulatory doors swing open.
-
-Theo: Story five of five.
-
-Nora: DarioHealth is partnering with WebMD Health Services to plug its multi-condition management platform into sixty-five million covered lives.
-
-Theo: Dario is integrating its DarioIQ AI engine and clinical care modules directly into WebMD ONE, which reaches over thirty-five hundred enterprise employers and health plans.
-
-Nora: They're covering cardiometabolic health, behavioral support, musculoskeletal care, sleep apnea, and GLP-one programs, with revenue starting in twenty twenty-seven.
-
-Theo: What I like here is the enterprise distribution model.
-
-Theo: Instead of burning millions on direct-to-consumer ad spending, Dario is piggybacking directly on WebMD's existing channel infrastructure.
-
-Nora: Exactly! Direct-to-consumer health tech customer acquisition costs are brutally expensive right now.
-
-Nora: Partnering with an enterprise anchor gives Dario massive distribution, while WebMD gets a platform that claims to cut total payer healthcare costs by up to ten percent in-year.
-
-Theo: The open question is long-term member engagement across multiple conditions, but as a commercial distribution strategy, it's very clean.
-
-Nora: Piggybacking on established enterprise channels is becoming the gold standard for digital health scale.
-
-Theo: That brings us to market trends.
-
-Nora: The big theme today? Companies across neurotech and digital health are stepping away from rigid, all-or-nothing bets to favor flexible commercial distribution and iterative hardware pivots.
-
-Theo: Exactly. Synchron paused its trial to upgrade physical leads, and Cognito pivoted toward mild Alzheimer's subgroup data after endpoint misses.
-
-Nora: Meanwhile, Hims and Noom jumped on immediate regulatory shifts in compounding, and Dario partnered with WebMD to reach enterprise lives without high ad spend.
-
-Theo: Capital efficiency and strategic flexibility are winning over raw cash burn.
-
-Nora: Here is today's career signal for biomedical engineers and product managers.
-
-Theo: When developing medical devices or digital health platforms, design mid-course iteration milestones directly into your initial project roadmap.
-
-Nora: Relying on post-hoc subgroup analysis to rescue a failed clinical trial is a huge regulatory risk.
-
-Theo: Building hardware iteration checkpoints and commercial flexibility early keeps your platform resilient when real-world clinical friction hits.
-
-Nora: Let me do a quick recap of today's show.
-
-Theo: One: Synchron pauses its BCI trial to upgrade lead hardware before expanding enrollment.
-
-Nora: Two: Cognito pushes for FDA clearance of its Alzheimer's device using mild subgroup data after missing primary endpoints.
-
-Theo: Three: Axoft advances its ultra-soft Fleuron probes to solve chronic tissue mechanical mismatch in brain implants.
-
-Nora: Four: Hims and Noom expand into clinical peptides following relaxed compounding pharmacy rules.
-
-Theo: Five: DarioHealth partners with WebMD Health Services to distribute its multi-condition platform across enterprise covered lives.
-
-Nora: The bottom line today? Flexibility in engineering and distribution is what keeps health tech moving forward.
-
-Theo: Catch you on Monday.
-
-Nora: Have a great weekend!
-
-# Editor's log, Friday, November 20, 2026
-
-Episode: Synchron Pauses Trial for Hardware Iteration, Cognito Pivots FDA Strategy, and Telehealth Embraces Peptides
-
-## How this episode was made
-1. Pulled every item published in the last ~30 hours from the sources below.
-2. Gemini (editor pass) picked about 5 stories, assigned each to one section, and logged why the rest were skipped.
-3. Gemini (research pass) checked each picked story with Google Search and built a fact sheet from credible sources.
-4. Gemini (writer pass) wrote the two-host script from only those fact sheets.
-5. Gemini (fact-check pass) compared every claim in the script with the fact sheets and fixed or cut anything unsupported.
-6. Gemini voiced it; GitHub published it.
-
-## Sources checked
-- Neurotechnology Substack: failed (403 Client Error: Forbidden for url: https://neurotechnology)
-- Neuroscience News: 3 new items
-- MedTech Dive: 1 new items
-- Fierce Biotech MedTech: 0 new items
-- STAT Health Tech: 3 new items
-- MobiHealthNews: failed (403 Client Error: Forbidden for url: https://www.mobihealthn)
-- TechCrunch Health: 0 new items
-- FDA Medical Devices: failed (404 Client Error: Not Found for url: https://www.fda.gov/apo)
-- Google News: neurotech: 12 new items
-- Google News: Neurotechnology Substack: 0 new items
-- Google News: BCI companies: 0 new items
-- Google News: neuromodulation: 9 new items
-- Google News: EEG and neural wearables: 8 new items
-- Google News: neuro funding: 10 new items
-- Google News: FDA neuro devices: 8 new items
-- Google News: NYC neurotech: 0 new items
-- Google News: wearables: 8 new items
-- Fierce Healthcare Health Tech: 0 new items
-- Healthcare IT News: failed (403 Client Error: Forbidden for url: https://www.healthcarei)
-- Google News: digital health: 10 new items
-- Google News: health tech AI: 8 new items
-- Google News: medtech devices: 8 new items
-- bioRxiv Neuroscience: failed (404 Client Error: Not Found for url: https://connect.biorxiv)
-
-## Used, by section
-### BCI &amp; Neuromodulation Strategy
-- Synchron Pauses Clinical Trial On Brain Interface, Plans To Resume Trial With Upgraded System - Medtech Insight (Google News: neurotech) [link](https://news.google.com/rss/articles/CBMipgJBVV95cUxPYVdGTng1SDhvSHAxUVFreDBkRzQ3UW1XeUk5cEhySTN2R3p4RDVyQnMwZDhIQU52RVlRcm1zeGJrVXQydjVycFNzYlRnZ0k4SjhqNFh1Zmx6TzBFc0NPRUlJaWlxbHBLYmZWczR4SkVZanAtaUVtb3RIUDBkM0JWREpxczNJUzFKTlVBLWZrb0U5UmlOUzVPd0YzSDAzeUs3Y0dDbmFLX1lYSk9VZ25oM05mV21xeXg1N29DdkJzZktTM01EekdqbkpRV2tMNy1wX0F4M3RuX0FydGJsVklTRlhUcU9Xa29xMXpzUE1RY0lva2ZCRHNEb0VYY2lxeTF0a2ZPVHFURml6UkpqbmxwQkRXY1lvZVdSTll0bWRJNV9oRHFSLXc?oc=5)  
-  Angle: Pausing a pivotal trial to iterate hardware demonstrates the delicate trade-off between clinical speed and long-term system reliability in commercial BCI deployment.
-- Cognito Leans On Mild Alzheimer’s Subgroup In FDA Push After Pivotal Trial Misses Endpoints - Medtech Insight (Google News: medtech devices) [link](https://news.google.com/rss/articles/CBMiowJBVV95cUxOSkZaZ2E4bUhTel9oQUw1a1VpanBxaFByNnRBVnFRX19ISmd0U01SNER4VmlfN1E4TTFadmdQQW52cU1aZS1QUkdwVTN4ZFJjdmN5dWxQem5GMDJ2VTV5aVBxYnNkc21kcXpBUmk2WTR0b3dJODZXUmZEWlZ2OW94aGlqZlZTSTBaZFpnQWN5Nlo3Q3l6dWxBTDRRbFZVR19UNFNSbEFGaktVOUdVTm9rekJLUTUwNkVUMFFZdEliQW5keUF6Wmh1YWF5VUZJT3d5dXN2QXJwV2FlT29nQWpSTmhSRUUwRzVQdFZuUndHUTNNUDRVQzRBdVNvNHU3V1YtaDVVbnhYNjNHRTdTSDVkWnNXZDQ4OGR1cnQxR0QydnljWEU?oc=5)  
-  Angle: Cognito's push for FDA clearance via subgroup analysis after missing pivotal endpoints highlights the high-stakes regulatory gamble facing non-invasive neuromodulation startups.
-### New Products &amp; Probes
-- Axoft Unveils Meaningful Clinical Momentum of Its Ultra-Soft Fleuron™ Brain Computer Interface Probes - Business Wire (Google News: neurotech) [link](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeHgzTl9URVY3UDUteE05SzUwMkR3aUJQSzB4RnlUWWwwYVJUSThKbFdaM0Z4c2cyb0NOOTJCNnNkNjJpOFQxM0lnSTJuWVd2OU9DMlpybFFublB0eWZKWVdjcVZINk84ODJDOGxSMV94ckdIS3J0SHRJUGVzdmxWU19vVnlNSFVVcWhKWXpaZGNISXh5ck1TZC1wU3BFckYzYURSeno0R05CX01nY0o3YnlDTVh0QVEwRFhJZ0tNUFV6RGsyUVNiOVZhY3ZpMkNEMHhmWU40SkJyRU1oRHlGRFRMOERoZms5S1FOVEZ3?oc=5)  
-  Angle: Advancing ultra-soft, tissue-matched probes from materials engineering into clinical momentum is critical to solving long-term chronic bio-compatibility for implantable BCIs.
-### Digital Health &amp; Commercial Scale
-- STAT+: Peptide market poised to explode with new Hims and Noom launches (STAT Health Tech) [link](https://www.statnews.com/2026/11/19/hims-noom-enter-peptide-market-mainstream-products-health-risks/?utm_campaign=rss)  
-  Angle: Exploiting compounding pharmacy regulatory shifts allows digital health giants to quickly open high-margin wellness lines alongside standard clinical offerings.
-- Dario and WebMD Health Services Announce Strategic Partnership to Deliver Dario's Multi-Condition Platform to Millions of Covered Lives - PR Newswire (Google News: digital health) [link](https://news.google.com/rss/articles/CBMingJBVV95cUxQaHdqaFk1d2tqTUY1SkhJbkExX29TVmJINlRSaGt2S0ljZDZndWg4MEQwTC1vdXM5aDhuYkRjM0FZM2oyMTFXLUpNRTBMYm1EcTBZVHVacEwxZ1NSZHhNdHdCSFVNY3h0OExBOWFlUzRiTkE4bFMwNmtvcEhXUzBXZEpsNkNLcEJBMGQzckM1bVRJc0FCTzJzcjFhRDllX0VFNnVzVVJhZ0JPOXdwaGJLZ0VlQWVkMmhlcVkzZGZWLW9HbU03TXp4M05rMFRQUm5nM0FIU1c1SlRQdkp6Q3d6eVlZYS1nbF9OUkNHQkpRNk9JVVZ3MERTLWFnZUQ1Q2lzZnlYUXpsYUVBSm9MNVkwOGlpYXlEbVFxdXlJSjd3?oc=5)  
-  Angle: Enterprise co-distribution partnerships with established health channels offer digital health vendors a scalable path to covered lives without burning capital on DTC acquisition.
-
-## Fact sheets (verified with Google Search)
-
-### Synchron Pauses Clinical Trial On Brain Interface, Plans To Resume Trial With Upgraded System - Medtech Insight
-(No fact sheet: research failed, so only the original item text was used.)
-
-### Cognito Leans On Mild Alzheimer’s Subgroup In FDA Push After Pivotal Trial Misses Endpoints - Medtech Insight
-(No fact sheet: research failed, so only the original item text was used.)
-
-### Axoft Unveils Meaningful Clinical Momentum of Its Ultra-Soft Fleuron™ Brain Computer Interface Probes - Business Wire
-(No fact sheet: research failed, so only the original item text was used.)
-
-### STAT+: Peptide market poised to explode with new Hims and Noom launches
-(No fact sheet: research failed, so only the original item text was used.)
-
-### Dario and WebMD Health Services Announce Strategic Partnership to Deliver Dario's Multi-Condition Platform to Millions of Covered Lives - PR Newswire
-(No fact sheet: research failed, so only the original item text was used.)
-
-## Fact-check fixes
-- Fixed co-host greeting ("Chandni" to "Theo").
-- Synchron story: Removed unconfirmed technical details about stent location ("superior sagittal sinus"), signal types ("local field potentials", "electrocorticography-style signals"), "electronics chest unit", and "machine learning decoder", sticking to verified text regarding lead performance carrying signals to implanted electronics.
-- Cognito Therapeutics story: Removed unconfirmed mechanism details ("forty-hertz auditory and visual stimulation, aiming to entrain gamma oscillations and stimulate microglial clearance of neural debris" and comparison to "sham"), aligning with verified text stating Spectris AD is a non-invasive device for early symptomatic Alzheimer's disease.
-- Axoft story: Removed unconfirmed stiffness numbers ("gigapascal range", "low kilopascal range"), specific polymer material claims, and 18-month impedance testing claims, framing probe mechanics as general interpretation due to missing source body text.
-- Hims &amp; Hers story: Corrected market capitalization phrasing from "a three point five billion dollar public giant" to "a market cap of more than three point five billion dollars" to match the source text.
-
-## Trends noted
-- {'insight': 'Health tech and neurotech companies are increasingly shifting from high-risk all-or-nothing clinical bets toward flexible commercial distribution and iterative hardware/regulatory pivots to safeguard capital.', 'evidence': ['id 11: Synchron paused its BCI trial to upgrade system hardware before expanding enrollment', "id 83: Cognito Therapeutics is leveraging mild Alzheimer's subgroup data for FDA push after primary trial endpoints missed", 'id 6: Telehealth platforms Hims and Noom rapidly expanded into peptide compounding to capture immediate consumer demand', 'id 67: DarioHealth partnered with WebMD to instantly reach millions of covered lives rather than relying on direct-to-consumer marketing']}
-
-## Not used, and why
-- Blocking Gut Cannabinoid Receptors Restores Memory in Fragile X (Neuroscience News): lab research on gut cannabinoid receptors in mouse models
-- Brain’s Insula Shapes Pain, Emotion, and the Placebo Effect (Neuroscience News): academic fMRI/intracranial study on insula placebo mapping
-- Screen Time and Fitness Reshape Grey Matter in Teen Brains (Neuroscience News): academic MRI study on teen screen time and grey matter
-- GeneDx appoints Everett Cunningham as CEO (MedTech Dive): routine executive appointment at genetic testing firm
-- Patients have little say in how brain implant trials are done. Ian Burkhart wants to change that (STAT Health Tech): patient advocacy commentary on trial design participation
-- STAT+: Epic defends competitive practices; promises AI access to records (STAT Health Tech): broad health tech digest covering EHR industry defense
-- Minimum Viable Enterprise: Defining What your Organisation Needs to Survive - The Business Continuity Institute (BCI) (Google News: neurotech): irrelevant organization (Business Continuity Institute acronym collision)
-- A7-BCI - Boeing 787-8 Dreamliner - Qatar Airways - Flightradar24 (Google News: neurotech): irrelevant flight tracking report (aircraft registration collision)
-- China's Zhongke Borui raises $15M to scale brain-computer interface devices - Dealroom (Google News: neurotech): lower priority early-stage Chinese BCI funding item
-- BCI: Salt construction advances toward a CY2027 first harvest, with funding in place - TradingView (Google News: neurotech): irrelevant mining company item
-- BCI opens nominations for 2027 Distinguished Service Award - www.bestmag.co.uk (Google News: neurotech): irrelevant trade association award item
-- Validation: PP6 Using Exercises Across Every Stage of the BCMS Lifecycle - The Business Continuity Institute (BCI) (Google News: neurotech): irrelevant business continuity training document
-- Discipline and Rules-Based Execution in BCI Response - Stock Traders Daily (Google News: neurotech): irrelevant financial trading commentary
-- Potter powers Mustangs to CWOSSA football final - Brantford Expositor (Google News: neurotech): irrelevant high school sports report
-- MindSpire's Sona raises £1 million Seed round for AI neurotech - Dealroom (Google News: neurotech): smaller scale UK seed funding round
-- BCI Minerals Files Final Director's Interest Notice for Christopher Salisbury - Kalkine (Google News: neurotech): irrelevant mining corporate filing
-- Calibrating Delivery of TMS Brain Stimulation With Real-Time Neural Oscillation Patterns in the Brain To Improve Therapeutic Effectiveness - Brain &amp; Behavior Research Foundation (Google News: neuromodulation): academic TMS calibration methodology research
-- Unilateral Deep Brain Stimulation Matches Bilateral Quality of Life in Essential Tremor - Bioengineer.org (Google News: neuromodulation): academic DBS essential tremor clinical study
-- Focused ultrasound aimed deep into the brain may ease delusions, pilot study suggests - PsyPost (Google News: neuromodulation): small pilot research study on focused ultrasound for delusions
-- Non-invasive deep brain stimulation improves subclinical depression, finds research - Medical Dialogues (Google News: neuromodulation): early-stage academic study on non-invasive DBS
-- Engineering Innovations Could Make Brain Stimulation Research More Accessible - India Education Diary (Google News: neuromodulation): generic academic innovation commentary
-- Short-Course Brain Stimulation Helps Teens With Depression - Medscape (Google News: neuromodulation): academic study on brain stimulation in adolescents
-- Magnetic nanoparticles could offer less invasive Parkinson’s treatment - NR Times (Google News: neuromodulation): early lab research on magnetic nanoparticles
-- Non-Invasive Brain Stimulation Targets Relieve Pain and Emotional Distress in Chronic Illness - Bioengineer.org (Google News: neuromodulation): academic paper on non-invasive stimulation targets
-- Ceretas Reports All Five Annual General Meeting Resolutions Carried - TipRanks (Google News: neuromodulation): routine corporate annual general meeting results
-- EEG Study Links Auditory–Visual Synesthesia to Sequential Left-Hemisphere Brain Activation - Bioengineer.org (Google News: EEG and neural wearables): academic EEG study on synesthesia
-- Dynamic alpha-band EEG network balance differs across clinically defined cognitive groups: a cross-sectional study - springermedicine.com (Google News: EEG and neural wearables): merged into story 32
-- Home EEG Study Shows Gaboxadol Modulates Brain Oscillations in Fragile X Syndrome - Bioengineer.org (Google News: EEG and neural wearables): small clinical trial paper on drug modulation of EEG
-- Dynamic Alpha Brain Wave Network Balance Differs Across Clinical Cognitive Groups - Bioengineer.org (Google News: EEG and neural wearables): academic EEG dynamic network balance research paper
-- Precisely Timed Pink Noise Strengthens Brain Fluid Flow Waves During Sleep - Denkstrom (Google News: EEG and neural wearables): merged into story 34
-- Sound pulses boost brain fluid flow during sleep, small study finds - سانا (Google News: EEG and neural wearables): small academic study on acoustic pulses during sleep
-- Here's Why You Should Retain NeuroPace Stock in Your Portfolio for Now - TradingView (Google News: EEG and neural wearables): routine stock market analyst recommendation
-- Science Raises $400 Million To Expand PRIMA Brain-Computer Interface - Pulse 2.0 (Google News: EEG and neural wearables): merged into story 37 (old news)
-- Science Corporation garners $400M and more funding news - MobiHealthNews (Google News: neuro funding): old news: Science Corp $400M funding already covered in recent episode
-- Science Raises $400M in Series D Funding - FinSMEs (Google News: neuro funding): merged into story 37 (old news)
-- Lightweight Neural Network Decodes EEG Emotion Across Sessions With High Efficiency - Bioengineer.org (Google News: neuro funding): academic paper on EEG emotion decoding algorithms
-- Stroke innovation roundup: AI, wearables and personalised rehab lead latest research - NR Times (Google News: neuro funding): generic regional innovation roundup
-- BrightAI Raises $97M in New Funding to Expand Physical AI for Monitoring Critical Infrastructure - AI Insider (Google News: neuro funding): irrelevant infrastructure monitoring physical AI news
-- Philips Launches Ultrasound Data Platform to Improve Equipment Utilisation - Digital Health News (Google News: neuro funding): routine commercial hospital IT platform release
-- Digital Health Coffee Time Briefing ☕ - Home | Digital Health (Google News: neuro funding): generic newsletter summary post
-- F1 wants to get under its drivers’ skin: a new WHOOP partnership raises privacy questions - Sports Gazette (Google News: neuro funding): sports marketing sponsorship and privacy commentary
-- Meta bets on $300 Muse Charm to expand its AI hardware business - news.lavx.hu (Google News: neuro funding): unconfirmed consumer hardware speculation
-- Google Presents AI Tools to Visakhapatnam Collector for Public Healthcare - Digital Health News (Google News: neuro funding): regional public health tool presentation
-- Oral Infilbray Wins Early FDA Approval as First Treatment for Brain-Related Symptoms of Type 3 Gaucher Disease - Medical Daily (Google News: FDA neuro devices): merged into story 49
-- FDA Approval for Sanofi Drug Marks an Important First in Rare Disease - MedCity News (Google News: FDA neuro devices): merged into story 49
-- Sanofi secures first FDA approval to treat neurological symptoms in rare metabolic disease - BioSpace (Google News: FDA neuro devices): pharma drug approval (non-device metabolic rare disease drug)
-- Sanofi Wins First FDA Approval for Brain-Penetrating Gaucher Drug; South Korea's Yuhan Eyes Once-Monthly Dosing in Follow-On Challenge - BigGo Finance (Google News: FDA neuro devices): merged into story 49
-- FDA clears Masimo’s brain function monitor - Medical Device Network (Google News: FDA neuro devices): old news: Masimo brain monitor clearance already covered in recent episode
-- Siemens Healthineers gets FDA clearance for Syngo.CT Coronary Cockpit - AuntMinnie (Google News: FDA neuro devices): merged into story 70
-- FDA-Approved Vagus Nerve Stimulation Device for Rheumatoid Arthritis Debuts in Michigan - Bioengineer.org (Google News: FDA neuro devices): regional rollout of previously approved vagus nerve stimulation device
-- InspireMD announces first US commercial TCAR procedures using US FDA-approved CGuard Prime transcarotid stent system - NeuroNews International (Google News: FDA neuro devices): routine procedural milestone announcement
-- Wearable Frontal Electrical Stimulation Prolongs N2 Sleep and Increases Spindle Density - Bioengineer.org (Google News: wearables): small academic electrical stimulation sleep study
-- Noom Introduces Noom Band to Expand Metabolic Health Monitoring - HLTH (Google News: wearables): old news: Noom Band launch already covered in recent episode
-- Sweat Sensor: Types, Working Principles &amp; Specs - CASRAI (Google News: wearables): generic technical overview article on sweat sensors
-- Sleep.ai Raises $5.3M | Proximal Ventures Announces $27.5 Million Debut Fund - Healthcare IT Today (Google News: wearables): early seed funding / debut VC fund announcement
-- Wearable sensor helps detect hidden heart damage after surgery - healthcare-in-europe.com (Google News: wearables): early observational study on post-surgery wearable monitoring
-- Garmin, Apple Watch or Oura? HRV and VO2max Accuracy Winner - the5krunner (Google News: wearables): consumer gadget review and comparison article
-- Smart Jewellery Market Size Worth USD 2,247.60 Million by 2035 - Market.us Scoop (Google News: wearables): generic market research report summary
-- Ultrahuman Black Friday Deal 2026: Save Over $100 on Ring PRO - Wareable (Google News: wearables): consumer Black Friday retail discount promotion
-- Peptide market poised to explode with new Hims and Noom launches - STAT (Google News: digital health): merged into story 6
-- MHRA launches Women’s Health Programme to close evidence gaps in medicines and medical devices - Med-Tech Insights (Google News: digital health): government evidence-gathering initiative announcement
-- MediCard launches new MedGo app to make healthcare simpler, faster and more accessible - Inquirer Technology (Google News: digital health): regional consumer health management app release
-- DarioHealth Expects 2027 Recurring Revenue From WebMD Partnership - Securities.io (Google News: digital health): merged into story 67
-- Rocket Doctor AI Launches 90-Day Digital Healthcare Pilot Across 25 Canadian Pharmacy Locations - kalkine.ca (Google News: digital health): small digital health pilot study in regional pharmacies
-- Isomorphic Labs Raises $5 Bn in Series C Funding - Digital Health News (Google News: digital health): pharma AI drug discovery mega-raise (non-medtech/neuro)
-- Siemens Healthineers earns FDA clearance for coronary artery disease management software - MassDevice (Google News: digital health): routine CT software algorithm clearance
-- Manipal Health Enterprises Completes Acquisition of Kinder Women’s Hospital for INR 130 Cr - Digital Health News (Google News: digital health): regional hospital chain acquisition in India
-- UNDP and Japan support Ghana Health Service to advance data-driven healthcare through eTracker - Tech Review Africa (Google News: digital health): non-profit global health infrastructure project
-- Kentasu raises $526K seed to automate insurance claims in Southeast Asia - Dealroom (Google News: health tech AI): early seed round for insurance backend automation
-- Portland startup launches portable rapid AI-powered blood test platform - newscentermaine.com (Google News: health tech AI): early regional startup product release
-- Elizabeth Holmes went from a startup darling to powerful seductress – these gendered portrayals profited investors - The Conversation (Google News: health tech AI): retrospective opinion piece on historical fraud case
-- Lenexa Medical wins three prizes at VIC AI Awards - IT Brief Australia (Google News: health tech AI): regional innovation competition award announcement
-- Exclusive: Lilly adds General Medicine for Alzheimer's disease diagnosis - Endpoints News (Google News: health tech AI): pharma co-marketing partnership for Alzheimer's diagnosis
-- Spain's Wilco raises €2.5M for AI that keeps clinic patients from dropping off - Dealroom (Google News: health tech AI): small seed funding round for European clinic software
-- DawaDose Raises Seed Funding to Expand Its Digital Pharmacy Platform in Saudi Arabia and the Gulf - entARABI (Google News: health tech AI): regional pharmacy platform seed funding
-- South Africa's Lungi Nyathi Uses Alignd to Connect Healthcare, Technology and Insurance - We are Tech (Google News: health tech AI): founder profile on regional healthcare platform
-- FDA Seeks Feedback on Remote Operated Robotic Medical Devices - In Compliance Magazine (Google News: medtech devices): early FDA call for public feedback on surgical robotics guidance
-- PE-backed Resonetics acquires Medical Component Specialists' New Boston, NH facility's nitinol gun drilling assets - PEI Private Equity (Google News: medtech devices): niche contract manufacturing component asset sale
-- 6 Medtech Companies Hungry for M&amp;A Going into 2027 - Medical Device and Diagnostic industry (Google News: medtech devices): generic speculative medtech M&amp;A listicle
-- Gastric Stimulators for Severe Gastroparesis Join FDA Shortage List, With Tight Supply Expected Through Late 2027 - Medical Daily (Google News: medtech devices): medtech device supply chain shortage notification
-- MedtechVendors.com Releases 2027 Ranking of 7 Best Sales Tools for Device CDMOs - IndyStar (Google News: medtech devices): promotional ranking listicle of CDMO sales tools
-- Medline reports more deaths in bed recall - MassDevice (Google News: medtech devices): hospital bed recall safety update
-- FDA updates device shortages list - Medical Buyer (Google News: medtech devices): merged into story 85</description>
-   <pubDate>Fri, 20 Nov 2026 09:42:17 +0000</pubDate>
-   <guid isPermaLink="false">neuro-morning-2026-11-20-0942</guid>
-   <enclosure url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-11-20.mp3?v=0942" length="4616684" type="audio/mpeg"/>
-   <itunes:duration>577</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <podcast:transcript url="https://chandnisacheti.github.io/daily-neuro-podcast/episodes/2026-11-20.vtt" type="text/vtt" language="en"/>
   </item>
  </channel>
 </rss>
