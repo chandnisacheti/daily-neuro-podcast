@@ -1009,7 +1009,9 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     date_str = now.astimezone(dt.timezone(dt.timedelta(hours=-5))).strftime("%A, %B %-d, %Y")
     slug = now.strftime("%Y-%m-%d")
-    today_ny = now.astimezone(NY).date()
+    # Judge the day by the episode's own date (UTC, same as its slug): GitHub's late cron often runs on
+    # the New York evening before, and that run is building the next morning's episode.
+    today_ny = now.date()
     if not is_show_day(today_ny) and os.environ.get("FORCE_EPISODE") != "1":
         log(f"{today_ny} is a weekend or US holiday; no episode today")
         return
