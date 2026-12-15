@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-05",
-  "titles": [
-   "China's Gestala raises $45M for ultrasound brain interface - Dealroom",
-   "Brain-interface startup Alljoined files for $18.7M raise - Dealroom",
-   "Boston Scientific wins FDA approval for IVL catheter to challenge J&J",
-   "Sabi's Brain Cap Could Let You Prompt AI by Thinking, Backed by $50 Million, but Has No Price or Ship Date - www.techtimes.co.uk",
-   "Flo Health acquires Elektra Health to expand into telemedicine - MobiHealthNews"
-  ]
- },
- {
   "slug": "2026-12-06",
   "titles": [
    "Synchron, the Minimally Invasive Brain-Computer Interface Developer That Secured $345M Financing, Faces Lead Trial Roadblocks - 36Kr",
@@ -66,6 +56,16 @@
    "JR East Startup backs neurotech startup VIE to fight shift-work fatigue - Dealroom",
    "Labcorp partners with OpenAI to integrate test results into ChatGPT",
    "SonoMotion raises $76m to advance kidney stone platform’s US commercialisation - Medical Device Network"
+  ]
+ },
+ {
+  "slug": "2026-12-15",
+  "titles": [
+   "Oura closes acquisition of Counsel Health",
+   "Current Health lands $17M in first round since founder's buyback from Best Buy - MobiHealthNews",
+   "Makers Hive raises $1.2 mn bridge funding to take Indian-made bionic hands global - ET Entrepreneur",
+   "Neuralink Files Pivotal BCI Trial for 20 Paralysis Patients - BASENOR",
+   "Wyss Center Geneva backs ETH spinoff MindMetrix in seed round - Dealroom"
   ]
  }
 ]
