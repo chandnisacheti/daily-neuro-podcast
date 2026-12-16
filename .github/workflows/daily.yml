@@ -2,10 +2,9 @@ name: Daily episode
 
 on:
   schedule:
-    # GitHub delays or drops busy top-of-hour schedules, so use odd minutes and a backup slot.
-    # 09:17 UTC = 4:17 AM New York in winter; backup at 09:52. The backup skips if today's episode exists.
+    # Backup only: the main start is the cron-job.org timer (7:00 AM New York). GitHub runs this hours late.
+    # One slot only: two slots fired 15 minutes apart, both built an episode, and the second failed to push.
     - cron: "17 9 * * *"
-    - cron: "52 9 * * *"
   workflow_dispatch: {}
 
 permissions:
