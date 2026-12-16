@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-06",
-  "titles": [
-   "Synchron, the Minimally Invasive Brain-Computer Interface Developer That Secured $345M Financing, Faces Lead Trial Roadblocks - 36Kr",
-   "A 22-Year-Old Died After an Unapproved 'Magnetic Wave Knife' Surgery for Depression - Trending on Weibo",
-   "China Launches Preparations for National Brain-Computer Interface Data Center as Industry Commercialization Accelerates - BigGo Finance",
-   "Fitbit co-founder James Park on choosing wearables for older adults and building Luffu - Mezha.net",
-   "=Strava's $3.2B valuation, Antidote raises $200M - Axios"
-  ]
- },
- {
   "slug": "2026-12-07",
   "titles": [
    "Polarity Surgical Raises $10.5M in Seed Funding - FinSMEs",
@@ -66,6 +56,16 @@
    "Makers Hive raises $1.2 mn bridge funding to take Indian-made bionic hands global - ET Entrepreneur",
    "Neuralink Files Pivotal BCI Trial for 20 Paralysis Patients - BASENOR",
    "Wyss Center Geneva backs ETH spinoff MindMetrix in seed round - Dealroom"
+  ]
+ },
+ {
+  "slug": "2026-12-16",
+  "titles": [
+   "GRAIL Wins FDA Approval for Galleri and Cuts Price to $799 - Securities.io",
+   "ADA backs broader use of CGMs in new guidelines",
+   "AMD Is Teaming Up With Startup Sabi On A Thought-To-Text Beanie, And Both Companies Will Show It Together At CES 2027 In January - Wccftech",
+   "Novocure to restructure R&D leadership after FDA rejection - MassDevice",
+   "ASI Powering Implantable Medical Devices with Ultra-low-power ASICs - EE Times Asia"
   ]
  }
 ]

@@ -1,68 +1,68 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "leads": [
   {
-   "company": "Neuralink",
-   "signal": "fda",
-   "detail": "Neuralink registered its FDA-cleared LINK Pivotal Study on ClinicalTrials.gov to evaluate the safety and efficacy of its wireless N1 Brain-Computer Interface in 20 patients with severe ALS.",
-   "location": "Austin, United States",
+   "company": "Sabi",
+   "signal": "partnership",
+   "detail": "Sabi partnered with AMD to enable local AI decoding of EEG brain signals into text for its consumer BCI beanie.",
+   "location": "Silicon Valley, USA",
    "nyc": false,
-   "why_relevant": "Neuralink is a pioneer in invasive brain-computer interfaces, developing high-density electrode arrays and real-time neural decoding algorithms for motor intent.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWWxkU0xKbWdEcWNvLU1HWkswNklHeVdlUERqV3p0ZE5wRHdiOWF3M0x4ZUFKSUo4ZG1kTHRHTlRNRmdWVDZKR3g5V0F2OW9xZ3RlaEtrQmZXd1JBcVpMeFJfcmQ0aHFvRWtrS0s3bjl5RzVrS3h2RS1ab2VwRk1BcXl0ajJGbzM0bHJPNXFGbS0yaTB1Vk9Za29B?oc=5"
+   "why_relevant": "Directly relevant to brain-computer interfaces, non-invasive EEG biosignal decoding, and machine learning models for neuromodulation.",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSW93Q3JGSVRqTS16V0ZHTmNtYXB0bUI2aEJSNXptdGRJaXJSTjBKbnRCTWtSR0s0d0lPTFpYM3Rpcnp6TVJrbXRUdXozd3JKWERmTTBTd29KeE5xdFR5ZW53Ukg1VmlmSFpKdUpiVUdpVTlmTEx3VkJSZ2MyMHNsNVdQWW0zRzhaRlZCUnVlSlZ6WVRNaEtQbkswaVd5WmlkdlFLaUFzb3J2S2VPTlc0WS1QOGgtMUtrdThFMGs2Zm1sVVR0VFdiSXNZb203OW5nMk5JandtX0lESVpQcWpMQXNwNNIB6AFBVV95cUxPWm5Dd21iRDlxRXNyX3l1QlZBNWpRTDI1X3duM1FCdGxIbEhlS2tuZmJ0ZElNRUs4N0VUS3VScWRKRV95bHRIM1lsaWZPX2dNQThsV2dNS09fUlZxWmN2aXcxSFBKdWRGT3JXLXoyUVNHVDlHMjNqV0pSU3ZKTm1VTnVoUlVLVm1SY1h4ZGllWVJvVUNPVnZMYVlOMUd3MEdCaE9VN1_Zbk0yeXhWRFliN0FSd0JaeEJrNFF6X3lUbWlKaGhCYk1KQk9Ec3pRRkZRV1pXVk1jOVp0UVZ1R2tDYXdpbTZWZEZF?oc=5"
   },
   {
    "company": "Makers Hive",
    "signal": "funding",
-   "detail": "Makers Hive raised $1.2 million in bridge funding to support international expansion and regulatory approvals for its EMG-driven bionic hand prosthetics.",
-   "location": "Hyderabad, India",
+   "detail": "Makers Hive raised $1.2 million in bridge funding to scale its bionic hands globally.",
+   "location": "India",
    "nyc": false,
-   "why_relevant": "The company directly applies electromyography signal processing and real-time on-chip adaptive myoelectric control for advanced neural prosthetic devices.",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTDJ5TGI0MmZOQTYzUnBWMVFkTEk0SGx2b2hqdWh2cFlieGNSN2JkSzFtUTdZcFg1eHZnRFh0R0xWUzFfelZOUjduaHFOSEpzZ2FtY05vMVlLaUEtOW9BME1YMk02SmlzczlMN3ZaOGJxQ0EtZ1JNem1pTmg4N1VSNExOLU5qT3hUSk9vc3F5ZlFYamNwQllQS3FfbThTd2xaaTQ1WGphV05od0dlY3ZZSk44aGp5NlhaMG5OTkRSS0hLaURRVXhLLVBmR3RKMUZyMTQyUk5nZDJCVVBEaGNtNFBETU8wdnE50gHuAUFVX3lxTE5ESU4yZjJKckliN0pTamRwckNMNlVBRlZXV2l6NE96UXVSSHFQWkJWMUxyTVhqYm9MbGdsSjRYSk45bXVPemJpcDRvODJtV1JFZWtkS193TXpXMWRCNnJBelN6TGpzSlRWU01jS1NKNS1EeWRTOUZkSG1rUW5ySXdrVXQ2RkRqejE5M1pXX3pGLWg0SjBUWjJZU3llb3dpOERhbDEyd08wUy0yN3RVMUg3OXFUUUpqZ2JvVC00aFFBaDA0ZTJMWnFKc1NEai14QVNzZElWb0dOQ0p6aW1LY3h5TlBoR2NCTUUxc3hJbHc?oc=5"
-  },
-  {
-   "company": "MindMetrix",
-   "signal": "funding",
-   "detail": "ETH Zurich spinoff MindMetrix secured seed funding backed by the Wyss Center Geneva to advance its brain technology platform.",
-   "location": "Geneva, Switzerland",
-   "nyc": false,
-   "why_relevant": "MindMetrix is a dedicated neurotech startup building brain monitoring tools relevant to biosignal analytics and brain state assessments.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkN4RU16S0Roajc2YnJCWDZXYUdKOFJrcTEtUVQ5WVZfTVVreEpFNnRLMHU0dmlNajBqN0FhNlk5M3pUV2F4NDRtcl9uaHpoVmV5S0szbThKZFdpY1ZuYnYyblMzbUtlTTgtWnN3bHNNd1VJRlhzYTdfSVpJeVAwRk9FQWEwU25vLWtWMm8wbDVtSk0zTWZlcm9aaw?oc=5"
+   "why_relevant": "Combines EMG neural signal decoding and wearable neuro-prosthetics engineering.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTDJ5TGI0MmZOQTYzUnBWMVFkTEk0SGx2b2hqdWh2cFlieGNSN2JkSzFtUTdZcFg1eHZnRFh0R0xWUzFfelZOUjduaHFOSEpzZ2FtY05vMVlLaUEtOW9BME1YMk02SmlzczlMN3ZaOGJxQ0EtZ1JNem1pTmg4N1VSNExOLU5qT3hUSk9vc3F5ZlFYamNwQllQS3FfbThTd2xaaTQ1WGphV05od0dlY3ZZSk44aGp5NlhaMG5OTkRSS0hLaURRVXhLLVBmR3RKMUZyMTQyUk5nZDJCVVBEaGNtNFBETU8wdnE50gHuAUFVX3lxTE5ESU4yZjJKckliN0pTamRwckNMNlVBRlZXV2l6NE96UXVSSHFQWkJWMUxyTVhqYm9MbGdsSjRYSk45bXVPemJpcDRvODJtV1JFZWtkS1_3TXpXMWRCNnJBelN6TGpzSlRWU01jS1NKNS1EeWRTOUZkSG1rUW5ySXdrVXQ2RkRqejE5M1pXX3pGLWg0SjBUWjJZU3llb3dpOERhbDEyd08wUy0yN3RVMUg3OXFUUUpqZ2JvVC00aFFBaDA0ZTJMWnFKc1NEai14QVNzZElWb0dOQ0p6aW1LY3h5TlBoR2NCTUUxc3hJbHc?oc=5"
   },
   {
    "company": "Oura",
    "signal": "acquisition",
-   "detail": "Oura completed its acquisition of virtual primary care provider Counsel Health for $625 million to convert continuous wearable data into clinical decisions.",
+   "detail": "Oura acquired Counsel in a $625 million deal to integrate wearable technology into clinical care.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Oura is a industry leader in biometrics and wearable devices, leveraging multi-modal signal processing for continuous physiological monitoring.",
-   "link": "https://www.medtechdive.com/news/oura-closes-acquisition-of-counsel-health/877234/"
+   "why_relevant": "Leading consumer wearable health company expanding into biosignal machine learning and continuous physiological monitoring.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbm5naC1zVXVGTU4yTlpKanhBaFVLZkdmakpOSVo0VHBXMHNSeWxzU0pSdnVUSjJGY28xSzRBSE5wZTNZMDRZQjFwOGlXUWJLVFBiWXhXN0tLY3VzX2xYNy02YXVLS0hMLU16TG5FWnV0ZmxGOHNlT1pyTTRoWlBBdldJTnlXeng0VmNYalF1THducU8yQmRoVkpwS2hNa2QxUk1Pbk5KWGpGNGxWaUs4?oc=5"
   },
   {
-   "company": "Medtronic",
-   "signal": "acquisition",
-   "detail": "Medtronic completed a $380 million acquisition of Contego Medical to expand its core medical device portfolio for carotid artery disease.",
-   "location": "",
-   "nyc": false,
-   "why_relevant": "Medtronic is a major medtech and neuromodulation enterprise providing clinical-grade cardiovascular and neural device innovations.",
-   "link": "https://www.medtechdive.com/news/medtronic-completes-contego-medical-tuck-in/877240/"
-  },
-  {
-   "company": "RefleXion Medical",
+   "company": "SleepCogni",
    "signal": "funding",
-   "detail": "RefleXion Medical raised $130 million to expand deployment of its next-generation biology-guided radiotherapy platform for cancer treatment.",
+   "detail": "SleepCogni secured £1.25 million toward a £2.5 million seed round to advance its sleep technology and NHS contracts.",
    "location": "",
    "nyc": false,
-   "why_relevant": "RefleXion combines real-time biological signal processing with therapeutic radiation delivery, aligning with biomedical engineering hardware and software design.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGF6VnIta09uZjNjdm9PcTdiZ1luLXBMVVh1dFZoLTQ4NzA3MmJzc1lPZDRfZTdRSlI0bTdxSVd6UmJkZkVfMmctZ19iMVRRMFRsZW5GZ012bU91NVhSdkFoeGdPMmpiRHpLdk5FMnlPal9XalBwS1BqRExyMkZOWU5PVFBpWmFFd0ZnZy1LUllTMHlzdXlVUy1odWhMN3dPQmFr?oc=5"
+   "why_relevant": "Focuses on biofeedback wearable devices and neuromodulation sensors for sleep tracking.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcWNMRG1LZDZsbmNWTk9FOGRGNjQ4Y2x6MG44bEZvRjVEckpBcDNRa0MzcUZLZDZmcjJXTG9nRW4xYmNVSmhJNUxVUUJSR0xzRlhMcUlXUTJPUWNYWEVIWHo4b1paWi0zWTU2em5TRk9BZldKNFRLNXZoWjdxdjJFM2c0SW14ZnRQdklZVDBYM2NUUGVmWnl6Vm9haldWS1BkTDlpSTJB?oc=5"
   },
   {
-   "company": "SeaStar Medical",
-   "signal": "fda",
-   "detail": "SeaStar Medical received FDA Breakthrough Device Designation for its Selective Cytopheretic Device therapy designed for pediatric sepsis.",
+   "company": "Current Health",
+   "signal": "funding",
+   "detail": "Current Health raised $17 million in funding following a buyback from Best Buy.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Highlights medical device innovation and regulatory progress in therapeutic bio-extracorporeal systems.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHB0cE5JdHhseEYxNTkyU2tZalNIcTlWb1lCT0g5SHZhZTFvcEdCRFdZQWFQQTFYbDVmLTRGNElNUmhkRlZsV3VfMlo1UnBBcDdqWEdXcjVjTk8tX1h0QkRfVEJHMUZrY3RPaW95d0NPRTV1MjQ1LXJ0SWN6NE9vb3pxOWNkN1NSb29za1o5bGNhdmhfbTdvUHNSRF9BRFdMb3ZRXw?oc=5"
+   "why_relevant": "Develops remote patient monitoring wearables and biosignal tracking platforms.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHh0SHlhRjdwTktRUzZXajl2bl_cSFVJdG4xR3ItZXNrSE12alV1ekpTZkUtSml5ejYzSzFuOG12elZURHkyc3dfVjRhZ1l2bGxrd3F0TnBsWGhYQ3JQWmswdGhwaFRhUFEtVFJCLW4zWVg2RFA1dzNYXzJIRzdUVXpIRTRxQVNkbVJnY2VweFVWX25EWS1r?oc=5"
+  },
+  {
+   "company": "GRAIL",
+   "signal": "fda",
+   "detail": "GRAIL won FDA approval for its Galleri multi-cancer early detection blood test for adults aged 50 and older.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Demonstrates commercial medtech translation using advanced machine learning on complex biological signals.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaVlkOXk1S0xVDENfMy02dUpIdTUwQnBXQVJZWDNiZUhCTUZGTUZuX0RJRXE1emZ2cHNiWncyX1pkaVY1b3ZMdHp0RldVcEVWU1p2bWdlemZKMGtzZEdyY1BhaUxKZTFxT2I2Wi1HaVcwQndSaUlnS2FicHJFd0Fpdmotd2VtOF83YlFBcA?oc=5"
+  },
+  {
+   "company": "Nyra Medical",
+   "signal": "funding",
+   "detail": "Nyra Medical raised $77 million in Series B funding to develop medical devices for structural heart disease.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Applies biomedical engineering principles to therapeutic cardiovascular medical device design.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQUFWY2p1M1VsRTh3bHhzd0Q1bGFCaFNBWW9nVFNjX1ZEWW8xMV_0aWJaQkUzWjBqQzFVVjdJd0k3QmJWS1NXVzljU3V1aUpFME5xSzM5bHAtcW95U2FzSUdxOFBuTThlWWx0YUhPSVZxb0w1aXBlZ1ByMjFhZUFIOWI2MHRhRlU?oc=5"
   }
  ]
 }
