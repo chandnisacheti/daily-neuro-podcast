@@ -1,0 +1,47 @@
+[
+ {
+  "company": "Paradromics",
+  "signal": "fda",
+  "detail": "Paradromics received FDA approval to remove the wheelchair dependency requirement for clinical trials of its Connexus brain-computer interface.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "This update is directly applicable to a student interested in invasive brain-computer interfaces and neural signal decoding.",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOSnJOSEtzT09fZzdKSnRKZkdwX29Qd0VaLXlmVXJEamMzZDJIVmRvbzFQQU5mQm9RSmZCdXA1MllwVUxnWDNkR0tkaGppemI0eG4xVTRyYVItWmpUNVEwM1IwMUVRNU1iZGgtRnVNdkl1ZTVCOFdIWTlmM2JtUXJUaXJkaGJpT0dDYWRzanRRRU9POVVycG1zazkxQURFV0VkTHg2TWtWY2dwMmxXVVpxcUczTEZxdld6UGVVLVFPQlpTNEhXWEpaTDk4Ym41cnRhc1pydzk1N1M0MFNtcGVaYi05alA5cWJtYUxqRDlQUzM3d1hnQlB0T2IyVExEX3Bsc1phTld3Z1dVcHFWMTlxa0RmQUVTdw?oc=5"
+ },
+ {
+  "company": "Neuronetics",
+  "signal": "fda",
+  "detail": "Neuronetics received FDA clearance for accelerated transcranial magnetic stimulation protocols on its NeuroStar platform to treat major depressive disorder.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "This technology directly aligns with therapeutic neuromodulation and clinical brain stimulation systems.",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQlRPRDQxcDQ4ODBXdThyM3h5UENDZjljRVZramJfV1l1cVkzaVNRYXJYZDgxbGUwaHppUXJYN3lFMFhZdW1qTHJGTFV3Slo1N1E3UXV3czRrLU9VT3poMGdVUDlUMThlbjRwWkZzRXpiQjRJamplTVhCTVF3UWFTOTVWRUdHT19JY1_vNVFVckc1ZjV0Qk4tNUJ4bVBTaFAwS0llczNiNkdOQjl1MWpLRkpETlVlR3R6cHpfNVo3SnJFekhtWElROVJYTkpPcEIxZ2dwQVcxV0J0azNmNG1V?oc=5"
+ },
+ {
+  "company": "Sencure",
+  "signal": "funding",
+  "detail": "Sencure secured €8.5 million in a Series B first close to bring its wearable biosensing chips to market.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "This company offers strong alignment for students focused on biosignal acquisition hardware and wearable sensors.",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQUpDeUh4SDAwTGg0U28zcmpveko1UC1lZ3FDazN4MGNZckg1cTF3MWFMTnhnbGwwWUo3U2VrNXhWTW9hU0U1ZC0zSVU0QXNheVhVWHozVU9SeHhDcm1kZVhQLTNwb0xfMVh0MVl3VE9oX3g0NkxkUkM3b3pnTWlaSDFndXhXbW1jZlEzeDZjQmRuMmVJR2VHOVR3OFVlUHJsQzR5ZF9qWkxZVHdIVVoyWm5rYUJBRnIwcUVvNG84T2FUWENWNzRJeVBHRlBrdGlJVEgwVWtqbFE?oc=5"
+ },
+ {
+  "company": "Elucid",
+  "signal": "funding",
+  "detail": "Elucid raised $80 million in Series D financing to expand commercial adoption and R&D for its AI-powered diagnostic software across cardiovascular and neurovascular indications.",
+  "location": "Boston, USA",
+  "nyc": false,
+  "why_relevant": "This provides opportunities in machine learning for medical imaging and physiological signal processing expanding into neurovascular applications.",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQckVNVlFxNDJmbmNFRzE3Rk9jcVNCZ1E3QkVvd1JTS0VPLUVtY29Qczlzdk9Dcnk5VkxCMFN0bmI3M2c0OGFTZENfeG5WdUI4TEZGT0NCVS1ncGFSc0pPQlROTE5VT0hoZDUwS1Z1ZTRTczlsVjlya2N4OVpLNUVFOFlYUV_ydWVtbDZRaVVNWlF2WmRXZnhScldiUFNOemw2Y2FBaFpGT2dNQjJIT0R0R2l3UzBvbFlLcGhsV1d6cm1ZQnN5OTFnc3pQeEJzdw?oc=5"
+ },
+ {
+  "company": "GRAIL",
+  "signal": "fda",
+  "detail": "GRAIL received FDA approval for its multi-cancer early detection blood test.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "This milestone demonstrates commercial growth in medtech diagnostic platforms suitable for healthtech algorithm applications.",
+  "link": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/"
+ }
+]

@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-07",
-  "titles": [
-   "Polarity Surgical Raises $10.5M in Seed Funding - FinSMEs",
-   "OMP raises $18.5m for drug-free weight pill - BusinessCloud",
-   "Nuropod Wearable Auricular VNS Announced Amid Growing Neuromodulation Interest - USA Today",
-   "Bid Farewell to Channel Count Involution: Visual Reconstruction Brain-Computer Interfaces Compete on Evidence Quality and Accessibility - 36Kr",
-   "Miniature brain implant uses heat and cold to control brain activity - Advanced Science News"
-  ]
- },
- {
   "slug": "2026-12-08",
   "titles": [
    "Deep TMS Gains FDA Clearance for Adults With Depression and PTSD Symptoms After Antidepressants Fall Short - Medical Daily",
@@ -66,6 +56,16 @@
    "AMD Is Teaming Up With Startup Sabi On A Thought-To-Text Beanie, And Both Companies Will Show It Together At CES 2027 In January - Wccftech",
    "Novocure to restructure R&D leadership after FDA rejection - MassDevice",
    "ASI Powering Implantable Medical Devices with Ultra-low-power ASICs - EE Times Asia"
+  ]
+ },
+ {
+  "slug": "2026-12-17",
+  "titles": [
+   "Paradromics Receives FDA Approval to Remove Wheelchair Dependency Requirement for Connexus - Business Wire",
+   "FDA Clears Accelerated TMS Protocols, Improving Access to Treatment for Adults With Major Depressive Disorder - Psychiatric Times",
+   "Roche launches liver cancer detection algorithm as Korea’s 1st digital in vitro diagnostic device under new law - Korea Biomedical Review",
+   "Dutch chipmaker Sencure secures €8.5 million at first Series B close to bring biosensing chips to market - EU-Startups",
+   "Elucid Raises $80M in Series D Financing With GE HealthCare Participation to Scale Cardiovascular AI - Digital Health News"
   ]
  }
 ]
