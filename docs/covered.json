@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-08",
-  "titles": [
-   "Deep TMS Gains FDA Clearance for Adults With Depression and PTSD Symptoms After Antidepressants Fall Short - Medical Daily",
-   "FDA Issues Clearance for Masimo’s smartSedLine Brain Monitoring System - Anesthesiology News",
-   "Relief Cardiovascular raises $62M for heart failure clinical trials",
-   "Connect & Heal raises US$50m from Novo Holdings - Health Tech World",
-   "AI Tool Maps Shared Brain States Across People to Predict Seizures"
-  ]
- },
- {
   "slug": "2026-12-10",
   "titles": [
    "Brain-computer interface startup Kaon launches with $265M - MassDevice",
@@ -66,6 +56,16 @@
    "Roche launches liver cancer detection algorithm as Korea’s 1st digital in vitro diagnostic device under new law - Korea Biomedical Review",
    "Dutch chipmaker Sencure secures €8.5 million at first Series B close to bring biosensing chips to market - EU-Startups",
    "Elucid Raises $80M in Series D Financing With GE HealthCare Participation to Scale Cardiovascular AI - Digital Health News"
+  ]
+ },
+ {
+  "slug": "2026-12-18",
+  "titles": [
+   "Nyra Medical raises $77M to develop mitral valve repair device",
+   "Medtronic invests in IVL firm Spectrumedics",
+   "Booking a BCI doctor: China's brain-computer interface clinics move from sci-fi into routine care - Global Times",
+   "Science Corp. targets Parkinson’s disease with biohybrid brain implants - MassDevice",
+   "Brain implant startup Kaon looks to turn thoughts into speech, and it's hiring - The Business Journals"
   ]
  }
 ]

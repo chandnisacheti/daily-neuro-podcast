@@ -1,50 +1,77 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "leads": [
   {
-   "company": "Paradromics",
-   "signal": "fda",
-   "detail": "Paradromics received FDA approval to remove the wheelchair dependency requirement for clinical trials of its Connexus brain-computer interface.",
-   "location": "",
+   "company": "Kaon",
+   "signal": "hiring",
+   "detail": "Brain implant startup Kaon is actively hiring as it develops technology designed to decode thoughts into speech.",
+   "location": "San Francisco, USA",
    "nyc": false,
-   "why_relevant": "This update is directly applicable to a student interested in invasive brain-computer interfaces and neural signal decoding.",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOSnJOSEtzT09fZzdKSnRKZkdwX29Qd0VaLXlmVXJEamMzZDJIVmRvbzFQQU5mQm9RSmZCdXA1MllwVUxnWDNkR0tkaGppemI0eG4xVTRyYVItWmpUNVEwM1IwMUVRNU1iZGgtRnVNdkl1ZTVCOFdIWTlmM2JtUXJUaXJkaGJpT0dDYWRzanRRRU9POVVycG1zazkxQURFV0VkTHg2TWtWY2dwMmxXVVpxcUczTEZxdld6UGVVLVFPQlpTNEhXWEpaTDk4Ym41cnRhc1pydzk1N1M0MFNtcGVaYi05alA5cWJtYUxqRDlQUzM3d1hnQlB0T2IyVExEX3Bsc1phTld3Z1dVcHFWMTlxa0RmQUVTdw?oc=5"
+   "why_relevant": "Directly relevant to a student focusing on neural signal processing, speech decoding algorithms, and invasive BCI interfaces.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWVmT3p1bFFtVEFqaERLUDljeUZKUlZSUERhSzVDR001UUNFQm9Oazd3U1FlanVQMVo0UXhYR0R1ZWhoaEY4cUNaMHFQN0hGV3NRNU5OdEg5aERreVdib2ljbzdUZVRoMGdGTVNsSXlUNXBkYjU4ZlJZT3lyYVVkd0JQbi1yLXNDMU83ZklldHBwU2ZDakhCekM1T1RZWGt3NHMydkZSekk?oc=5"
   },
   {
-   "company": "Neuronetics",
+   "company": "Neuralink",
    "signal": "fda",
-   "detail": "Neuronetics received FDA clearance for accelerated transcranial magnetic stimulation protocols on its NeuroStar platform to treat major depressive disorder.",
+   "detail": "Neuralink received FDA clearance for its first pivotal trial of its Telepathy brain-computer interface system.",
    "location": "",
    "nyc": false,
-   "why_relevant": "This technology directly aligns with therapeutic neuromodulation and clinical brain stimulation systems.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQlRPRDQxcDQ4ODBXdThyM3h5UENDZjljRVZramJfV1l1cVkzaVNRYXJYZDgxbGUwaHppUXJYN3lFMFhZdW1qTHJGTFV3Slo1N1E3UXV3czRrLU9VT3poMGdVUDlUMThlbjRwWkZzRXpiQjRJamplTVhCTVF3UWFTOTVWRUdHT19JY1_vNVFVckc1ZjV0Qk4tNUJ4bVBTaFAwS0llczNiNkdOQjl1MWpLRkpETlVlR3R6cHpfNVo3SnJFekhtWElROVJYTkpPcEIxZ2dwQVcxV0J0azNmNG1V?oc=5"
+   "why_relevant": "Highly aligned with neuromodulation, high-density neural recording, and real-time biosignal ML algorithms.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeV9rYjZRcjVtWUIzMWVhYkRZeXc4c19meFN2a3FIOVNaeUI0dWFBOGpRVWY4V1ZYc0d3WUhyYTVwUVYtMEhBUFNramFyX2RJUnpmRGhuMnMyUXpZTXhiZFREU1hEZENsTVR6NGtueVhPY3JOZ0dxYzdtZ2M2ZXoyTEc5RWFXQVFoNnl5cnJCOFlJMkpLMHRqc1RXbXFPTFNHSjYtZUVOWm1ITjByMERablRUY1U1QkF0RnFjM3ZCMzN5Qkh1SnlTeEZCRnQxSnJEYkpxZ0hzQWE5WDdCZFNzaVctaFo3eUZTQmxfbw?oc=5"
   },
   {
-   "company": "Sencure",
+   "company": "Origin BCI",
    "signal": "funding",
-   "detail": "Sencure secured €8.5 million in a Series B first close to bring its wearable biosensing chips to market.",
-   "location": "",
+   "detail": "Romanian startup Origin BCI secured 250,000 euros in financing from Nucleo Ventures to develop bionic hands.",
+   "location": "Romania",
    "nyc": false,
-   "why_relevant": "This company offers strong alignment for students focused on biosignal acquisition hardware and wearable sensors.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQUpDeUh4SDAwTGg0U28zcmpveko1UC1lZ3FDazN4MGNZckg1cTF3MWFMTnhnbGwwWUo3U2VrNXhWTW9hU0U1ZC0zSVU0QXNheVhVWHozVU9SeHhDcm1kZVhQLTNwb0xfMVh0MVl3VE9oX3g0NkxkUkM3b3pnTWlaSDFndXhXbW1jZlEzeDZjQmRuMmVJR2VHOVR3OFVlUHJsQzR5ZF9qWkxZVHdIVVoyWm5rYUJBRnIwcUVvNG84T2FUWENWNzRJeVBHRlBrdGlJVEgwVWtqbFE?oc=5"
+   "why_relevant": "Provides exposure to neuroprosthetics, biosignal-based decoding for motor control, and wearable BCI hardware.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaENUU1M3VndNSWtyaUtyRnJRYWVjNkdmMUp5bkxOektYVnprWUF0WVZxWW8zcE1lX1hTQ3h4NzMtZ1RjMlZSSmVxM3ptcWZ6WERSX2lDOTEtTkJBZGhxanh0NXluWTdhV0ZwM0tTLUJ6eU5oUWo1alRlYnN0dUlGQTlickMtdnlKbUNmS3ZHUkZUZUZNMjB3SHVrUDJHando?oc=5"
   },
   {
-   "company": "Elucid",
+   "company": "Science Corp.",
+   "signal": "research",
+   "detail": "Science Corp. is advancing biohybrid brain implants targeted at treating Parkinson's disease.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Directly touches on neuromodulation therapeutics and next-generation neural interface engineering.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGVCTnd2QzhIQU9MQUtvQXIyczNETGVzLUcxdmhtOTY5VnN1WnUzVHM5QmVLbGpiNHBJQkZmbENNQ3Z6U2V3cnVGSzV3OUtsTml3U1RpS0VLdF9nUm5SX1M5ZmE0dlNkZnBVd05sUElmd0ZrXzFMZVgxUzg5U3RUZ2ZiTHlmQzNSSEpmdmVtOUdnRU9MU09LOEx6LUkzendIbEVz?oc=5"
+  },
+  {
+   "company": "Oura",
+   "signal": "acquisition",
+   "detail": "Oura completed a $625 million acquisition of AI virtual primary care provider Counsel Health.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Ideal for students aiming to apply machine learning to wearable physiological sensor data and health monitoring.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQS01R0tFeUpNc1ZTV2w3U0FsUjJjWHJkNWhmQ0FwTWJqenBnOFo0Vml2Z0xIcnNpVXp3QVhDZDc4bmhYV3RBWkJoWmkyNERiOW1lZXQ0eWV3YWR4MzMwS2VlYVRFQkw3aWxVZ3c0R1VCU0ZTRHgwYW5NTjRobVFlSldQWnlxaTg3SUFrM0ppYi10cHpVRjM5cnFBQUNIRGFPOFFkYkJ2dWQ5T2h2WWk4di1n?oc=5"
+  },
+  {
+   "company": "Ellipsis Health",
    "signal": "funding",
-   "detail": "Elucid raised $80 million in Series D financing to expand commercial adoption and R&D for its AI-powered diagnostic software across cardiovascular and neurovascular indications.",
-   "location": "Boston, USA",
-   "nyc": false,
-   "why_relevant": "This provides opportunities in machine learning for medical imaging and physiological signal processing expanding into neurovascular applications.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQckVNVlFxNDJmbmNFRzE3Rk9jcVNCZ1E3QkVvd1JTS0VPLUVtY29Qczlzdk9Dcnk5VkxCMFN0bmI3M2c0OGFTZENfeG5WdUI4TEZGT0NCVS1ncGFSc0pPQlROTE5VT0hoZDUwS1Z1ZTRTczlsVjlya2N4OVpLNUVFOFlYUV_ydWVtbDZRaVVNWlF2WmRXZnhScldiUFNOemw2Y2FBaFpGT2dNQjJIT0R0R2l3UzBvbFlLcGhsV1d6cm1ZQnN5OTFnc3pQeEJzdw?oc=5"
-  },
-  {
-   "company": "GRAIL",
-   "signal": "fda",
-   "detail": "GRAIL received FDA approval for its multi-cancer early detection blood test.",
+   "detail": "Ellipsis Health raised $70 million in Series B funding to expand its AI care manager platform.",
    "location": "",
    "nyc": false,
-   "why_relevant": "This milestone demonstrates commercial growth in medtech diagnostic platforms suitable for healthtech algorithm applications.",
-   "link": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/"
+   "why_relevant": "Offers opportunities in applying machine learning algorithms to acoustic biosignals for health monitoring.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUdiNnJXeG1waHJxZjFTdWdaWDltSW1NeENxWVFpbHgxTElVaVU2bURqdW0zbW13S2YxZXREQVpqdXlVajFEZHVVRHRWYldRVWxyQlpWTFVTa1Z0aWhLRjFLMmw2SC05QXV4TjhwQTQ2QkVuNU9Db3BTUnJpVUFhNmhsMVhlcHRoS1EzOVRTNnlyUVZmNFg2TGlwd0dDRnBZMHZoSk0tZ2ctVllJYjhiUDFxUl8wVmRpc0JWd1FmcUN3RlNYV2pN?oc=5"
+  },
+  {
+   "company": "Nyra Medical",
+   "signal": "funding",
+   "detail": "Nyra Medical raised $77 million in Series B funding to advance its mitral valve repair device.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Relevant for BME students seeking industry experience in therapeutic medical device development and bio-instrumentation.",
+   "link": "https://www.medtechdive.com/news/nyra-medical-raises-77m-to-develop-mitral-valve-repair-device/886278/"
+  },
+  {
+   "company": "Spectrumedics",
+   "signal": "partnership",
+   "detail": "Medtronic invested in Spectrumedics, gaining international distribution rights and an option to acquire the intravascular lithotripsy startup.",
+   "location": "",
+   "nyc": false,
+   "why_relevant": "Provides exposure to cardiovascular medtech innovation and corporate strategic growth in medical devices.",
+   "link": "https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/"
   }
  ]
 }

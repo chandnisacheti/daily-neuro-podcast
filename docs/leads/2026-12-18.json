@@ -1,0 +1,74 @@
+[
+ {
+  "company": "Kaon",
+  "signal": "hiring",
+  "detail": "Brain implant startup Kaon is actively hiring as it develops technology designed to decode thoughts into speech.",
+  "location": "San Francisco, USA",
+  "nyc": false,
+  "why_relevant": "Directly relevant to a student focusing on neural signal processing, speech decoding algorithms, and invasive BCI interfaces.",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWVmT3p1bFFtVEFqaERLUDljeUZKUlZSUERhSzVDR001UUNFQm9Oazd3U1FlanVQMVo0UXhYR0R1ZWhoaEY4cUNaMHFQN0hGV3NRNU5OdEg5aERreVdib2ljbzdUZVRoMGdGTVNsSXlUNXBkYjU4ZlJZT3lyYVVkd0JQbi1yLXNDMU83ZklldHBwU2ZDakhCekM1T1RZWGt3NHMydkZSekk?oc=5"
+ },
+ {
+  "company": "Neuralink",
+  "signal": "fda",
+  "detail": "Neuralink received FDA clearance for its first pivotal trial of its Telepathy brain-computer interface system.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Highly aligned with neuromodulation, high-density neural recording, and real-time biosignal ML algorithms.",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeV9rYjZRcjVtWUIzMWVhYkRZeXc4c19meFN2a3FIOVNaeUI0dWFBOGpRVWY4V1ZYc0d3WUhyYTVwUVYtMEhBUFNramFyX2RJUnpmRGhuMnMyUXpZTXhiZFREU1hEZENsTVR6NGtueVhPY3JOZ0dxYzdtZ2M2ZXoyTEc5RWFXQVFoNnl5cnJCOFlJMkpLMHRqc1RXbXFPTFNHSjYtZUVOWm1ITjByMERablRUY1U1QkF0RnFjM3ZCMzN5Qkh1SnlTeEZCRnQxSnJEYkpxZ0hzQWE5WDdCZFNzaVctaFo3eUZTQmxfbw?oc=5"
+ },
+ {
+  "company": "Origin BCI",
+  "signal": "funding",
+  "detail": "Romanian startup Origin BCI secured 250,000 euros in financing from Nucleo Ventures to develop bionic hands.",
+  "location": "Romania",
+  "nyc": false,
+  "why_relevant": "Provides exposure to neuroprosthetics, biosignal-based decoding for motor control, and wearable BCI hardware.",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaENUU1M3VndNSWtyaUtyRnJRYWVjNkdmMUp5bkxOektYVnprWUF0WVZxWW8zcE1lX1hTQ3h4NzMtZ1RjMlZSSmVxM3ptcWZ6WERSX2lDOTEtTkJBZGhxanh0NXluWTdhV0ZwM0tTLUJ6eU5oUWo1alRlYnN0dUlGQTlickMtdnlKbUNmS3ZHUkZUZUZNMjB3SHVrUDJHando?oc=5"
+ },
+ {
+  "company": "Science Corp.",
+  "signal": "research",
+  "detail": "Science Corp. is advancing biohybrid brain implants targeted at treating Parkinson's disease.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Directly touches on neuromodulation therapeutics and next-generation neural interface engineering.",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGVCTnd2QzhIQU9MQUtvQXIyczNETGVzLUcxdmhtOTY5VnN1WnUzVHM5QmVLbGpiNHBJQkZmbENNQ3Z6U2V3cnVGSzV3OUtsTml3U1RpS0VLdF9nUm5SX1M5ZmE0dlNkZnBVd05sUElmd0ZrXzFMZVgxUzg5U3RUZ2ZiTHlmQzNSSEpmdmVtOUdnRU9MU09LOEx6LUkzendIbEVz?oc=5"
+ },
+ {
+  "company": "Oura",
+  "signal": "acquisition",
+  "detail": "Oura completed a $625 million acquisition of AI virtual primary care provider Counsel Health.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Ideal for students aiming to apply machine learning to wearable physiological sensor data and health monitoring.",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQS01R0tFeUpNc1ZTV2w3U0FsUjJjWHJkNWhmQ0FwTWJqenBnOFo0Vml2Z0xIcnNpVXp3QVhDZDc4bmhYV3RBWkJoWmkyNERiOW1lZXQ0eWV3YWR4MzMwS2VlYVRFQkw3aWxVZ3c0R1VCU0ZTRHgwYW5NTjRobVFlSldQWnlxaTg3SUFrM0ppYi10cHpVRjM5cnFBQUNIRGFPOFFkYkJ2dWQ5T2h2WWk4di1n?oc=5"
+ },
+ {
+  "company": "Ellipsis Health",
+  "signal": "funding",
+  "detail": "Ellipsis Health raised $70 million in Series B funding to expand its AI care manager platform.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Offers opportunities in applying machine learning algorithms to acoustic biosignals for health monitoring.",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUdiNnJXeG1waHJxZjFTdWdaWDltSW1NeENxWVFpbHgxTElVaVU2bURqdW0zbW13S2YxZXREQVpqdXlVajFEZHVVRHRWYldRVWxyQlpWTFVTa1Z0aWhLRjFLMmw2SC05QXV4TjhwQTQ2QkVuNU9Db3BTUnJpVUFhNmhsMVhlcHRoS1EzOVRTNnlyUVZmNFg2TGlwd0dDRnBZMHZoSk0tZ2ctVllJYjhiUDFxUl8wVmRpc0JWd1FmcUN3RlNYV2pN?oc=5"
+ },
+ {
+  "company": "Nyra Medical",
+  "signal": "funding",
+  "detail": "Nyra Medical raised $77 million in Series B funding to advance its mitral valve repair device.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Relevant for BME students seeking industry experience in therapeutic medical device development and bio-instrumentation.",
+  "link": "https://www.medtechdive.com/news/nyra-medical-raises-77m-to-develop-mitral-valve-repair-device/886278/"
+ },
+ {
+  "company": "Spectrumedics",
+  "signal": "partnership",
+  "detail": "Medtronic invested in Spectrumedics, gaining international distribution rights and an option to acquire the intravascular lithotripsy startup.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Provides exposure to cardiovascular medtech innovation and corporate strategic growth in medical devices.",
+  "link": "https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/"
+ }
+]
