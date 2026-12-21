@@ -1,77 +1,59 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "leads": [
   {
-   "company": "Kaon",
-   "signal": "hiring",
-   "detail": "Brain implant startup Kaon is actively hiring as it develops technology designed to decode thoughts into speech.",
-   "location": "San Francisco, USA",
-   "nyc": false,
-   "why_relevant": "Directly relevant to a student focusing on neural signal processing, speech decoding algorithms, and invasive BCI interfaces.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWVmT3p1bFFtVEFqaERLUDljeUZKUlZSUERhSzVDR001UUNFQm9Oazd3U1FlanVQMVo0UXhYR0R1ZWhoaEY4cUNaMHFQN0hGV3NRNU5OdEg5aERreVdib2ljbzdUZVRoMGdGTVNsSXlUNXBkYjU4ZlJZT3lyYVVkd0JQbi1yLXNDMU83ZklldHBwU2ZDakhCekM1T1RZWGt3NHMydkZSekk?oc=5"
-  },
-  {
-   "company": "Neuralink",
+   "company": "Paradromics",
    "signal": "fda",
-   "detail": "Neuralink received FDA clearance for its first pivotal trial of its Telepathy brain-computer interface system.",
-   "location": "",
+   "detail": "The FDA approved expanded eligibility criteria for the Connect-One clinical trial of Paradromics' Connexus brain-computer interface, enabling patients with severe speech impairments to participate even if they can still walk.",
+   "location": "Austin, United States",
    "nyc": false,
-   "why_relevant": "Highly aligned with neuromodulation, high-density neural recording, and real-time biosignal ML algorithms.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeV9rYjZRcjVtWUIzMWVhYkRZeXc4c19meFN2a3FIOVNaeUI0dWFBOGpRVWY4V1ZYc0d3WUhyYTVwUVYtMEhBUFNramFyX2RJUnpmRGhuMnMyUXpZTXhiZFREU1hEZENsTVR6NGtueVhPY3JOZ0dxYzdtZ2M2ZXoyTEc5RWFXQVFoNnl5cnJCOFlJMkpLMHRqc1RXbXFPTFNHSjYtZUVOWm1ITjByMERablRUY1U1QkF0RnFjM3ZCMzN5Qkh1SnlTeEZCRnQxSnJEYkpxZ0hzQWE5WDdCZFNzaVctaFo3eUZTQmxfbw?oc=5"
+   "why_relevant": "Directly develops high-data-rate cortical BCIs that utilize machine learning algorithms to translate neural biosignals into synthesized speech and motor commands.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWg1c0VZMzJSZWtxM2ZhNU9OZFFCRmxNOXg1SnlHc1YxQkFNbFgwcjBCLXpHekZrQkhlWHNvUVYxRkVLT2hxWjN1dnNIUXRSbXRmYzU1OHVheTFhWUw1TXp6OUZ0elJrYVMtSGctMERseDFqb1ZVMENCd1ZkQzNRNnJTM1ZSaFRSeXhCcmRpaE1hMFBaSmFMckhB?oc=5"
   },
   {
-   "company": "Origin BCI",
-   "signal": "funding",
-   "detail": "Romanian startup Origin BCI secured 250,000 euros in financing from Nucleo Ventures to develop bionic hands.",
-   "location": "Romania",
+   "company": "Respiree",
+   "signal": "fda",
+   "detail": "Respiree received FDA 510(k) clearance to add SpO₂ monitoring to its RS001 wearable health solution under updated pulse oximetry performance requirements.",
+   "location": "Singapore",
    "nyc": false,
-   "why_relevant": "Provides exposure to neuroprosthetics, biosignal-based decoding for motor control, and wearable BCI hardware.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaENUU1M3VndNSWtyaUtyRnJRYWVjNkdmMUp5bkxOektYVnprWUF0WVZxWW8zcE1lX1hTQ3h4NzMtZ1RjMlZSSmVxM3ptcWZ6WERSX2lDOTEtTkJBZGhxanh0NXluWTdhV0ZwM0tTLUJ6eU5oUWo1alRlYnN0dUlGQTlickMtdnlKbUNmS3ZHUkZUZUZNMjB3SHVrUDJHando?oc=5"
+   "why_relevant": "Focuses on medical-grade wearable sensing hardware and algorithmic biosignal monitoring.",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNUi1lNlNPUmt0ZGt0OE0tbHNvX1hiZ205bDQ1WUlWYW1KaE9PWXgzeUZ6MUhFNHF4U2FxWVphVGZDRml3ZFdDbW4zTUpZLUl1YlhyaDFDaFl4Tm5fWDNhQ2pQeGdrQTNzUVpTYjBhQVhUWWJBcUROZUhIdnh1R0N1eVVjYTdsLTRvcWJFYTFJU1FEeDhsWHhGNVVtZWd1SzVQR2IxNXRtNUdTRXN4RGo0WVNvUEIzaHZwZGVoLW0wTXh1Zlc1VHNOeWcwRUlxY0xuZDNFSU5SZ2NoeDgyOHVOOVFYOHQtZnBmdXpaUXMxVW92VXU5R3A4aVhpbnBrSUh2bzBiblRvTFN2ZVVJeFExbk10WDdiTm8xU2JIaTJ4M2g4ejVmU2ZKVEg1NXZURmJWMkNtYTRNRkthaTQxQi1WenByc2bSAcoCQVVfeXFMTVdEUGJMVGRvR0YteFBOazBidmJGU2xSUEhQRzl3d3paTXJra29JTkt6ZC15c0l4UGE5SmlBdFZYUmxVQzFMZ0VMWnZQMGlEWjlQRlpNaEt2TkNIRzFsMnVYOFdhT2NHWHlyT0pCbU5wWGdHcUFLenA4SVMxZVlRYmhPWnFLMEg0MDJNS0k4TlpoU3U1R3NmWlNNbm0xTFRQYUlxS3pDM3ZEbXNOX2NiODVyWHJLdmw4UWVxTDV5SHJxUEpJMko2R0tkOUJNZkdzX1RYWXlYQUJqcGhHYVFzakJtWko3S1E5TWpmS2ctbmtHZGIwUlUxR3lXbS04aHlBd0Vkd3djZ0ZVejNYd25oMjZJS3RZQURGX1ozaFg2R2xzWXpjcHMxblMzd1B5SklCZ3NIYmJlZUxTTm5zb2FYVldaenJ6OVRWNE53?oc=5"
   },
   {
-   "company": "Science Corp.",
+   "company": "Nexalin Technology",
    "signal": "research",
-   "detail": "Science Corp. is advancing biohybrid brain implants targeted at treating Parkinson's disease.",
-   "location": "",
+   "detail": "Nexalin published peer-reviewed clinical findings demonstrating that its 15 mA Deep Intracranial Frequency Stimulation reaches brain memory centers and correlates with cognitive improvement in Alzheimer's disease.",
+   "location": "Houston, United States",
    "nyc": false,
-   "why_relevant": "Directly touches on neuromodulation therapeutics and next-generation neural interface engineering.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGVCTnd2QzhIQU9MQUtvQXIyczNETGVzLUcxdmhtOTY5VnN1WnUzVHM5QmVLbGpiNHBJQkZmbENNQ3Z6U2V3cnVGSzV3OUtsTml3U1RpS0VLdF9nUm5SX1M5ZmE0dlNkZnBVd05sUElmd0ZrXzFMZVgxUzg5U3RUZ2ZiTHlmQzNSSEpmdmVtOUdnRU9MU09LOEx6LUkzendIbEVz?oc=5"
+   "why_relevant": "Provides direct exposure to non-invasive electrical neuromodulation devices and target engagement analysis in neurodegenerative diseases.",
+   "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNRHBLdzBQUDZIVUdvcVQtM2R1aE9FLWQ3ajZzcE5OM2NlVGZSeDNoa0dOQW16M0VJR01JOEVDRGxTS1pRWEs5ZV8xb19maWVOLUZOMjlFMnAwaldWYjhMV1YzN2FEbFc4T0VtOXA3NS1qZTdEZWZsNDFWel9nQnN5UGFrUzEzU0JyTS1XUTcxU3h6VWhtY05iX0x0cDdOUF83Y3UtOC1xamxpTVlsU1U0X0ZaYVdYWmZ0aEJSNTlfTVo1amFzNXVBcWRQUkN5NVVuYnRTNDdEcTJWbW9Fc2VYbzBhSkU2X3FMY2JldnhHOTh1TEJUWFY5d1ZYZUs1Z1BqTHFWbXkxTVFqb0NSU0oyUllCS3g4OHhQQlI1eDhxNVBVQ3dOODZLa19DMHFUWUVkdkJYZ0FGdHpOSWh5OHZRNUdyYTA5WUV0Z3JUdHBMYzhQc1lzbjBpT1RkOVJVaWhrQkh0ZF9YcGF3S3U3b0ZpZnh0cTlCVmRFUGZxM2VubGN3NUZYNmNoYUJhOFUzQjdVY04zMVVlbUvSAZ4DQVVfeXFMT1pQbVZWcTRaVHlEY0d2M0t3bTBPUGNtUkFYSGJ3ZkRXNFlVZFFkWTlTTmJpWWJmQ1BXdEU5T1lKQlhyV1l1dzQ5cHdCWmVEZmpUbkkzQTI2cEJWMGNCSkpTclFOREdtS0RVNmdBQlJFczdsN2VaZ1ZXWDdjUVVtQ1lVc20wMGVyUGhmN1RuRUMxN1B0Zzd4UXozS3BwRVl6cldab1FTU2xJOVdDbWxpdS1vVDZVekxIaEowV0I0UWxnWXhtSnQ2WEhBTVl5WG9jM3BSVndIMHBETXF2SXdYQV9YYmUzVnNJUFY3RFczeTdFUk9ZRnhjSlptRmxkNUZBQmRpQnlFWXlxbFlfTkM2RTRWMTFTMUpSb2xtdkx0aVZrU25BZXZSckRUeXZBX0ZVb0FFTUhTMTRMMVVfX3E2T3psVnpWWWZDRHMtN2J3bWl4LURDaGRmeVg1d05LZElSVktReUd1M0FwX1pFMzFGZVVJNE5uZk9IMUZMWTlCaHpETUlyb2JQeVBrVnVfZUFVcTdGQjhpeVFxUWs3YlJB?oc=5"
   },
   {
-   "company": "Oura",
+   "company": "Medtronic",
    "signal": "acquisition",
-   "detail": "Oura completed a $625 million acquisition of AI virtual primary care provider Counsel Health.",
-   "location": "",
+   "detail": "Medtronic completed its acquisition of Contego Medical to expand its cardiovascular and endovascular device offerings.",
+   "location": "Minneapolis, United States",
    "nyc": false,
-   "why_relevant": "Ideal for students aiming to apply machine learning to wearable physiological sensor data and health monitoring.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQS01R0tFeUpNc1ZTV2w3U0FsUjJjWHJkNWhmQ0FwTWJqenBnOFo0Vml2Z0xIcnNpVXp3QVhDZDc4bmhYV3RBWkJoWmkyNERiOW1lZXQ0eWV3YWR4MzMwS2VlYVRFQkw3aWxVZ3c0R1VCU0ZTRHgwYW5NTjRobVFlSldQWnlxaTg3SUFrM0ppYi10cHpVRjM5cnFBQUNIRGFPOFFkYkJ2dWQ5T2h2WWk4di1n?oc=5"
+   "why_relevant": "Medtronic is one of the world's leading commercial employers in deep brain stimulation and neural implant engineering.",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yOE41N3JuY2cxaUZlMHlOQmR2M1Z3a0dVRzBOTTRwZzczam5yN2JONjVUblNWWldHNUR1QUtISDROZ0xsRHA5YXpYQ2xKNlYzaEF1Z014aFpiQ2lfUUJ0M0t6VTlPaGlPVGpZTXcySGVFT1A5eThxQWdR?oc=5"
   },
   {
-   "company": "Ellipsis Health",
+   "company": "Brave Health",
    "signal": "funding",
-   "detail": "Ellipsis Health raised $70 million in Series B funding to expand its AI care manager platform.",
+   "detail": "Brave Health secured $9 million in funding to expand its behavioral healthcare delivery platform.",
    "location": "",
    "nyc": false,
-   "why_relevant": "Offers opportunities in applying machine learning algorithms to acoustic biosignals for health monitoring.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUdiNnJXeG1waHJxZjFTdWdaWDltSW1NeENxWVFpbHgxTElVaVU2bURqdW0zbW13S2YxZXREQVpqdXlVajFEZHVVRHRWYldRVWxyQlpWTFVTa1Z0aWhLRjFLMmw2SC05QXV4TjhwQTQ2QkVuNU9Db3BTUnJpVUFhNmhsMVhlcHRoS1EzOVRTNnlyUVZmNFg2TGlwd0dDRnBZMHZoSk0tZ2ctVllJYjhiUDFxUl8wVmRpc0JWd1FmcUN3RlNYV2pN?oc=5"
+   "why_relevant": "Represents expanding healthtech platforms deploying digital interventions and data-driven mental health care.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUzV0SXdlXzFnWWdrcXAzWVctYjcxd25lN3I4TndBaUhsZGo2a0VyM0VwcXdTcFBSNWVYWk11VDYtNnFGV0VvTzlaOU5sLUVrRVFibHFDZEJuN1lMODJ5b0h2d0pnSkZfUU5obktwQkhqQVFpRmNBUW5WaU1tdXRYM0c2WjNRMS1hMnU0S2prcENYVlVPS0JfT3lBemQxQQ?oc=5"
   },
   {
-   "company": "Nyra Medical",
-   "signal": "funding",
-   "detail": "Nyra Medical raised $77 million in Series B funding to advance its mitral valve repair device.",
-   "location": "",
+   "company": "Partex.AI",
+   "signal": "acquisition",
+   "detail": "Partex.AI acquired Altibbi to bring domain-specific healthcare AI, automated workflows, and decision support tools into Arabic digital health and clinical consultation services.",
+   "location": "Frankfurt, Germany",
    "nyc": false,
-   "why_relevant": "Relevant for BME students seeking industry experience in therapeutic medical device development and bio-instrumentation.",
-   "link": "https://www.medtechdive.com/news/nyra-medical-raises-77m-to-develop-mitral-valve-repair-device/886278/"
-  },
-  {
-   "company": "Spectrumedics",
-   "signal": "partnership",
-   "detail": "Medtronic invested in Spectrumedics, gaining international distribution rights and an option to acquire the intravascular lithotripsy startup.",
-   "location": "",
-   "nyc": false,
-   "why_relevant": "Provides exposure to cardiovascular medtech innovation and corporate strategic growth in medical devices.",
-   "link": "https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/"
+   "why_relevant": "Offers experience applying machine learning, domain-specific models, and clinical knowledge graphs to digital medicine and neurological indications.",
+   "link": "https://www.prnewswire.com/news-releases/partexai-acquires-altibbi-menas-largest-digital-health-platform-302972651.html"
   }
  ]
 }

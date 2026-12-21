@@ -1,14 +1,5 @@
 [
  {
-  "slug": "2026-12-10",
-  "titles": [
-   "Brain-computer interface startup Kaon launches with $265M - MassDevice",
-   "Ro secures $2B financing commitment from General Catalyst to fuel growth - Fierce Healthcare",
-   "Serenity Medical Receives FDA IDE Approval for Shepherd SOUND, a Pivotal Randomized Controlled Trial in Severe Pulsatile Tinnitus - BioSpace",
-   "Oura joins ARPA-H project to build AI agent for heart disease"
-  ]
- },
- {
   "slug": "2026-12-11",
   "titles": [
    "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant to Neuralink - texasinsider.org",
@@ -66,6 +57,16 @@
    "Booking a BCI doctor: China's brain-computer interface clinics move from sci-fi into routine care - Global Times",
    "Science Corp. targets Parkinson’s disease with biohybrid brain implants - MassDevice",
    "Brain implant startup Kaon looks to turn thoughts into speech, and it's hiring - The Business Journals"
+  ]
+ },
+ {
+  "slug": "2026-12-21",
+  "titles": [
+   "Partex.AI Acquires Altibbi, MENA's Largest Digital Health Platform - PR Newswire",
+   "FDA approves broader eligibility for brain-computer interface trial - ALS News Today",
+   "FDA Proposes New Trial Rules and Selects Expedited Review Pilot - Health Data Management",
+   "Red Brain Sensors Capture Multiple Neurotransmitters in Action at Once",
+   "China develops fully integrated wearable sweat sensor for noninvasive liver monitoring - Global Times"
   ]
  }
 ]
