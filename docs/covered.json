@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-11",
-  "titles": [
-   "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant to Neuralink - texasinsider.org",
-   "Serial entrepreneur Ray Cohen is betting on a novel neuromod implant for hypertension - Medical Design & Outsourcing",
-   "Government lays focus on development of National Framework for Neurotechnology - BioSpectrum India",
-   "Cleerly Sues Heartflow Over False Claims, Pricing Tactics - Medical Device and Diagnostic industry",
-   "Stryker snags FDA clearance for peripheral IVL system - Medical Device Network"
-  ]
- },
- {
   "slug": "2026-12-12",
   "titles": [
    "Xinsheng Vision Secures Hundred-Million-Yuan Angel Round Financing: Evolving from \"Neural Graphics Card\" to the Ultimate Form of Human Intelligence | Xinglian Portfolio Updates - 36Kr",
@@ -67,6 +57,16 @@
    "FDA Proposes New Trial Rules and Selects Expedited Review Pilot - Health Data Management",
    "Red Brain Sensors Capture Multiple Neurotransmitters in Action at Once",
    "China develops fully integrated wearable sweat sensor for noninvasive liver monitoring - Global Times"
+  ]
+ },
+ {
+  "slug": "2026-12-23",
+  "titles": [
+   "RunYoung Raises $44m On Bet That BCIs Need Cause, Not Correlation - insights.citeline.com",
+   "Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare - EU-Startups",
+   "Breakthrough device policy passes in Congress’ healthcare package",
+   "CNIPA Releases Patent Application Guidelines for Brain-Computer Interface Technologies Related to \"AI+\" - Lexology",
+   "Elon Musk Says Neuralink's \"Blindsight\" Awaits FDA Clearance, Entering Final Hurdle Before First Human Implant - BigGo Finance"
   ]
  }
 ]
