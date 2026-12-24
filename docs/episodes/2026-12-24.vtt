@@ -1,0 +1,262 @@
+WEBVTT
+
+00:00:02.786 --> 00:00:04.245
+<v Nora>Good morning, Chandni!
+
+00:00:04.245 --> 00:00:06.699
+<v Nora>Today is Thursday, December 24, 2026.
+
+00:00:06.699 --> 00:00:10.479
+<v Theo>Four stories today: two in neurotech, two in health tech.
+
+00:00:10.479 --> 00:00:17.841
+<v Nora>Right before the holiday break, and we have some massive policy moves and surgical breakthroughs to talk about.
+
+00:00:17.841 --> 00:00:21.157
+<v Nora>Okay, first up: who expanded and scaled this week.
+
+00:00:21.157 --> 00:00:22.351
+<v Nora>Story one of four.
+
+00:00:22.351 --> 00:00:31.371
+<v Nora>South Korea's government is putting nearly three hundred million dollars into brain-computer interfaces to build their own BCI industry.
+
+00:00:31.371 --> 00:00:37.075
+<v Theo>Three hundred million... or specifically, four hundred billion won starting next year.
+
+00:00:37.075 --> 00:00:38.733
+<v Nora>That is not small change!
+
+00:00:38.733 --> 00:00:47.952
+<v Nora>The Ministry of Science and ICT is putting this behind a consortium called BrainLink Initiative, aiming for full commercialization by 2035.
+
+00:00:47.952 --> 00:00:52.064
+<v Theo>Right, and here's why the money actually matters for hardware.
+
+00:00:52.064 --> 00:00:57.701
+<v Theo>In neurotech, getting from a lab bench to human trials usually dies at manufacturing.
+
+00:00:57.701 --> 00:01:06.191
+<v Theo>You need a facility certified under Good Manufacturing Practice, or GMP, just to press the electrodes you put into a human head.
+
+00:01:06.191 --> 00:01:11.894
+<v Nora>And South Korea barely had any medtech facilities with that stamp for neural implants?
+
+00:01:11.894 --> 00:01:14.440
+<v Theo>Exactly zero academic ones, until now.
+
+00:01:14.440 --> 00:01:26.501
+<v Theo>Under this new deal, the Daegu Gyeongbuk Institute of Science and Technology—DGIST—just signed an MOU to use their GMP-certified fab to manufacture the consortium's BCI electrodes.
+
+00:01:26.501 --> 00:01:37.154
+<v Nora>Ah, so instead of every startup spending five years building their own cleanroom, the government is providing the fab infrastructure for clinical-grade arrays.
+
+00:01:37.154 --> 00:01:42.983
+<v Theo>Precisely. They're also adding packaging facilities and primate testing labs next year.
+
+00:01:42.983 --> 00:01:49.281
+<v Nora>It's basically a sovereign speed-run to catch up with Neuralink's clinical momentum in the US.
+
+00:01:49.281 --> 00:01:58.192
+<v Theo>Exactly. Neuralink received its first approval for human clinical trials in 2023, and target sales aren't until 2029 at the earliest.
+
+00:01:58.192 --> 00:02:10.119
+<v Theo>If South Korea can cut the pre-clinical bottleneck with state infrastructure, their domestic teams might actually reach human trials without burning through all their cash first.
+
+00:02:10.119 --> 00:02:15.278
+<v Nora>Love seeing governments treat cleanrooms like public utilities for neurotech.
+
+00:02:15.278 --> 00:02:16.484
+<v Nora>Story two of four.
+
+00:02:16.484 --> 00:02:22.782
+<v Nora>Gravity Medical Technology just secured a CE Mark in Europe for its Supernova stent retriever.
+
+00:02:22.782 --> 00:02:28.812
+<v Theo>That's a major regulatory milestone, paving the way for their global commercial expansion.
+
+00:02:28.812 --> 00:02:35.847
+<v Nora>Right, so securing a CE Mark lets them launch in Europe while any US regulatory plans remain unconfirmed.
+
+00:02:35.847 --> 00:02:37.388
+<v Theo>Classic ex-US strategy.
+
+00:02:37.388 --> 00:02:49.047
+<v Theo>Specific clinical details and design specs for the Supernova retriever haven't been fully detailed in the report, but getting European clearance opens key commercial markets.
+
+00:02:49.047 --> 00:02:56.825
+<v Nora>And getting European regulatory clearance means they can sell across Europe now, gathering real clinical data and revenue.
+
+00:02:56.825 --> 00:03:09.449
+<v Theo>Exactly. The approval process for neurovascular implants in major markets can take years, so launching in Europe first gives Gravity real-world clinical follow-up data from European medical centers.
+
+00:03:09.449 --> 00:03:15.569
+<v Nora>Which could make their eventual submission package much stronger if they expand to the US later.
+
+00:03:15.569 --> 00:03:23.284
+<v Theo>Right. It turns regulatory progress into a commercial run-rate. Smart playbook, assuming European reimbursement holds up.
+
+00:03:23.284 --> 00:03:28.193
+<v Nora>That's the commercial expansions. Now, clinical innovations and new hardware.
+
+00:03:28.193 --> 00:03:29.468
+<v Nora>Story three of four.
+
+00:03:29.468 --> 00:03:38.840
+<v Nora>Scientists from MIT and Brigham and Women's Hospital showed that a quick muscle surgery can make a prosthetic leg feel like a real body part again.
+
+00:03:38.840 --> 00:03:41.518
+<v Theo>Okay... I'll admit it. This one is clever.
+
+00:03:41.518 --> 00:03:44.387
+<v Nora>High praise from Theo! Explain what they did.
+
+00:03:44.387 --> 00:03:53.186
+<v Theo>When a limb is amputated, surgeons typically slice through opposing muscle pairs—like the muscles that control knee flexion and extension.
+
+00:03:53.186 --> 00:04:01.538
+<v Theo>Without that push-pull pair connected, your brain loses the proprioceptive feedback loop that tells you where your leg is in space.
+
+00:04:01.538 --> 00:04:05.809
+<v Nora>So the brain thinks the limb is just... missing or floating, right?
+
+00:04:05.809 --> 00:04:11.994
+<v Theo>Right. You get low limb embodiment, so patients feel like they're dragging a plastic pole around.
+
+00:04:11.994 --> 00:04:19.644
+<v Theo>What Hugh Herr's team at the MIT Media Lab did was perform revision surgeries on two people with above-knee amputations.
+
+00:04:19.644 --> 00:04:24.904
+<v Theo>They reconnected those paired severed muscles years after the original amputation.
+
+00:04:24.904 --> 00:04:29.137
+<v Nora>Wait, years later? They went back in and rewired the muscle loops?
+
+00:04:29.137 --> 00:04:38.309
+<v Theo>Exactly. They re-established the mechanical coupling so when one muscle contracts, the opposing one stretches, firing natural mechanoreceptors.
+
+00:04:38.309 --> 00:04:42.414
+<v Nora>And did the participants actually feel their phantom legs again?
+
+00:04:42.414 --> 00:04:50.240
+<v Theo>They ran brain MRI scans, questionnaires, and interviews after six months of recovery and one week of prosthetic training.
+
+00:04:50.240 --> 00:05:02.234
+<v Theo>Both participants reported feeling their feet on the floor and could control joint movement mentally. Scans showed increased activity in parts of the brain linked with their missing limb.
+
+00:05:02.234 --> 00:05:06.852
+<v Nora>Incredible. Though... I hear you muttering over there. What's the catch?
+
+00:05:06.852 --> 00:05:07.750
+<v Theo>Show me the n.
+
+00:05:07.750 --> 00:05:09.738
+<v Theo>It's an n of two. Two patients.
+
+00:05:09.738 --> 00:05:13.523
+<v Nora>Fair, it's a pilot study in Science Translational Medicine.
+
+00:05:13.523 --> 00:05:26.223
+<v Theo>Exactly. A proof of concept for surgical revision. But if this scales, every orthopedic surgeon doing limb salvages or amputations will need to rethink how they anchor peripheral nerve architecture.
+
+00:05:26.223 --> 00:05:27.441
+<v Nora>Story four of four.
+
+00:05:27.441 --> 00:05:35.331
+<v Nora>Gabit just launched a screenless health band in India for about one hundred and sixty dollars, with zero subscription fees.
+
+00:05:35.331 --> 00:05:40.590
+<v Theo>That's thirteen thousand five hundred rupees. Or ten thousand rupees on pre-order.
+
+00:05:40.590 --> 00:05:48.348
+<v Nora>Compare that to Whoop or Oura in the US, where you're trapped paying fifteen to thirty bucks every single month forever.
+
+00:05:48.348 --> 00:05:52.938
+<v Theo>Right. Gabit is taking a direct swing at Western subscription paywalls.
+
+00:05:52.938 --> 00:06:03.089
+<v Theo>Hardware-wise, it's a screenless wristband tracking heart rate, HRV, blood oxygen, and respiratory rate, plus skin temperature, VO2 max, and recovery scores.
+
+00:06:03.089 --> 00:06:05.610
+<v Nora>And over eighteen days of battery life!
+
+00:06:05.610 --> 00:06:11.105
+<v Theo>Which is easy to do when you drop the display entirely and just use vibration alerts.
+
+00:06:11.105 --> 00:06:16.536
+<v Nora>They also integrated an AI voice health coach for logging meals and tracking macros.
+
+00:06:16.536 --> 00:06:23.130
+<v Theo>My question is, how do they cover cloud compute for ongoing LLM health coaching without a monthly fee?
+
+00:06:23.130 --> 00:06:29.854
+<v Nora>They're selling complementary smart rings and scales, plus cross-selling within their digital ecosystem.
+
+00:06:29.854 --> 00:06:34.767
+<v Theo>Hmm. Upfront hardware margin plus ecosystem lock-in instead of SaaS revenue.
+
+00:06:34.767 --> 00:06:46.340
+<v Theo>In price-sensitive markets like India, a thirty-dollar monthly subscription is a non-starter. This pricing model could force hardware makers across Asia to drop paywalls entirely.
+
+00:06:46.340 --> 00:06:47.374
+<v Nora>Time for trends.
+
+00:06:47.374 --> 00:06:51.124
+<v Nora>What are we watching across the global market today, Theo?
+
+00:06:51.124 --> 00:06:52.805
+<v Theo>Two big structural shifts.
+
+00:06:52.805 --> 00:07:01.210
+<v Theo>First, sovereign state capital in East Asia is stepping in to bridge the commercialization valley of death for hardware neurotech.
+
+00:07:01.210 --> 00:07:10.544
+<v Theo>South Korea dropping three hundred million dollars into public GMP fabs and testing centers mirrors what China's doing with massive BCI grants.
+
+00:07:10.544 --> 00:07:16.614
+<v Nora>State-backed labs built to absorb the pre-clinical risk that private VC funds hate taking on.
+
+00:07:16.614 --> 00:07:22.358
+<v Theo>Exactly. And second, consumer wearables are splitting geographically on business models.
+
+00:07:22.358 --> 00:07:31.366
+<v Theo>Emerging Asian markets are flat-out rejecting subscription paywalls, while US startups rely on high valuations to fund heavy clinical R&D.
+
+00:07:31.366 --> 00:07:34.760
+<v Nora>Next up: the Career Signal for someone like Chandni.
+
+00:07:34.760 --> 00:07:38.742
+<v Theo>Look closely at ex-US regulatory strategies like the CE Mark.
+
+00:07:38.742 --> 00:07:50.164
+<v Nora>Building devices designed for early European or Asian approval lets medtech startups collect real-world clinical data and revenue years before finishing lengthy US FDA trials.
+
+00:07:50.164 --> 00:07:59.303
+<v Theo>If you're working on peripheral interfaces or neurovascular hardware, pay attention to regulatory strategy roles that map ex-US paths first.
+
+00:07:59.303 --> 00:08:10.791
+<v Nora>Reaching out to a head of global regulatory affairs or clinical operations at a mid-stage device startup to discuss ex-US trial designs is a brilliant strategic move right now.
+
+00:08:10.791 --> 00:08:12.096
+<v Nora>Let's recap the day.
+
+00:08:12.096 --> 00:08:19.864
+<v Theo>One: South Korea allocated nearly three hundred million dollars to build state BCI manufacturing and clinical testbeds.
+
+00:08:19.864 --> 00:08:27.631
+<v Nora>Two: Gravity Medical secured a CE Mark for its Supernova stent retriever, accelerating its global commercial expansion.
+
+00:08:27.631 --> 00:08:35.464
+<v Theo>Three: MIT researchers showed surgical muscle re-architecture restores neural embodiment in above-knee prosthetic users.
+
+00:08:35.464 --> 00:08:43.362
+<v Nora>Four: Gabit launched a screenless health band in India with zero subscription fees, undercutting Western business models.
+
+00:08:43.362 --> 00:08:57.690
+<v Theo>The theme today? Global execution strategies—whether through sovereign infrastructure, ex-US regulatory launches, or subscription-free hardware—are redefining how neurotech reaches patients.
+
+00:08:57.690 --> 00:09:04.477
+<v Nora>That's today's Neuro Morning! Have a great Thursday, Chandni, and we'll see you next time.
+
+00:09:04.477 --> 00:09:05.231
+<v Theo>Talk soon.
