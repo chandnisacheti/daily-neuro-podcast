@@ -1,0 +1,29 @@
+[
+ {
+  "company": "Neuralink",
+  "signal": "research",
+  "detail": "The Miami Project and University of Miami Miller School of Medicine performed the first surgery for Neuralink's LINK Pivotal Trial for ALS patients.",
+  "location": "Miami, USA",
+  "nyc": false,
+  "why_relevant": "As a leading BCI company conducting pivotal clinical trials, Neuralink offers prime internship opportunities for neuromodulation and biosignal-ML students.",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzcE12VVk2dWRyVWRqSEN4VE9PRXVEU1lnbThCTEcxUHEyTDM3ai1jT3JDRlR6VmNqRXUyN18xSDF5SU5LYVNsai02TGNGT00tbDZ3YlNMMGZqeVlDaHFKTFJRZE1XeWlRaTdRd2I3SkVQZw?oc=5"
+ },
+ {
+  "company": "C2N Diagnostics",
+  "signal": "fda",
+  "detail": "WashU Medicine and C2N Diagnostics highlighted a large international validation study for the FDA-cleared PrecivityAD2 Alzheimer's blood test.",
+  "location": "St. Louis, USA",
+  "nyc": false,
+  "why_relevant": "Working on advanced neurological diagnostics combining biomarker data provides relevant experience for biosignal and machine learning engineering.",
+  "link": "https://neurosciencenews.com/alzheimers-blood-test-accuracy-neurology-32516/"
+ },
+ {
+  "company": "Shukra MedTech",
+  "signal": "partnership",
+  "detail": "Shukra MedTech signed a definitive joint venture agreement with South Korean medical technology company EOFlow to manufacture and commercialise wearable insulin patch pumps in India.",
+  "location": "Noida, India",
+  "nyc": false,
+  "why_relevant": "Involves hardware development and manufacturing of wearable medical devices, fitting well for a BME student interested in healthtech hardware.",
+  "link": "https://themachinemaker.com/news/shukra-medtech-eoflow-partner-to-manufacture-insulin-pumps-in-india/"
+ }
+]
