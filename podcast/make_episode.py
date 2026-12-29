@@ -399,9 +399,18 @@ def plan_episode(items):
     body = {"contents": [{"parts": [{"text": EDITOR_PROMPT.format(recent=json.dumps(recent, ensure_ascii=False), fresh_days=FRESH_DAYS,
                                                                     items=json.dumps(slim, ensure_ascii=False))}]}],
             "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"}}
-    out = gemini(TEXT_MODEL, body)
-    text = "".join(p.get("text", "") for p in out["candidates"][0]["content"]["parts"])
-    plan = json.loads(text)
+    # The editor sometimes returns malformed JSON under load (12-29 run died on it), so retry a few times.
+    for attempt in range(3):
+        out = gemini(TEXT_MODEL, body)
+        text = "".join(p.get("text", "") for p in out["candidates"][0]["content"]["parts"])
+        try:
+            plan = json.loads(text)
+            break
+        except json.JSONDecodeError as e:
+            print(f"editor plan was not valid JSON (attempt {attempt + 1}): {e}")
+            if attempt == 2:
+                raise
+            time.sleep(10)
     # enforce: each story once
     used = set()
     for sec in plan.get("sections", []):
