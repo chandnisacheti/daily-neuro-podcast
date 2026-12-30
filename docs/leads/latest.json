@@ -1,32 +1,50 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-30",
  "leads": [
   {
-   "company": "Neuralink",
-   "signal": "research",
-   "detail": "The Miami Project and University of Miami Miller School of Medicine performed the first surgery for Neuralink's LINK Pivotal Trial for ALS patients.",
-   "location": "Miami, USA",
+   "company": "Silicon Life",
+   "signal": "funding",
+   "detail": "Silicon Life raised over RMB 60 million in a Pre-A strategic financing round to advance its implantable brain-computer interface artificial bladder technology.",
+   "location": "Wuhan, China",
    "nyc": false,
-   "why_relevant": "As a leading BCI company conducting pivotal clinical trials, Neuralink offers prime internship opportunities for neuromodulation and biosignal-ML students.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzcE12VVk2dWRyVWRqSEN4VE9PRXVEU1lnbThCTEcxUHEyTDM3ai1jT3JDRlR6VmNqRXUyN18xSDF5SU5LYVNsai02TGNGT00tbDZ3YlNMMGZqeVlDaHFKTFJRZE1XeWlRaTdRd2I3SkVQZw?oc=5"
+   "why_relevant": "It offers direct exposure to implantable BCI hardware, real-time intent decoding algorithms, and closed-loop neuromodulation for functional organ restoration.",
+   "link": "https://www.prnewswire.com/news-releases/silicon-life-closes-pre-a-round-of-more-than-rmb-60-million-to-advance-its-brain-computer-interface-artificial-bladder-302976236.html"
   },
   {
-   "company": "C2N Diagnostics",
+   "company": "BIOTRONIK Neuro",
    "signal": "fda",
-   "detail": "WashU Medicine and C2N Diagnostics highlighted a large international validation study for the FDA-cleared PrecivityAD2 Alzheimer's blood test.",
-   "location": "St. Louis, USA",
+   "detail": "BIOTRONIK Neuro secured US FDA approval for its Prospera RM+ spinal cord stimulator equipped with objective patient activity tracking data.",
+   "location": "Lake Oswego, USA",
    "nyc": false,
-   "why_relevant": "Working on advanced neurological diagnostics combining biomarker data provides relevant experience for biosignal and machine learning engineering.",
-   "link": "https://neurosciencenews.com/alzheimers-blood-test-accuracy-neurology-32516/"
+   "why_relevant": "It integrates clinical spinal cord stimulation neuromodulation devices with wearable activity monitoring biosignals.",
+   "link": "https://www.medicaldevice-network.com/news/biotronik-neuro-fda-prospera-rm/"
   },
   {
-   "company": "Shukra MedTech",
-   "signal": "partnership",
-   "detail": "Shukra MedTech signed a definitive joint venture agreement with South Korean medical technology company EOFlow to manufacture and commercialise wearable insulin patch pumps in India.",
-   "location": "Noida, India",
+   "company": "Samsung",
+   "signal": "fda",
+   "detail": "Samsung introduced FDA-cleared over-the-counter hearing aid features and personalized sound amplification for its Galaxy Buds lineup in the US.",
+   "location": "Seoul, South Korea",
    "nyc": false,
-   "why_relevant": "Involves hardware development and manufacturing of wearable medical devices, fitting well for a BME student interested in healthtech hardware.",
-   "link": "https://themachinemaker.com/news/shukra-medtech-eoflow-partner-to-manufacture-insulin-pumps-in-india/"
+   "why_relevant": "It combines consumer wearable form factors with FDA-cleared audio signal processing and personalized hearing biosignal algorithms.",
+   "link": "https://www.digitalhealthnews.com/samsung-rolls-out-fda-cleared-hearing-aid-features-for-galaxy-buds-in-us"
+  },
+  {
+   "company": "Sugar.fit",
+   "signal": "funding",
+   "detail": "Sugar.fit raised $17 million in Series B funding to expand its AI-driven metabolic care platform and continuous glucose monitoring services.",
+   "location": "Bengaluru, India",
+   "nyc": false,
+   "why_relevant": "It applies machine learning algorithms to continuous biosignal data streams collected from non-invasive consumer wearable sensors.",
+   "link": "https://www.digitalhealthnews.com/sugar-fit-raises-17m-in-series-b-funding-to-expand-ai-driven-metabolic-care-in-india"
+  },
+  {
+   "company": "Wolters Kluwer",
+   "signal": "acquisition",
+   "detail": "Wolters Kluwer acquired clinical AI software provider AgileMD to scale its digital health capabilities.",
+   "location": "Alphen aan den Rijn, Netherlands",
+   "nyc": false,
+   "why_relevant": "It showcases industry momentum in deploying machine learning models and predictive decision-support software in clinical settings.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0U0aWxBc1oxc0FZaXNNQzVQNzdXVjFmTUk1eDg0TjB6RFhqenZfMnJWY1pvbjVSbXlGendXYjFLVml6NHVYb09DNDFaTHJGdHRDNE5Hd1RHUktnNHA5RHZzQmJ4SVY3V0xZWklRdk9oVGxreVFRX0M4ZU1NUTJ5NnFpeDd4NnpSemVIbjZaYw?oc=5"
   }
  ]
 }

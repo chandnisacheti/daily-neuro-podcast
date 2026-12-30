@@ -1,0 +1,47 @@
+[
+ {
+  "company": "Silicon Life",
+  "signal": "funding",
+  "detail": "Silicon Life raised over RMB 60 million in a Pre-A strategic financing round to advance its implantable brain-computer interface artificial bladder technology.",
+  "location": "Wuhan, China",
+  "nyc": false,
+  "why_relevant": "It offers direct exposure to implantable BCI hardware, real-time intent decoding algorithms, and closed-loop neuromodulation for functional organ restoration.",
+  "link": "https://www.prnewswire.com/news-releases/silicon-life-closes-pre-a-round-of-more-than-rmb-60-million-to-advance-its-brain-computer-interface-artificial-bladder-302976236.html"
+ },
+ {
+  "company": "BIOTRONIK Neuro",
+  "signal": "fda",
+  "detail": "BIOTRONIK Neuro secured US FDA approval for its Prospera RM+ spinal cord stimulator equipped with objective patient activity tracking data.",
+  "location": "Lake Oswego, USA",
+  "nyc": false,
+  "why_relevant": "It integrates clinical spinal cord stimulation neuromodulation devices with wearable activity monitoring biosignals.",
+  "link": "https://www.medicaldevice-network.com/news/biotronik-neuro-fda-prospera-rm/"
+ },
+ {
+  "company": "Samsung",
+  "signal": "fda",
+  "detail": "Samsung introduced FDA-cleared over-the-counter hearing aid features and personalized sound amplification for its Galaxy Buds lineup in the US.",
+  "location": "Seoul, South Korea",
+  "nyc": false,
+  "why_relevant": "It combines consumer wearable form factors with FDA-cleared audio signal processing and personalized hearing biosignal algorithms.",
+  "link": "https://www.digitalhealthnews.com/samsung-rolls-out-fda-cleared-hearing-aid-features-for-galaxy-buds-in-us"
+ },
+ {
+  "company": "Sugar.fit",
+  "signal": "funding",
+  "detail": "Sugar.fit raised $17 million in Series B funding to expand its AI-driven metabolic care platform and continuous glucose monitoring services.",
+  "location": "Bengaluru, India",
+  "nyc": false,
+  "why_relevant": "It applies machine learning algorithms to continuous biosignal data streams collected from non-invasive consumer wearable sensors.",
+  "link": "https://www.digitalhealthnews.com/sugar-fit-raises-17m-in-series-b-funding-to-expand-ai-driven-metabolic-care-in-india"
+ },
+ {
+  "company": "Wolters Kluwer",
+  "signal": "acquisition",
+  "detail": "Wolters Kluwer acquired clinical AI software provider AgileMD to scale its digital health capabilities.",
+  "location": "Alphen aan den Rijn, Netherlands",
+  "nyc": false,
+  "why_relevant": "It showcases industry momentum in deploying machine learning models and predictive decision-support software in clinical settings.",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0U0aWxBc1oxc0FZaXNNQzVQNzdXVjFmTUk1eDg0TjB6RFhqenZfMnJWY1pvbjVSbXlGendXYjFLVml6NHVYb09DNDFaTHJGdHRDNE5Hd1RHUktnNHA5RHZzQmJ4SVY3V0xZWklRdk9oVGxreVFRX0M4ZU1NUTJ5NnFpeDd4NnpSemVIbjZaYw?oc=5"
+ }
+]
