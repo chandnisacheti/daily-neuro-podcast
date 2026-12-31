@@ -1,15 +1,5 @@
 [
  {
-  "slug": "2026-12-17",
-  "titles": [
-   "Paradromics Receives FDA Approval to Remove Wheelchair Dependency Requirement for Connexus - Business Wire",
-   "FDA Clears Accelerated TMS Protocols, Improving Access to Treatment for Adults With Major Depressive Disorder - Psychiatric Times",
-   "Roche launches liver cancer detection algorithm as Korea’s 1st digital in vitro diagnostic device under new law - Korea Biomedical Review",
-   "Dutch chipmaker Sencure secures €8.5 million at first Series B close to bring biosensing chips to market - EU-Startups",
-   "Elucid Raises $80M in Series D Financing With GE HealthCare Participation to Scale Cardiovascular AI - Digital Health News"
-  ]
- },
- {
   "slug": "2026-12-18",
   "titles": [
    "Nyra Medical raises $77M to develop mitral valve repair device",
@@ -66,6 +56,16 @@
    "Silicon Life Closes Pre-A Round of More Than RMB 60 Million to Advance Its Brain-Computer Interface Artificial Bladder - PR Newswire",
    "Sugar.fit Raises $17M in Series B Funding to Expand AI-Driven Metabolic Care in India - Digital Health News",
    "Goyal’s Temple Wearable: ₹85,000, 1% India, 0 Sales Data - shattered.io"
+  ]
+ },
+ {
+  "slug": "2026-12-31",
+  "titles": [
+   "Johnson & Johnson Acquires Ollin Biosciences for $2.2 Bn to Advance Retinal Health - Digital Health News",
+   "Archean Sciences raises $4.3M for engineered neural tissue - MobiHealthNews",
+   "Sabi Unveils Nimbus-1, a Chip That Reads EEG Through Hair, Aiming for a Gel-Free Cap - XenoSpectrum",
+   "Doctors develop noninvasive BCI technology to treat tinnitus - China Daily",
+   "Consumer Sleep Tracking Wearables Disappoint on Determining Sleep Phases - MedPage Today"
   ]
  }
 ]

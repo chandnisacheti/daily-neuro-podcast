@@ -1,0 +1,74 @@
+[
+ {
+  "company": "BIOTRONIK Neuro",
+  "signal": "fda",
+  "detail": "BIOTRONIK Neuro received FDA approval for its Prospera RM+ spinal cord neurostimulator.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Directly relevant to implantable neuromodulation devices and bioelectronic stimulation therapies.",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX0RGaWFaSHZhc2o4ei0tSjRaM2owcHp2TXprU0VtRFVpNXI5eEJVZHE5WUJja3Jpd0pZb1ZpeHJwanlrX1IxRTF4TmF0MWdBOFF2NEZKcVNFdGQ3UUxGcjFLQ0tzU1V1TGstVW9remVXMzFGS2pabXd6UVl6cE5PZw?oc=5"
+ },
+ {
+  "company": "Sabi",
+  "signal": "research",
+  "detail": "Sabi unveiled Nimbus-1, an ASIC designed to acquire EEG non-invasively through hair for a gel-free brain-computer interface cap coupled with an AI decoding model.",
+  "location": "USA",
+  "nyc": false,
+  "why_relevant": "Directly targets non-invasive neural wearable hardware, low-noise biosignal acquisition, and machine learning for EEG decoding.",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vN21YZ2lIdDI2b2w1YzRPZzloT2EwUm15T2l3SU9XMmo5blFkX19oVFEtRExNVnN6S2g1V3Rzd2d0UkJoaFRMWFpiWWt5OTVCQktxc2ZoMllCZTJHd2dTeU80bm9lNDhDX1BQYVdB?oc=5"
+ },
+ {
+  "company": "Zhongnan Hospital of Wuhan University",
+  "signal": "research",
+  "detail": "A research team developed a noninvasive 64-channel EEG BCI and electrical stimulation neuromodulation therapy for tinnitus, treating over 600 patients and prototyping a wireless home device.",
+  "location": "Wuhan, China",
+  "nyc": false,
+  "why_relevant": "Combines multi-channel electroencephalogram biosignal classification with tailored neuromodulation protocols and wearable wireless prototypes.",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hNlBEWFdFU01CdzV4b2RXeTFNNmhxSFlZRW5Fb25tS3hjRjdzUTlhYVBfRkxpS0lTV3F6R1Iyb05XbXdGbmtCTlZoSFlCYjdwSDl6b19uUWVNWFpBemlfblNqZ3pWRmdvTVByMVAxaVR3RDVpU1llX3lpT0Utdw?oc=5"
+ },
+ {
+  "company": "Archean Sciences",
+  "signal": "funding",
+  "detail": "Archean Sciences raised $4.3 million to develop engineered neural tissue.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Provides exposure to advanced neural bioengineering platforms and wetware interfaces relevant to neural modeling.",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeEU5NnZsYWJsdXQ4ZWNsZHpmd1lVeW4xRnl5S09ndWN2Y01ubnVjeW5od1dyR1JPNXZPSU5IRFVTNEVJcE9iN0t4RzRzOXZQMm50MGZxQ3Y4ekNpOU9OOG0wbHQzQ0RqS1JKZHNsbWlIYnNnVG5jRWx2aEp4QUtlenJPbzhHWGMtX0JvZW5sOC0zZw?oc=5"
+ },
+ {
+  "company": "UHealth—University of Miami Health System",
+  "signal": "research",
+  "detail": "Brain specialists at UHealth used focused ultrasound neuromodulation to successfully treat a patient's hand tremor.",
+  "location": "Miami, USA",
+  "nyc": false,
+  "why_relevant": "Highlights clinical noninvasive neuromodulation techniques utilizing focused ultrasound for movement disorders.",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sam96dElSeVNwQm1uQ1lqZjhtUVlCLVdtSmpiaVZXelJLMjZVRkxkYW9HVEhONVJRQXAxb1ZKOUxCZnNnWTRqcm9OYmlMd3JNNU9JS2dWZmNsclNpdFpuRjh0d3hBUWpMeUdYdFFKWGQwWDVkRjNRSGc1NA?oc=5"
+ },
+ {
+  "company": "Ellipsis Health",
+  "signal": "funding",
+  "detail": "Ellipsis Health raised $70 million to scale its AI-driven care management and vocal biomarker technology across healthcare systems.",
+  "location": "",
+  "nyc": false,
+  "why_relevant": "Applies machine learning to vocal and acoustic biosignals for objective mental and behavioral health assessment.",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2JZQnZvZTBST0pZN3BIZ29HeEQtdjZiV0dwZ04zX2RtYlNobC1PTWpyRTRoeUVOVlNQNjA4NGw2bDlRVTllNWk1MDhrbS0wVTRvbkxCS1VrX29KQVhyOGN2X1NyalF2U01GVmhlbTRsR0dMeXdXSzlSdEdwVUx2cGQ0MFBJM0lJQTh4TU1CSlJreFkzUmxJV3FVZ25fQmI5eElrd2hFMm15Wl9GMGtWS3JxdThRRU1Q?oc=5"
+ },
+ {
+  "company": "IMPLANET",
+  "signal": "funding",
+  "detail": "French medtech company IMPLANET secured approximately €4.1 million to support working capital and international expansion.",
+  "location": "France",
+  "nyc": false,
+  "why_relevant": "Illustrates commercial growth and capital deployment in orthopedic medical device manufacturing.",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGZGa2FEeGZLN1VxcEtyRWNVUE5NNVlXa3ZlUWpfazB3QTRtNUNScVlYei14Tmd6c25EbmlTWnd5WWtuTXlCTVlNZ1NpQUZQaVlGUmRyR2ZFcFZpVHlEU09MS3A0Zl9QZ0xuZmxzdFFXeTFzYmdCWnpuTU5OdzdUVzFvc2hPR1Y5RDlwYVk5d3pqdWFrM3g2cXh6ZU5EdEhGWE9Pd2FWc3hSY3JzbkRGTjFnRUxuNkFmMFNldjQ2Q2gwRWc1WW9MZVdOd1REa09o?oc=5"
+ },
+ {
+  "company": "SS Innovations",
+  "signal": "expansion",
+  "detail": "SS Innovations announced an investment of ₹1,000 Crore to expand the surgical robotics medtech ecosystem in India.",
+  "location": "India",
+  "nyc": false,
+  "why_relevant": "Represents large-scale engineering growth in complex robotic medical device development and clinical instrumentation.",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdXg4RW1WUk03MVlmT1VLaUtpd2xCT0syYzBqZUdKVlBMbDRhNzB5YllFYl9FTWVnUVpJVGRLa3l2RUUtVUR1RmlhcUtOZk1hYkVibzRnTHFIVkhUb0F4SGtUVk9zbEplbkFTR2dIRi11TFB6MjhRWHNjZXZHWDhsOVRlOFNTODk4NVlrQjU5cHdOM1lRd3NTdjNKTWh5Y1p5UXpoQ21ISkFKblJLRE9VMW5HYjFjOW1zRndmdjVuLUZVVXNpeEJ0M3dXWDJtTkhRY2ZCRWwtR2RMYkRJNU91QXg4dG15NGs?oc=5"
+ }
+]
